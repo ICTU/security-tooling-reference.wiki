@@ -10,3 +10,7 @@ Dit laatste kan het best gedaan worden door middel van een zogenaamd automation 
 
 ## Acties
 ZAP kent meerdere acties (vaak scans genoemd), de belangrijkste zijn: passive scan en active scan. Waarbij de eerste een onderzoek is om te kijken welke URLS en links er te vinden zijn en de tweede is meer een aanval op die URL's. Active scan is dus een verwarrende naamgeving.
+
+## env
+
+## ZEST
