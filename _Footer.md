@@ -1,0 +1,1 @@
+Alle informatie rondom ZAP is te vinden op: https://www.zaproxy.org/
