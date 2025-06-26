@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Praktische gidsen (oplossen).md",
+                "file": "Uitleg (begrijpen).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Praktische gidsen (oplossen)"
+              "title": "Uitleg (begrijpen)"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Praktische gidsen (oplossen).md",
+                "file": "Uitleg (begrijpen).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Praktische gidsen (oplossen)"
+              "title": "Backlinks for Uitleg (begrijpen)"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Praktische gidsen (oplossen).md",
+                "file": "Uitleg (begrijpen).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Praktische gidsen (oplossen)"
+              "title": "Outgoing links from Uitleg (begrijpen)"
             }
           },
           {
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Praktische gidsen (oplossen).md",
+                "file": "Uitleg (begrijpen).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Praktische gidsen (oplossen)"
+              "title": "Outline of Uitleg (begrijpen)"
             }
           }
         ]
@@ -169,12 +169,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "871c4a6d54fc0073",
+  "active": "9a2f1c9b3320ad0e",
   "lastOpenFiles": [
     "Home.md",
     "Praktische gidsen (oplossen).md",
     "Stap-voor-stap handleidingen (leren).md",
     "Referentiemateriaal.md",
-    "Uitleg.md"
+    "Uitleg (begrijpen).md"
   ]
 }

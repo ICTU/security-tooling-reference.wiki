@@ -1,7 +1,7 @@
 Welcome to the zap-reference wiki!
 hallo,,
 
-[[Uitleg]]
+[[Uitleg (begrijpen)]]
 [[Stap-voor-stap handleidingen (leren)]]
 [[Praktische gidsen (oplossen)]]
 [[Referentiemateriaal]]
