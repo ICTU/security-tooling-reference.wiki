@@ -15,11 +15,11 @@ ZAP is ontstaan als een fork van Paros Proxy en is sinds 2010 uitgegroeid tot ee
 De ZAP-standalone-client heeft een steile leercurve. Belangrijk om te weten is dat deze tool twee doelen dient: het ad-hoc uitvoeren van een onderzoek/aanval en het bouwen van een geautomatiseerde test die later wordt gebruikt in bv een pipeline-script.
 
 # Automation plan
-Dit laatste kan het best gedaan worden door middel van een zogenaamd automation plan. Dit is een .yaml-script dat je kan uitvoeren in je pipeline.
+Dit laatste kan het best gedaan worden door middel van een zogenaamd automation plan. Dit is een .yaml-script dat je kan uitvoeren in je pipeline. Door het gebruiken van een automation plan kun je ook rapportages genereren.
 
 # Acties
 ZAP kent meerdere acties (vaak scans genoemd), de belangrijkste zijn: passive scan en active scan. Waarbij de eerste een onderzoek is om te kijken welke URLS en links er te vinden zijn en de tweede is meer een aanval op die URL's. Active scan is dus een verwarrende naamgeving.
 
-# env
+# env - omgevingsvariabelen
 
-# ZEST
+# ZEST - ZAP's eigen automation
