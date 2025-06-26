@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Praktische gidsen (oplossen).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "Praktische gidsen (oplossen)"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Praktische gidsen (oplossen).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Home"
+              "title": "Backlinks for Praktische gidsen (oplossen)"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Praktische gidsen (oplossen).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Home"
+              "title": "Outgoing links from Praktische gidsen (oplossen)"
             }
           },
           {
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md",
+                "file": "Praktische gidsen (oplossen).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Home"
+              "title": "Outline of Praktische gidsen (oplossen)"
             }
           }
         ]
@@ -171,8 +171,10 @@
   },
   "active": "871c4a6d54fc0073",
   "lastOpenFiles": [
+    "Home.md",
+    "Praktische gidsen (oplossen).md",
+    "Stap-voor-stap handleidingen (leren).md",
     "Referentiemateriaal.md",
-    "Uitleg.md",
-    "Home.md"
+    "Uitleg.md"
   ]
 }
