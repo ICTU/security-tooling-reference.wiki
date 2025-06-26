@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Referentiemateriaal-(Informatie).md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Referentiemateriaal-(Informatie)"
+              "title": "Home"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Referentiemateriaal-(Informatie).md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Referentiemateriaal-(Informatie)"
+              "title": "Backlinks for Home"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Referentiemateriaal-(Informatie).md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Referentiemateriaal-(Informatie)"
+              "title": "Outgoing links from Home"
             }
           },
           {
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Referentiemateriaal-(Informatie).md",
+                "file": "Home.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Referentiemateriaal-(Informatie)"
+              "title": "Outline of Home"
             }
           }
         ]
@@ -171,9 +171,9 @@
   },
   "active": "871c4a6d54fc0073",
   "lastOpenFiles": [
+    "Referentiemateriaal-(Informatie).md",
     "Home.md",
     "Uitleg (begrijpen).md",
-    "Referentiemateriaal-(Informatie).md",
     "Praktische gidsen (oplossen).md",
     "Stap-voor-stap handleidingen (leren).md",
     "Referentiemateriaal.md"
