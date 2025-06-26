@@ -4,6 +4,7 @@ ZAP staat voor Zed Attach Proxy en werkt dus als een proxy. Het opereert, net al
 ## Geschiedenis en achtergrond
 
 ZAP is ontstaan als een fork van Paros Proxy en is sinds 2010 uitgegroeid tot een van de meest gebruikte open source webapplicatie securityscanners. Het is vooral populair onder QA-engineers, ethical hackers en DevOps-teams vanwege de combinatie van gebruiksgemak en functionaliteit.
+Meer info: https://en.wikipedia.org/wiki/ZAP_(software)
 ## Belangrijkste kenmerken
 
 - Ondersteuning voor zowel handmatige als geautomatiseerde security tests
