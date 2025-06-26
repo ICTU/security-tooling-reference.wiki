@@ -1,6 +1,6 @@
 # ZAP algemeen
 ZAP is een open source tool die fungeert als een kleine, geautomatiseerde penetratietest in de pipeline. Het is een tool die, net als bij testautomatiseringsscripts, een serie acties uitvoert op de applicatie-onder-test (SUT) om te onderzoeken of deze applicatie beveiligingskwetsbaarheden heeft.
-ZAP staat voor Zed Attach Proxy en werkt dus als een proxy. Het opereert, net als een man-in-the-middel-aanval (MITM), tussen de browser en het testobject.
+ZAP staat voor Zed Attach Proxy en werkt dus als een proxy. Het opereert, net als een man-in-the-middel-aanval (MITM), tussen de browser en het testobject. ^ab416b
 
 # ZAP client
 De ZAP-standalone-client heeft een steile leercurve. Belangrijk om te weten is dat deze tool twee doelen dient: het ad-hoc uitvoeren van een onderzoek/aanval en het bouwen van een geautomatiseerde test die later wordt gebruikt in bv een pipeline-script.

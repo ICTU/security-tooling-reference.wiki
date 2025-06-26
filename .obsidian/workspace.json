@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Uitleg (begrijpen).md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Uitleg (begrijpen)"
+              "title": "Home"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Uitleg (begrijpen).md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Uitleg (begrijpen)"
+              "title": "Backlinks for Home"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Uitleg (begrijpen).md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Uitleg (begrijpen)"
+              "title": "Outgoing links from Home"
             }
           },
           {
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Uitleg (begrijpen).md",
+                "file": "Home.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Uitleg (begrijpen)"
+              "title": "Outline of Home"
             }
           }
         ]
@@ -171,8 +171,8 @@
   },
   "active": "871c4a6d54fc0073",
   "lastOpenFiles": [
-    "Home.md",
     "Uitleg (begrijpen).md",
+    "Home.md",
     "Referentiemateriaal-(Informatie).md",
     "Stap-voor-stap handleidingen (leren).md",
     "Praktische gidsen (oplossen).md",
