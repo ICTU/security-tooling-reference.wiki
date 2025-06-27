@@ -1,4 +1,3 @@
 Alle informatie rondom ZAP is te vinden op: https://www.zaproxy.org/
-![](https://www.zaproxy.org/img/zap-by-checkmarx.svg)
 
-<img src="https://www.zaproxy.org/img/zap-by-checkmarx.svg" width="10px">
+<img src="https://www.zaproxy.org/img/zap-by-checkmarx.svg" width="50%" height="50%">
