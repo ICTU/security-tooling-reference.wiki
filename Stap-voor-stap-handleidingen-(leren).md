@@ -51,12 +51,13 @@ Zo kun je een nieuwe context aanmaken of een site toevoegen aan een context.
 <img width="771" alt="Pasted image 20250702153406" src="https://github.com/user-attachments/assets/e1cbb77a-76a8-47df-bf5e-6664f3b17812" />
 
 
-Als je deze context hebt gemaakt kun je onder de die context alle instellingen plaatsen die je bij die site/ applicatie / set van sites / applicaties. 
+Als je deze context hebt gemaakt kun je onder de die context alle instellingen plaatsen die horen bij deze applicatie of applicaties. 
+
 <img width="650" alt="Pasted image 20250702153700" src="https://github.com/user-attachments/assets/1bae308b-fcbd-45c3-9b6f-26a00cef12a9" />
 
 
 Als je de scan en de context via deze GUI heb gevuld met de instellingen die je nodig hebt dan kun je in het panel beneden: 
-![Pasted image 20250702154208](https://github.com/user-attachments/assets/961cba28-1555-4e86-a519-e63aac29345a)
+(https://github.com/user-attachments/assets/961cba28-1555-4e86-a519-e63aac29345a)
 
 het automation plan zien in de GUI, maar ook het plan exporteren als een yaml file. 
 ##### Refferentie YAML file
