@@ -55,7 +55,7 @@ Als je de scan en de context via deze GUI heb gevuld met de instellingen die je 
 het automation plan zien in de GUI, maar ook het plan exporteren als een yaml file. 
 ##### Refferentie YAML file
 
-env:
+`env:
   contexts:
     - name: "ICTU-Test"
       urls:
@@ -106,4 +106,4 @@ jobs:
     parameters:
       template: "traditional-html"
       reportDir: "./zap-reports"
-      reportFile: "ictu-zap-report.html"
+      reportFile: "ictu-zap-report.html"`
