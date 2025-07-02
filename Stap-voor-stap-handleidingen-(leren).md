@@ -2,11 +2,7 @@
 
 Zoals de naam aangeeft is ZAP een proxy, om een applicatie te testen zal het web verkeer door deze proxy moeten lopen. De installatie van ZAP zorgt dat deze proxy op de geïnstalleerde machine draait, je kan vervolgens een browser door deze proxy laten lopen, (localhost:8080). 
 In de menu balk boven in zit ook een browser knop, als je deze gebruikt opent ZAP een browser die automatisch via ZAP loopt in een nieuw scherm: 
-![[Pasted image 20250702152045.png]]
-![Web_browser](https://github.com/user-attachments/assets/1351e42e-33f2-4d11-9589-47c2bd6e46da)
-<img width="771" alt="Pasted image 20250702153406" src="https://github.com/user-attachments/assets/842da24f-4545-4bbd-b607-055e22932952" />
-<img width="650" alt="Pasted image 20250702153700" src="https://github.com/user-attachments/assets/5e4a5722-da96-42ca-98d1-82552732977c" />
-![Pasted image 20250702154208](https://github.com/user-attachments/assets/4a288500-2753-4762-81a1-294dbbcd21a2)
+![Web_browser](https://github.com/user-attachments/assets/0f58ceea-5e60-465f-97f6-d9180b805e27)
 
 
 Verkeer dat via de proxy loopt, verschijnt onder het tabblad **Sites** en **History** in ZAP. Alleen dit verkeer wordt geanalyseerd en gescand.
@@ -35,7 +31,7 @@ Active scanning voert gecontroleerde 'aanvallen' uit op de web applicatie die je
 
 #### Contexten 
 
-Het is handig om voor jouw applicaite die je onderzoekt een context aan te maken. Een **context** is een centrale configuratie die ZAP vertelt hoe een applicatie werkt: welke URL er wel en niet bij horen  wie gebruikers zijn, en hoe bijvoorbeeld de login werkt, Contexten zijn daarnaast essentieel voor:
+Het is handig om voor jouw applicaite die je onderzoekt een context aan te maken. Een **context** is een centrale configuratie die ZAP vertelt hoe een applicatie werkt: welke URL er wel en niet bij horen  wie gebruikers zijn, en hoe bijvoorbeeld de login werkt, Contexten zijn daarnaast nodig voor:
 
 - Geauthenticeerde scans
 - Verschillende gebruikersrollen
@@ -52,13 +48,16 @@ Het is handig om voor jouw applicaite die je onderzoekt een context aan te maken
     - **Session Management**: zoals bijvoorbeeld cookie based (default)
 
 Zo kun je een nieuwe context aanmaken of een site toevoegen aan een context. 
-![[Pasted image 20250702153406.png]]
+<img width="771" alt="Pasted image 20250702153406" src="https://github.com/user-attachments/assets/e1cbb77a-76a8-47df-bf5e-6664f3b17812" />
+
 
 Als je deze context hebt gemaakt kun je onder de die context alle instellingen plaatsen die je bij die site/ applicatie / set van sites / applicaties. 
-![[Pasted image 20250702153700.png]]
+<img width="650" alt="Pasted image 20250702153700" src="https://github.com/user-attachments/assets/1bae308b-fcbd-45c3-9b6f-26a00cef12a9" />
+
 
 Als je de scan en de context via deze GUI heb gevuld met de instellingen die je nodig hebt dan kun je in het panel beneden: 
-![[Pasted image 20250702154208.png]]
+![Pasted image 20250702154208](https://github.com/user-attachments/assets/961cba28-1555-4e86-a519-e63aac29345a)
+
 het automation plan zien in de GUI, maar ook het plan exporteren als een yaml file. 
 ##### Refferentie YAML file
 
