@@ -61,6 +61,60 @@ Als je de scan en de context via deze GUI heb gevuld met de instellingen die je 
 het automation plan zien in de GUI, maar ook het plan exporteren als een yaml file. 
 ##### Refferentie YAML file
 
+```yaml annotate
+env:
+  contexts:
+    - name: "ICTU-Test"
+      urls:
+        - "http://testphp.vulnweb.com"
+      includePaths:
+        - "http://testphp.vulnweb.com.*"
+      authentication:
+        method: "form"
+        parameters:
+          loginUrl: "http://testphp.vulnweb.com/login.php"
+          loginRequestBody: "uname={%username%}&pass={%password%}&login=login"
+        verification:
+          loggedInRegex: "Logout"
+          loggedOutRegex: "Login"
+      sessionManagement:
+        method: "cookie"
+      users:
+        - name: "demo-user"
+          credentials:
+            username: "test"
+            password: "test"
+
+jobs:
+  - type: passiveScan-config
+    parameters:
+      maxAlertsPerRule: 0
+
+  - type: spider
+    parameters:
+      context: "ICTU-Test"
+      user: "demo-user"
+      maxDuration: 2
+
+  - type: ajaxSpider
+    parameters:
+      context: "ICTU-Test"
+      user: "demo-user"
+      maxDuration: 2
+
+  - type: activeScan
+    parameters:
+      context: "ICTU-Test"
+      user: "demo-user"
+      policy: "Default Policy"
+      maxRuleDurationInMins: 2
+
+  - type: report
+    parameters:
+      template: "traditional-html"
+      reportDir: "./zap-reports"
+      reportFile: "ictu-zap-report.html"
+```
 `env:
   contexts:
     - name: "ICTU-Test"
