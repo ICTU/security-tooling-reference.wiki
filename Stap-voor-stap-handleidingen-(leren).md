@@ -57,7 +57,8 @@ Als je deze context hebt gemaakt kun je onder de die context alle instellingen p
 
 
 Als je de scan en de context via deze GUI heb gevuld met de instellingen die je nodig hebt dan kun je in het panel beneden: 
-![]((https://github.com/user-attachments/assets/961cba28-1555-4e86-a519-e63aac29345a))
+![Pasted image 20250702154208](https://github.com/user-attachments/assets/075451e7-993e-4575-90b4-6b747b2095a6)
+
 
 het automation plan zien in de GUI, maar ook het plan exporteren als een yaml file. 
 ##### Refferentie YAML file
