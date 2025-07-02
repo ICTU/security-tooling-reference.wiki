@@ -1,6 +1,13 @@
+# Getting started
+
 Zoals de naam aangeeft is ZAP een proxy, om een applicatie te testen zal het web verkeer door deze proxy moeten lopen. De installatie van ZAP zorgt dat deze proxy op de geïnstalleerde machine draait, je kan vervolgens een browser door deze proxy laten lopen, (localhost:8080). 
 In de menu balk boven in zit ook een browser knop, als je deze gebruikt opent ZAP een browser die automatisch via ZAP loopt in een nieuw scherm: 
 ![[Pasted image 20250702152045.png]]
+![Web_browser](https://github.com/user-attachments/assets/1351e42e-33f2-4d11-9589-47c2bd6e46da)
+<img width="771" alt="Pasted image 20250702153406" src="https://github.com/user-attachments/assets/842da24f-4545-4bbd-b607-055e22932952" />
+<img width="650" alt="Pasted image 20250702153700" src="https://github.com/user-attachments/assets/5e4a5722-da96-42ca-98d1-82552732977c" />
+![Pasted image 20250702154208](https://github.com/user-attachments/assets/4a288500-2753-4762-81a1-294dbbcd21a2)
+
 
 Verkeer dat via de proxy loopt, verschijnt onder het tabblad **Sites** en **History** in ZAP. Alleen dit verkeer wordt geanalyseerd en gescand.
 
