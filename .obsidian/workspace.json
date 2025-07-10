@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Stap-voor-stap-handleidingen-(leren).md",
+                "file": "Home.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "Stap-voor-stap-handleidingen-(leren)"
+              "title": "Home"
             }
           }
         ]
@@ -165,17 +165,19 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false
+      "command-palette:Open command palette": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "871c4a6d54fc0073",
   "lastOpenFiles": [
-    "Uitleg (begrijpen).md",
-    "Referentiemateriaal-(Informatie).md",
-    "_Footer.md",
+    "ZAP - Uitleg (begrijpen).md",
     "Home.md",
+    "ZAP - Stap-voor-stap-handleidingen-(leren).md",
+    "ZAP - Referentiemateriaal-(Informatie).md",
+    "ZAP - Praktische gids (oplossen).md",
+    "_Footer.md",
     "Stap-voor-stap handleidingen (leren).md",
-    "Praktische gidsen (oplossen).md",
     "Referentiemateriaal.md"
   ]
 }
