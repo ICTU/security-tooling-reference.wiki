@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "_Footer.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "_Footer"
             }
           }
         ]
@@ -171,8 +171,8 @@
   },
   "active": "871c4a6d54fc0073",
   "lastOpenFiles": [
-    "ZAP - Uitleg (begrijpen).md",
     "Home.md",
+    "ZAP - Uitleg (begrijpen).md",
     "ZAP - Stap-voor-stap-handleidingen-(leren).md",
     "ZAP - Referentiemateriaal-(Informatie).md",
     "ZAP - Praktische gids (oplossen).md",
