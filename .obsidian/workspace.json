@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Footer.md",
+                "file": "ZAP - Stap-voor-stap-handleidingen-(leren).md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "_Footer"
+              "title": "ZAP - Stap-voor-stap-handleidingen-(leren)"
             }
           }
         ]
@@ -171,13 +171,32 @@
   },
   "active": "871c4a6d54fc0073",
   "lastOpenFiles": [
-    "Home.md",
+    "zap 1/how-to-zap.md",
+    "how-to-zap.md",
+    "zap 1/docs/zap.png",
+    "zap 1/docs/regex-tester.png",
+    "zap 1/docs/plan-run.png",
+    "zap 1/docs/plan-edited.png",
+    "zap 1/docs/plan-created.png",
+    "zap 1/docs/new-plan.png",
+    "zap 1/docs/jre.png",
+    "zap 1/docs/context.png",
+    "zap 1/docs/context-edit.png",
+    "zap 1/docs/automation.png",
+    "zap 1/docs",
+    "zap 1/README.md",
+    "zap 1",
     "ZAP - Uitleg (begrijpen).md",
     "ZAP - Stap-voor-stap-handleidingen-(leren).md",
-    "ZAP - Referentiemateriaal-(Informatie).md",
     "ZAP - Praktische gids (oplossen).md",
+    "ZAP - Referentiemateriaal-(Informatie).md",
+    "Stap-voor-stap-handleidingen-(leren).md",
+    "Uitleg (begrijpen).md",
+    "Referentiemateriaal-(Informatie).md",
     "_Footer.md",
+    "Home.md",
     "Stap-voor-stap handleidingen (leren).md",
+    "Praktische gidsen (oplossen).md",
     "Referentiemateriaal.md"
   ]
 }
