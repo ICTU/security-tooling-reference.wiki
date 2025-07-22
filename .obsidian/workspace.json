@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "zap 1/Read Me van Nico (later verwijderen).md",
+                "file": "zap 1/how-to-zap van Frank W (later verwijderen).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Read Me van Nico (later verwijderen)"
+              "title": "how-to-zap van Frank W (later verwijderen)"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 393.5
   },
   "right": {
     "id": "35394f6030cd21b3",
@@ -171,9 +171,15 @@
   },
   "active": "871c4a6d54fc0073",
   "lastOpenFiles": [
+    "record-sequence.png",
+    "recorder-icoon.png",
+    "automation-plan-overview.png",
+    "zap-scanner-editor.png",
+    "ZAP - Praktische gids (oplossen).md",
+    "ZAP - Uitleg (begrijpen).md",
+    "ZAP - Stap-voor-stap-handleidingen-(leren).md",
     "zap 1/how-to-zap van Frank W (later verwijderen).md",
     "zap 1/Read Me van Nico (later verwijderen).md",
-    "ZAP - Stap-voor-stap-handleidingen-(leren).md",
     "how-to-zap.md",
     "zap 1/docs/zap.png",
     "zap 1/docs/regex-tester.png",
@@ -182,13 +188,8 @@
     "zap 1/docs/plan-created.png",
     "zap 1/docs/new-plan.png",
     "zap 1/docs/jre.png",
-    "zap 1/docs/context.png",
-    "zap 1/docs/context-edit.png",
-    "zap 1/docs/automation.png",
     "zap 1/docs",
     "zap 1",
-    "ZAP - Uitleg (begrijpen).md",
-    "ZAP - Praktische gids (oplossen).md",
     "ZAP - Referentiemateriaal-(Informatie).md",
     "Stap-voor-stap-handleidingen-(leren).md",
     "Uitleg (begrijpen).md",

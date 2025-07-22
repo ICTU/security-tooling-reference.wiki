@@ -121,8 +121,7 @@ At BVD, we use the automation framework which does the following:
 5. Reporting
    We output both HTML and XML. The XML is specifically for QualityTime.
 
-![zap-scanner-editor](images/zap-scanner-editor.png)
-
+![[zap-scanner-editor.png]]
 
 #### How do I create an automation plan?
 
@@ -137,17 +136,16 @@ Below you can see the BVD plan, which is easy to expand using the bar with the p
 A plan is minimally based on a context, which must always contain the base URL.
 In a context, you could also define things like authentication.
 
-![automation-plan-overview](images/automation-plan-overview.png)
 
+![[automation-plan-overview.png]]
 #### How do I record a sequence?
 
 Go to the script tab and add an existing script or create a new one. Otherwise, Click on the recorder icon in the toolbar to create a new sequence. It might take some searching, but the menu is definitely there.
 
-![recorder-icoon](images/recorder-icoon.png)
+![[recorder-icoon.png]]
 
 Fill in the form below and wait for Firefox to start, then click through the application and stop the recording.
-
-![record-sequence](images/record-sequence.png)
+![[record-sequence.png]]
 
 You will now see the new sequence under the menu scripts -> Sequence.
 Save the sequence somewhere (git dir) and include it in the automation script with the sequence-activeScan step.
