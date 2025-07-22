@@ -161,4 +161,4 @@ Extra.
 Make sure all URLs are correct and that the fragments that are variable, such as the MR in the pipeline, are replaced.
 The ZAP image has few tools build in so we need to use `sed` for example in the ci/cd pipeline.
 
-![[benerail.png]]
+[[benerail.png]]
