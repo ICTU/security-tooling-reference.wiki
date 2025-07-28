@@ -11,10 +11,14 @@
             "id": "871c4a6d54fc0073",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "zap 1/Read Me van Nico (later verwijderen).md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Read Me van Nico (later verwijderen)"
             }
           }
         ]
@@ -165,14 +169,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9a2f1c9b3320ad0e",
+  "active": "871c4a6d54fc0073",
   "lastOpenFiles": [
-    "signal vs whatsapp.jpeg",
-    "test.md",
-    "signal.md",
-    "zap 1/Read Me van Nico (later verwijderen).md",
-    "record-sequence.png",
     "how-to-zap-van-Frank-W-(later-verwijderen).md",
+    "zap 1/Read Me van Nico (later verwijderen).md",
+    "Home.md",
+    "test.md",
+    "signal vs whatsapp.jpeg",
+    "signal.md",
+    "record-sequence.png",
     "codecentric-logo.png",
     "benerail.png",
     "ZAP - Praktische gids (oplossen).md",
@@ -193,7 +198,6 @@
     "Uitleg (begrijpen).md",
     "Referentiemateriaal-(Informatie).md",
     "_Footer.md",
-    "Home.md",
     "Stap-voor-stap handleidingen (leren).md",
     "Praktische gidsen (oplossen).md",
     "Referentiemateriaal.md"

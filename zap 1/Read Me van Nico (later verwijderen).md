@@ -18,7 +18,7 @@ Een automation plan maakt gebruik van één of meerdere contexten. Een context r
 
 Voordat begonnen kan worden met het maken van een automation plan moet er eerst een context aangemaakt worden. Dat kan op verschillende manieren:
 
-Via 'New Context' ![context.png](docs/context.png) kan een nieuwe context aangemaakt worden die daarna door dubbel klikken op de zojuist aangemaakt context aangepast/uitgebreid kan worden: ![context-edit.png](docs/context-edit.png) Bijvoorbeeld door het toevoegen van urls.
+Via 'New Context' ![[docs/context.png]] kan een nieuwe context aangemaakt worden die daarna door dubbel klikken op de zojuist aangemaakt context aangepast/uitgebreid kan worden: ![context-edit.png](docs/context-edit.png) Bijvoorbeeld door het toevoegen van urls.
 
 Een andere manier is om via het 'Tools menu' met de 'Authentication Tester': ![authentication-tester.png](docs/authentication-tester.png) een context aan te maken met authenticatie settings. De tool zoekt uit wat de beste settings zijn en voegt die toe aan de context.
 
