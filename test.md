@@ -1,1 +1,3 @@
-![[signal vs whatsapp.jpeg]]
+![beschrijving](signal vs whatsapp.jpeg)
+
+hallo
