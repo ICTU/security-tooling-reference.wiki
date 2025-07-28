@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "zap 1/how-to-zap-van-Frank-W-(later-verwijderen).md",
+                "file": "ZAP - Praktische gids (oplossen).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "how-to-zap-van-Frank-W-(later-verwijderen)"
+              "title": "ZAP - Praktische gids (oplossen)"
             }
           }
         ]
@@ -171,11 +171,11 @@
   },
   "active": "9a2f1c9b3320ad0e",
   "lastOpenFiles": [
-    "zap 1/img/record-sequence.png",
-    "zap 1/how-to-zap-van-Frank-W-(later-verwijderen).md",
-    "zap 1/img/zap-scanner-editor.png",
-    "zap 1/img/automation-plan-overview.png",
-    "zap 1/Read Me van Nico (later verwijderen).md",
+    "how-to-zap-van-Frank-W-(later-verwijderen).md",
+    "img/record-sequence.png",
+    "img/zap-scanner-editor.png",
+    "img/automation-plan-overview.png",
+    "Read Me van Nico (later verwijderen).md",
     "benerail.png",
     "Home.md",
     "test.md",
@@ -184,14 +184,14 @@
     "codecentric-logo.png",
     "ZAP - Praktische gids (oplossen).md",
     "zap 1/how-to-zap van Frank W (later verwijderen).md",
-    "zap 1/img/recorder-icoon.png",
+    "img/recorder-icoon.png",
     "ZAP - Uitleg (begrijpen).md",
     "ZAP - Stap-voor-stap-handleidingen-(leren).md",
     "how-to-zap.md",
-    "zap 1/img/zap.png",
-    "zap 1/img/regex-tester.png",
-    "zap 1/img/plan-run.png",
-    "zap 1/img",
+    "img/zap.png",
+    "img/regex-tester.png",
+    "img/plan-run.png",
+    "img",
     "zap 1",
     "ZAP - Referentiemateriaal-(Informatie).md",
     "Stap-voor-stap-handleidingen-(leren).md",
