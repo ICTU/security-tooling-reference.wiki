@@ -7,7 +7,7 @@ https://www.zaproxy.org/download/
 
 Voor het opstarten van de tool is een Java JRE nodig (en niet een JDK) vanaf versie 11 anders volgt de melding: ![jre.png](docs/jre.png). 
 ![[jre.png]]
-
+![[alerts.png]]
 ## Contexten
 
 Als de tool is opgestart wordt het volgende scherm getoond: ![zap.png](docs/zap.png). 
