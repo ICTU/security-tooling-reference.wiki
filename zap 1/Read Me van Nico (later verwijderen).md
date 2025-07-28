@@ -10,7 +10,7 @@ Voor het opstarten van de tool is een Java JRE nodig (en niet een JDK) vanaf ver
 
 ## Contexten
 
-Als de tool is opgestart wordt het volgende scherm getoond: ![zap.png](docs/zap.png). 
+Als de tool is opgestart wordt het volgende scherm getoond: ![[docs/zap.png]]. 
 
 Zoals is te zien bestaat het scherm uit twee delen, in het bovenste deel kunnen scans handmatig opgestart worden tegen een draaiende applicatie. In het onderste deel kan een automation plan opgesteld worden die dan vervolgens ook opgestart kan worden.  ![automated.png](docs/automated.png) 
 
