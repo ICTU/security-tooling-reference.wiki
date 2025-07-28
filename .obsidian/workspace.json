@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "how-to-zap-van-Frank-W-(later-verwijderen).md",
+                "file": "Using Obsidian icw GitHub wiki.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "how-to-zap-van-Frank-W-(later-verwijderen)"
+              "title": "Using Obsidian icw GitHub wiki"
             }
           }
         ]
@@ -169,10 +169,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "871c4a6d54fc0073",
+  "active": "9a2f1c9b3320ad0e",
   "lastOpenFiles": [
-    "ZAP - Praktische gids (oplossen).md",
+    "img/Pasted image 20250728154335.png",
+    "wikilinks.md",
+    "Using Obsidian icw GitHub wiki.md",
     "how-to-zap-van-Frank-W-(later-verwijderen).md",
+    "ZAP - Praktische gids (oplossen).md",
     "img/record-sequence.png",
     "img/zap-scanner-editor.png",
     "img/automation-plan-overview.png",
