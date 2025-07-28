@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Using Obsidian icw GitHub wiki.md",
+                "file": "Read Me van Nico (later verwijderen).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Using Obsidian icw GitHub wiki"
+              "title": "Read Me van Nico (later verwijderen)"
             }
           }
         ]
@@ -169,19 +169,60 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9a2f1c9b3320ad0e",
+  "floating": {
+    "id": "4788ec2a57a879fc",
+    "type": "floating",
+    "children": [
+      {
+        "id": "8508197844857afc",
+        "type": "window",
+        "children": [
+          {
+            "id": "b809841526cd4ecc",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "2da8e362a8ca916c",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "ZAP - Stap-voor-stap-handleidingen-(leren).md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "ZAP - Stap-voor-stap-handleidingen-(leren)"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 1680,
+        "y": -963,
+        "width": 1374,
+        "height": 1346,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "871c4a6d54fc0073",
   "lastOpenFiles": [
+    "how-to-zap-van-Frank-W-(later-verwijderen).md",
+    "ZAP - Referentiemateriaal-(Informatie).md",
+    "ZAP - Praktische gids (oplossen).md",
+    "Read Me van Nico (later verwijderen).md",
+    "ZAP - Stap-voor-stap-handleidingen-(leren).md",
+    "Using Obsidian icw GitHub wiki.md",
+    "Home.md",
     "img/Pasted image 20250728154335.png",
     "wikilinks.md",
-    "Using Obsidian icw GitHub wiki.md",
-    "how-to-zap-van-Frank-W-(later-verwijderen).md",
-    "ZAP - Praktische gids (oplossen).md",
     "img/record-sequence.png",
     "img/zap-scanner-editor.png",
     "img/automation-plan-overview.png",
-    "Read Me van Nico (later verwijderen).md",
     "benerail.png",
-    "Home.md",
     "test.md",
     "signal vs whatsapp.jpeg",
     "signal.md",
@@ -189,14 +230,11 @@
     "zap 1/how-to-zap van Frank W (later verwijderen).md",
     "img/recorder-icoon.png",
     "ZAP - Uitleg (begrijpen).md",
-    "ZAP - Stap-voor-stap-handleidingen-(leren).md",
     "how-to-zap.md",
     "img/zap.png",
     "img/regex-tester.png",
-    "img/plan-run.png",
     "img",
     "zap 1",
-    "ZAP - Referentiemateriaal-(Informatie).md",
     "Stap-voor-stap-handleidingen-(leren).md",
     "Uitleg (begrijpen).md",
     "Referentiemateriaal-(Informatie).md",

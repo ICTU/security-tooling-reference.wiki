@@ -2,24 +2,14 @@
 
 ## Overview
 
-The OWASP Zed Attack Proxy (ZAP) is an open-source web application security scanner. It is intended to be used by both those new to application security as well as professional penetration testers. In this project, ZAP is used to automatically find security vulnerabilities in the BVD application during development and testing.
+The OWASP Zed Attack Proxy (ZAP) is an open-source web application security scanner. It is intended to be used by both those new to application security as well as professional penetration testers. In this project, ZAP is used to automatically find security vulnerabilities in the application during development and testing.
 
 The ZAP scanner in this project is configured to run an automation plan from the ci/cd pipeline, it runs the following:
 - Execute predefined sequences of actions using a Zest script.
 - Scan the application's API using the OpenAPI specifications.
 - Perform a spider scans to discover all the exposed resources.
 - Run active and passive security scans across the api and the discovered resources from the spider scan.
-- Generate reports in both machine-readable (XML) and human-readable (HTML) formats so it is accessible in the ICTU Qualitytime tool.
-
-### Known limitations
-
-**Important: PATCH HTTP method is not supported in ZAP sequences (bvd-happy-flow.zst).**
-
-When attempting to use PATCH in a sequence, the sequence will stop at the overview. If you try to implement PATCH via another route, you will encounter the following error:
-
-```
-java.lang.IllegalArgumentException: Method not supported: PATCH
-```
+- Generate reports in both machine-readable (XML) and human-readable (HTML) formats so it is accessible in Quality-time.
 
 
 ## ZAP Scan in GitLab CI/CD
@@ -31,12 +21,12 @@ The ZAP scan is integrated into the GitLab CI/CD pipeline as a job in the `.gitl
 3. Executes for both merge requests and the main branch.
 4. Sets environment variables based on the context (merge request or main branch)
 5. Performs variable replacements in the configuration files.
-6. Runs the ZAP scan using the zap.sh command with the bvd-zap-scan.yaml automation plan.
+6. Runs the ZAP scan using the zap.sh command with the zap-scan.yaml automation plan.
 7. Stores the reports as artifacts, which can be accessed from the GitLab UI.
 
 ### The automation plan
 
-The ZAP scan is configured using the `bvd-zap-scan.yaml` file, which defines:
+The ZAP scan is configured using the zap-scan.yaml` file, which defines:
 - The application context (URLs, authentication, session management)
 - Various scan jobs (passive scan, script execution, OpenAPI scanning, spider scanning, etc.)
 - Report generation settings
@@ -96,15 +86,6 @@ Every time we make an adjustment to the ZAP scanner or its configuration, we inc
 Go to https://www.zaproxy.org/download/ and find the right distribution for your OS.
 Note: You need JRE version 11 or higher.
 
-#### Where can I find more information, what's useful to look at?
-
-On the ZAP proxy site, you can find a lot of information, although it's sometimes a bit hidden.
-Information about what you can use with the automation framework can be found here, for example: https://www.zaproxy.org/docs/desktop/addons/automation-framework/
-
-ZAP proxy is quite complex when you start from scratch, so it's helpful to watch the YouTube videos: https://www.zaproxy.org/videos/
-It will help avoid mistakes.
-ZAP also has a Google Group with helpful information, searching the group will usually find enough leads to continue.
-The groups can be found here: https://groups.google.com/g/zaproxy-users
 
 #### What do we do at BVD?
 

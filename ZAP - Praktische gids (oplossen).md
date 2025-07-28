@@ -8,7 +8,7 @@ Dat de environment variables lokaal anders zijn dan in de pipeline en dat je hie
 
 Naast HTTP GET, HTTP POST en HTTP PUT zijn er nog meer [request methods](https://en.wikipedia.org/wiki/HTTP#Request_methods) zoals HTTP PATCH. ZAP kan hiermee (nog, 2025) niet mee omgaan.
 
-https://github.com/zaproxy/community-scripts
+
 
 ### Known limitations
 

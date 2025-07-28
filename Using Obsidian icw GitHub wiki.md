@@ -2,6 +2,31 @@
 pull repo locally using git clone
 
 create git ignore
+```
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+__MACOSX/
+
+# Obsidian editor config
+.obsidian/
+
+# VS Code workspace settings
+.vscode/
+
+# Temporary or backup files
+*.swp
+*.swo
+*.tmp
+*~
+
+# Thumbnails or cache
+Thumbs.db
+ehthumbs.db
+```
 
  git remote set-url origin git@github.com:ICTU/security-tooling-reference.wiki
 
