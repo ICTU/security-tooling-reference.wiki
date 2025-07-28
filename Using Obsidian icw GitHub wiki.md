@@ -11,8 +11,10 @@ Install GIT plugin
 change settings in Obsidian
 
 1. In the Obsidian settings, go to ‘Files and links’ under ‘Options’ and change the setting ‘new link format’ to ‘absolute path in vault’.
-2. In the same window disable the setting ‘use [[wikilinks]]’.
+2. In the same window disable the setting 'use wikilinks'.
 
 GitHub can make use of the standard markdown links, which does remove the ‘!’. When using this setting with absolute paths, the lack of forward slash in the path does not seem to matter.
+
+
 
 ![](img/Pasted%20image%2020250728154335.png)
