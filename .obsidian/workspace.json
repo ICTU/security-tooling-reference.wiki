@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "zap 1/Read Me van Nico (later verwijderen).md",
+                "file": "test.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Read Me van Nico (later verwijderen)"
+              "title": "test"
             }
           }
         ]
@@ -171,6 +171,9 @@
   },
   "active": "871c4a6d54fc0073",
   "lastOpenFiles": [
+    "signal vs whatsapp.jpeg",
+    "zap 1/Read Me van Nico (later verwijderen).md",
+    "test.md",
     "record-sequence.png",
     "how-to-zap-van-Frank-W-(later-verwijderen).md",
     "codecentric-logo.png",
@@ -182,7 +185,6 @@
     "zap-scanner-editor.png",
     "ZAP - Uitleg (begrijpen).md",
     "ZAP - Stap-voor-stap-handleidingen-(leren).md",
-    "zap 1/Read Me van Nico (later verwijderen).md",
     "how-to-zap.md",
     "zap 1/docs/zap.png",
     "zap 1/docs/regex-tester.png",

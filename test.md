@@ -1,0 +1,1 @@
+![[signal vs whatsapp.jpeg]]
