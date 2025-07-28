@@ -5,7 +5,7 @@
 Een OS specifieke variant van de ZAP Desktop Tool kan opgehaald worden van:
 https://www.zaproxy.org/download/
 
-Voor het opstarten van de tool is een Java JRE nodig (en niet een JDK) vanaf versie 11 anders volgt de melding: (![[docs/jre.png]]). 
+Voor het opstarten van de tool is een Java JRE nodig (en niet een JDK) vanaf versie 11 anders volgt de melding: ![[docs/jre.png]]. 
 
 
 ## Contexten
@@ -39,7 +39,7 @@ Daarnaast kan het plan verder uitgebreid worden met een nieuwe job via de 'Add J
 
 ### Aandachtspunten
 
-Zoals gesteld dient in het bovenste deel van het scherm de contexten gedefinieerd te worden en kunnen die dan gebruikt worden in het onderste Automation deel van het scherm. Echter, de overgenomen context in een Automation plan is een kopie van de oorspronkelijke context en geen referentie dus een aanpassing in een van beiden komt niet terug in de ander. De vervelende bijkomstigheid hierbij is is dat de Automation plan context minder aanpassingsmogelijkheden heeft. ![automation-context-edit.png](docs/automation-context-edit.png)
+Zoals gesteld dient in het bovenste deel van het scherm de contexten gedefinieerd te worden en kunnen die dan gebruikt worden in het onderste Automation deel van het scherm. Echter, de overgenomen context in een Automation plan is een kopie van de oorspronkelijke context en geen referentie dus een aanpassing in een van beiden komt niet terug in de ander. De vervelende bijkomstigheid hierbij is is dat de Automation plan context minder aanpassingsmogelijkheden heeft. ![[[automation-context-edit.png](]]docs/automation-context-edit.png]]
 Het advies hierbij is dan ook om de context op voorhand zo goed mogelijk te configureren voordat het gebruikt wordt in een Automation plan.
 
 Dit geldt ook voor andere zaken bijvoorbeeld het configureren van een Active Scan via het 'Tools' menu.
@@ -58,4 +58,4 @@ De beste manier (tot nu toe) voor het aanpassen/uitbreiden van een context in ee
 
 ## Aanvullend
 
-Een andere handige tool, naast de 'Authentication Tester' is de 'Regular Expression Tester': ![regex-tester.png](docs/regex-tester.png). Deze tool wordt standaard niet geïnstalleerd maar dat kan via de 'Manage Add-ons' optie toegevoegd worden: ![addons.png](docs/addons.png).
+Een andere handige tool, naast de 'Authentication Tester' is de 'Regular Expression Tester': ![[docs/regex-tester.png]]. Deze tool wordt standaard niet geïnstalleerd maar dat kan via de 'Manage Add-ons' optie toegevoegd worden: ![[docs/addons.png]].
