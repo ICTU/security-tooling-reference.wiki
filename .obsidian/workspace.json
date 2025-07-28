@@ -11,14 +11,10 @@
             "id": "871c4a6d54fc0073",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "test.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "test"
+              "title": "New tab"
             }
           }
         ]
@@ -169,11 +165,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "871c4a6d54fc0073",
+  "active": "9a2f1c9b3320ad0e",
   "lastOpenFiles": [
     "signal vs whatsapp.jpeg",
-    "signal.md",
     "test.md",
+    "signal.md",
     "zap 1/Read Me van Nico (later verwijderen).md",
     "record-sequence.png",
     "how-to-zap-van-Frank-W-(later-verwijderen).md",
