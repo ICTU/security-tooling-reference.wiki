@@ -7,7 +7,7 @@ https://www.zaproxy.org/download/
 
 Voor het opstarten van de tool is een Java JRE nodig (en niet een JDK) vanaf versie 11 anders volgt de melding: ![[docs/jre.png]]. 
 
-
+![test](docs/jre.png)
 ## Contexten
 
 Als de tool is opgestart wordt het volgende scherm getoond: ![[docs/zap.png]]. 
@@ -18,13 +18,14 @@ Een automation plan maakt gebruik van één of meerdere contexten. Een context r
 
 Voordat begonnen kan worden met het maken van een automation plan moet er eerst een context aangemaakt worden. Dat kan op verschillende manieren:
 
-Via 'New Context' ![[docs/context.png]] kan een nieuwe context aangemaakt worden die daarna door dubbel klikken op de zojuist aangemaakt context aangepast/uitgebreid kan worden: ![context-edit.png](docs/context-edit.png) Bijvoorbeeld door het toevoegen van urls.
+Via 'New Context' ![[docs/context.png]] kan een nieuwe context aangemaakt worden die daarna door dubbel klikken op de zojuist aangemaakt context aangepast/uitgebreid kan worden: ![[docs/context-edit.png]]
+ Bijvoorbeeld door het toevoegen van urls.
 
-Een andere manier is om via het 'Tools menu' met de 'Authentication Tester': ![authentication-tester.png](docs/authentication-tester.png) een context aan te maken met authenticatie settings. De tool zoekt uit wat de beste settings zijn en voegt die toe aan de context.
+Een andere manier is om via het 'Tools menu' met de 'Authentication Tester': ![[docs/authentication-tester.png]] een context aan te maken met authenticatie settings. De tool zoekt uit wat de beste settings zijn en voegt die toe aan de context.
 
 ## Automation
 
-Als er een context is aangemaakt kan die gebruikt worden voor het maken van een automation plan via het Automation tabblad ![automation.png](docs/automation.png)
+Als er een context is aangemaakt kan die gebruikt worden voor het maken van een automation plan via het Automation tabblad ![[docs/automation.png]]
 
 In het Automation tabblad kan een nieuw plan aangemaakt ![new-plan.png](docs/new-plan.png) worden waarin één (of meerdere) contexten en een job geselecteerd moeten worden. Na opslaan worden het plan met de gekozen contexten en jobs getoond: ![plan-created.png](docs/plan-created.png) 
 
