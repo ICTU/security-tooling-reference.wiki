@@ -81,13 +81,8 @@ This is a brief summary of how to use the ZAP scanner.
 Every time we make an adjustment to the ZAP scanner or its configuration, we include it in this guide.
 
 
-#### Where do I get the Zap scanner editor?
 
-Go to https://www.zaproxy.org/download/ and find the right distribution for your OS.
-Note: You need JRE version 11 or higher.
-
-
-#### What do we do at BVD?
+#### What do we do at my project?
 
 At BVD, we use the automation framework which does the following:
 

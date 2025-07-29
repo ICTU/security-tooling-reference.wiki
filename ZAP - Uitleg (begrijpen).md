@@ -16,11 +16,18 @@ Meer info: https://en.wikipedia.org/wiki/ZAP_(software)
 De ZAP-standalone-client heeft een steile leercurve. Belangrijk om te weten is dat deze tool twee doelen dient: het ad-hoc uitvoeren van een onderzoek/aanval en het bouwen van een geautomatiseerde test die later wordt gebruikt in bv een pipeline-script.
 
 # Automation plan
-Dit laatste kan het best gedaan worden door middel van een zogenaamd automation plan. Dit is een .yaml-script dat je kan uitvoeren in je pipeline. Door het gebruiken van een automation plan kun je ook rapportages genereren.
+Dit laatste kan het best gedaan worden door middel van een zogenaamd automation plan. Dit is een **.yaml-script** dat je kan uitvoeren in je pipeline. Door het gebruiken van een automation plan kun je ook rapportages genereren.
 
-# Acties
+In een automation plan zitten omgevingsvariabelen (env) en jobs. De jobs zijn de stappen die worden uitgevoerd.
+script = een job die het script importeert (meer om de locatie in te laden)
+
+# Acties / jobs
 ZAP kent meerdere acties (vaak scans genoemd), de belangrijkste zijn: passive scan en active scan. Waarbij de eerste een onderzoek is om te kijken welke URLS en links er te vinden zijn en de tweede is meer een aanval op die URL's. Active scan is dus een verwarrende naamgeving.
 
+- open api - scant swagger
+- spider
+- ajax spider
+- sequence. active scan = uitvoer van het ZEST script
 # env - omgevingsvariabelen
 
 # ZEST - ZAP's eigen automation
