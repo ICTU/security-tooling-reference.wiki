@@ -1,19 +1,29 @@
-Pagina waar bronnen verzameld worden met nuttige en aanvullende kennis over ZAP.
+Deze pagina bevat een overzicht van nuttige bronnen voor wie zich verder wil verdiepen in ZAP (Zed Attack Proxy), met name in aanvulling op de reguliere documentatie en tutorials. De focus ligt op aanvullende kennis, community-bijdragen en verdiepende uitleg.
 
-Een belangrijke bron is de pagina met alle video's van ZAP, zie https://www.zaproxy.org/videos/
+## Officiële bronnen
 
-Verder: https://www.zaproxy.org/getting-started/
+- **Startgids ZAP**  
+    De officiële introductiepagina voor nieuwe gebruikers van ZAP, met uitleg over installatie en de eerste stappen:  
+    [https://www.zaproxy.org/getting-started/](https://www.zaproxy.org/getting-started/)
+    
+- **Video’s en demonstraties**  
+    Een uitgebreide bibliotheek van tutorials, demo’s en presentaties over ZAP op de officiële videosite:  
+    [https://www.zaproxy.org/videos/](https://www.zaproxy.org/videos/)
+    
+- **Automation Framework documentatie**  
+    Voor gebruikers die ZAP willen integreren in een geautomatiseerde testpipeline is het Automation Framework cruciaal. Uitleg en voorbeelden zijn hier te vinden:  
+    [https://www.zaproxy.org/docs/desktop/addons/automation-framework/](https://www.zaproxy.org/docs/desktop/addons/automation-framework/)
+    
+- **Community Scripts Repository**  
+    ZAP beschikt over een verzameling community-geschreven scripts die uiteenlopende functionaliteit toevoegen of automatiseren:  
+    [https://github.com/zaproxy/community-scripts](https://github.com/zaproxy/community-scripts)
+    
 
+## Community en ondersteuning
 
-https://github.com/zaproxy/community-scripts
+- **ZAP Google Group**  
+    Een actieve gebruikersgroep met veelgestelde vragen, tips en oplossingen van andere ZAP-gebruikers:  
+    [https://groups.google.com/g/zaproxy-users](https://groups.google.com/g/zaproxy-users)
+    
 
-
-#### Where can I find more information, what's useful to look at?
-
-On the ZAP proxy site, you can find a lot of information, although it's sometimes a bit hidden.
-Information about what you can use with the automation framework can be found here, for example: https://www.zaproxy.org/docs/desktop/addons/automation-framework/
-
-ZAP proxy is quite complex when you start from scratch, so it's helpful to watch the YouTube videos: https://www.zaproxy.org/videos/
-It will help avoid mistakes.
-ZAP also has a Google Group with helpful information, searching the group will usually find enough leads to continue.
-The groups can be found here: https://groups.google.com/g/zaproxy-users
+Let op: veel informatie staat verspreid op verschillende onderdelen van de officiële site. Het loont dus om goed te zoeken of gebruik te maken van de zoekfunctie op [https://www.zaproxy.org](https://www.zaproxy.org).
