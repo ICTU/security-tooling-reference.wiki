@@ -17,7 +17,7 @@ java.lang.IllegalArgumentException: Method not supported: PATCH
 
 ## Installatie
 
-Een OS specifieke variant van de ZAP Desktop Tool kan opgehaald worden van:
+Een OS-specifieke variant van de ZAP Desktop Tool kan opgehaald worden van:
 https://www.zaproxy.org/download/
 
 Voor het opstarten van de tool is een Java JRE nodig (en niet een JDK) vanaf versie 11 anders volgt de melding: . 

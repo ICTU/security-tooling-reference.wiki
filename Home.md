@@ -16,3 +16,5 @@ Zed Attack Proxy (ZAP) is een open-source tool die gebruikt wordt voor het teste
 - [[ZAP - Stap-voor-stap-handleidingen-(leren)]]
 - [[ZAP - Praktische gids (oplossen)]]
 - [[ZAP - Referentiemateriaal-(Informatie)]]
+
+Deze Wiki is samengesteld door en [arrez](https://github.com/arrez) [Sebastiaan127001](https://github.com/Sebastiaan127001) met input van [martijndevrieze](https://github.com/martijndevrieze)en [just-frank-it](https://github.com/just-frank-it)en nico.
