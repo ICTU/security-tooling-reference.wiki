@@ -19,6 +19,8 @@ Deze pagina bevat een overzicht van nuttige bronnen voor wie zich verder wil ver
     [https://github.com/zaproxy/community-scripts](https://github.com/zaproxy/community-scripts)
     
 
+- **Zest Scripting**: For more information on Zest scripting, refer to the [Zest GitHub repository](https://github.com/zaproxy/zest).
+
 ## Community en ondersteuning
 
 - **ZAP Google Group**  
