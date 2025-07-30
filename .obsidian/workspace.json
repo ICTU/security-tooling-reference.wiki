@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Using Obsidian icw GitHub wiki.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "Using Obsidian icw GitHub wiki"
+            }
+          },
+          {
+            "id": "c73e0fe81a17cf0a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gebruik maken van het Diataxis framework..md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Gebruik maken van het Diataxis framework."
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "bc2cb3ff0e3cb5f3",
@@ -114,7 +129,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Gebruik maken van het Diataxis framework..md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -124,7 +139,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Home"
+              "title": "Backlinks for Gebruik maken van het Diataxis framework."
             }
           },
           {
@@ -162,13 +177,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md",
+                "file": "Gebruik maken van het Diataxis framework..md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Home"
+              "title": "Outline of Gebruik maken van het Diataxis framework."
             }
           }
         ],
@@ -189,8 +204,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "871c4a6d54fc0073",
+  "active": "c73e0fe81a17cf0a",
   "lastOpenFiles": [
+    "Using Obsidian icw GitHub wiki.md",
+    "Gebruik maken van het Diataxis framework..md",
+    "Home.md",
     "Read Me van Nico (LATER VERWIJDEREN).md",
     "how-to-zap-van-Frank-W  (LATER VERWIJDEREN).md",
     "Gespreksnotities Sebas (LATER VERWIJDEREN).md",
@@ -198,8 +216,6 @@
     "ZAP - Stap-voor-stap-handleidingen-(leren).md",
     "ZAP - Referentiemateriaal-(Informatie).md",
     "ZAP - Praktische gids (oplossen).md",
-    "Using Obsidian icw GitHub wiki.md",
-    "Home.md",
     "img/Pasted image 20250728160955.png",
     "img/Pasted image 20250728160826.png",
     "img/Pasted image 20250728154335.png",
