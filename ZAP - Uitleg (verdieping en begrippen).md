@@ -18,7 +18,7 @@ Meer info: https://en.wikipedia.org/wiki/ZAP_(software)
 - REST API voor scripting en externe aansturing
 - Plugin-architectuur met uitbreidingen voor o.a. Selenium, HUD, Docker
 # ZAP client
-De ZAP-standalone-client heeft een steile leercurve. Belangrijk om te weten is dat deze tool twee doelen dient: het ad-hoc uitvoeren van een onderzoek/aanval en het bouwen van een geautomatiseerde test die later wordt gebruikt in bv een pipeline-script. Meer info [Download en installatie](ZAP%20-%20Praktische%20gids%20(oplossen).md#Download%20en%20installatie)
+De ZAP-standalone-client heeft een steile leercurve. Belangrijk om te weten is dat deze tool twee doelen dient: het ad-hoc uitvoeren van een onderzoek/aanval en het bouwen van een geautomatiseerde test die later wordt gebruikt in bv een pipeline-script. Meer info [Download en installatie](ZAP%20-%20Praktische%20gids%20(how-to).md#Download%20en%20installatie)
 # Automation plan
 Dit laatste kan het best gedaan worden door middel van een zogenaamd automation plan. Dit is een **.yaml-script** dat je kan uitvoeren in je pipeline. Door het gebruiken van een automation plan kun je ook rapportages genereren.
 
@@ -92,7 +92,7 @@ jobs:
     
 - De interpolatie gebeurt **eenmalig** bij het laden van het automation plan; dynamische aanpassing tijdens runtime is niet mogelijk.
 
-Meer informatie: [Officiële bronnen](ZAP%20-%20Referentiemateriaal-(Informatie).md#Officiële%20bronnen)
+Meer informatie: [Officiële bronnen](ZAP%20-%20Referenties%20en%20Links.md#Officiële%20bronnen)
 
 # Zest - ZAP's eigen automation
 ## Wat is ZEST?
@@ -112,4 +112,4 @@ Zest wordt vaak gebruikt voor:
 
 Zest ondersteunt conditionele logica (zoals if-statements), logging, loops, en integratie met andere ZAP-functies zoals scan rules en contexten.
 
-Meer informatie: [Officiële bronnen](ZAP%20-%20Referentiemateriaal-(Informatie).md#Officiële%20bronnen)
+Meer informatie: [Officiële bronnen](ZAP%20-%20Referenties%20en%20Links.md#Officiële%20bronnen)

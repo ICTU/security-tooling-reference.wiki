@@ -3,20 +3,20 @@ Deze wiki is opgezet omdat het, met name met ZAP, moeilijk is om met deze tools 
 # ZAP - Zed Attack Proxy
 Zed Attack Proxy (ZAP) is een open-source tool die gebruikt wordt voor het testen van de beveiliging van webapplicaties. ZAP fungeert als een proxy tussen je browser en de server, waardoor je het verkeer kunt analyseren en manipuleren om kwetsbaarheden te vinden, zoals XSS en SQL-injecties. ZAP biedt functies als automatische scans, handmatige testen, rapportage en uitbreidbare plug-ins. Het integreert goed in CI/CD-processen en ondersteunt API-tests. 
 Meer informatie: 
-[ZAP algemeen](ZAP%20-%20Uitleg%20(begrijpen).md#ZAP%20algemeen)
-- [[ZAP - Uitleg (begrijpen)]]
-- [[ZAP - Stap-voor-stap-handleidingen-(leren)]]
-- [[ZAP - Praktische gids (oplossen)]]
-- [[ZAP - Referentiemateriaal-(Informatie)]]
+[ZAP algemeen](ZAP%20-%20Uitleg%20(verdieping%20en%20begrippen).md#ZAP%20algemeen)
+- [[ZAP - Uitleg (verdieping en begrippen)]]
+- [[ZAP - Stap-voor-stap-handleidingen (tutorials)]]
+- [[ZAP - Praktische gids (how-to)]]
+- [[ZAP - Referenties en Links]]
 # Dependency-Track 
 Dependency-Track is een applicatie die los staat van je pipeline en SBoM ontvangt en de securitydatabase periodiek bevraagd om te bepalen of de softwarecomponenten in uit de SBoM kwetsbaarheden bevat. In een SBoM kunnen zowel container images als softwarebibliotheken worden opgenomen. Ook al lijken de namen sterk op elkaar, deze tool moet niet verward worden met de onderstaande. Ze hebben overlap maar ook verschillen.
-- [[DT - Uitleg (begrijpen)]]
-- [[DT - Stap-voor-stap-handleidingen-(leren)]]
-- [[DT - Praktische gids (oplossen)]]
-- [[DT - Referentiemateriaal-(Informatie)]]
+- [[DT - Uitleg (verdieping en begrippen)]]
+- [[DT - Stap-voor-stap-handleidingen (tutorials)]]
+- [[DT - Praktische gids (how-to)]]
+- [[DT - Referenties en Links]]
 # OWASP dependency-check 
 OWASP dependency-check is een tool die draait in een ontwikkelpipeline en inventariseert welke externe softwarebibliotheken bekende kwetsbaarheden bevat door deze op te zoeken in de securitydatabase. 
-- [[OPD - Uitleg (begrijpen)]]
-- [[OPD - Stap-voor-stap-handleidingen-(leren)]]
-- [[OPD - Praktische gids (oplossen)]]
-- [[OPD - Referentiemateriaal-(Informatie)]]
+- [[OPD - Uitleg (verdieping en begrippen)]]
+- [[OPD - Stap-voor-stap-handleidingen (tutorials)]]
+- [[OPD - Praktische gids (how-to)]]
+- [[OPD - Referenties en Links]]
