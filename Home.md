@@ -1,4 +1,4 @@
-Deze wiki is samengesteld door [arrez](https://github.com/arrez) en [Sebastiaan127001](https://github.com/Sebastiaan127001) met input van [martijndevrieze](https://github.com/martijndevrieze) en [just-frank-it](https://github.com/just-frank-it) en [nhoop](https://github.com/nhoop.
+Deze wiki is samengesteld door [arrez](https://github.com/arrez) en [Sebastiaan127001](https://github.com/Sebastiaan127001) met input van [martijndevrieze](https://github.com/martijndevrieze) en [just-frank-it](https://github.com/just-frank-it) en [nhoop](https://github.com/nhoop).
 # ZAP - Zed Attack Proxy
 Zed Attack Proxy (ZAP) is een open-source tool die gebruikt wordt voor het testen van de beveiliging van webapplicaties. ZAP fungeert als een proxy tussen je browser en de server, waardoor je het verkeer kunt analyseren en manipuleren om kwetsbaarheden te vinden, zoals XSS en SQL-injecties. ZAP biedt functies als automatische scans, handmatige testen, rapportage en uitbreidbare plug-ins. Het integreert goed in CI/CD-processen en ondersteunt API-tests. Meer informatie: [[ZAP Algemeen | Uitleg (begrijpen)#ZAP algemeen]]
 - [[ZAP - Uitleg (begrijpen)]]
