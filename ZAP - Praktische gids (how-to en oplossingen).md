@@ -170,6 +170,7 @@ De HTTP 303-redirect bevat in de response-header een `Location`-veld met de URL 
 
 1. **Maak een variabele aan via `Edit Assignment`**  
    Voeg in je script een `Edit: Set Variable` stap toe.
+
 ![](img/zap-demo-10.png)
 
 3. **Lees de `Location`-header uit de response**  
