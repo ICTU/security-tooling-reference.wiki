@@ -15,15 +15,6 @@ betekent niet dat je dit gelijk in je automation plan context ook ziet
 
  
 
-variabelen in sequence worden niet overgenomen uit automation plan!
-
-  
-
-dus shell script maken met `envsubst`
-
-  
-![](Pasted%20image%2020250728160826.png)
-
 
 get 
 

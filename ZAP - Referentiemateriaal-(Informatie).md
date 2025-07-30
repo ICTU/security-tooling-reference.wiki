@@ -12,14 +12,18 @@ Deze pagina bevat een overzicht van nuttige bronnen voor wie zich verder wil ver
     
 - **Automation Framework documentatie**  
     Voor gebruikers die ZAP willen integreren in een geautomatiseerde testpipeline is het Automation Framework cruciaal. Uitleg en voorbeelden zijn hier te vinden:  
-    [https://www.zaproxy.org/docs/desktop/addons/automation-framework/](https://www.zaproxy.org/docs/desktop/addons/automation-framework/)
+    [ZAP Automation Framework](https://www.zaproxy.org/docs/desktop/addons/automation-framework/)
+    
+	[Officiële uitleg over omgevingsvariabelen in automation framework](https://www.zaproxy.org/docs/desktop/addons/automation-framework/environment/)
+	
+    [Veelgestelde vragen over variabelen in ZAP Automation](https://www.zaproxy.org/faq/how-can-i-set-variables-in-the-automation-framework/)
     
 - **Community Scripts Repository**  
     ZAP beschikt over een verzameling community-geschreven scripts die uiteenlopende functionaliteit toevoegen of automatiseren:  
     [https://github.com/zaproxy/community-scripts](https://github.com/zaproxy/community-scripts)
     
-
-- **Zest Scripting**: For more information on Zest scripting, refer to the [Zest GitHub repository](https://github.com/zaproxy/zest).
+- **Zest Scripting**
+	Voor meer info over Zest scripting, bekijk de [Zest GitHub repository](https://github.com/zaproxy/zest) en de [Zest-documentatie](https://www.zaproxy.org/docs/desktop/addons/zest/).
 
 ## Community en ondersteuning
 
