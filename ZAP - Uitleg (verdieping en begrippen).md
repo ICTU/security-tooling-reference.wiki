@@ -1,15 +1,15 @@
 # ZAP algemeen
-ZAP is een open source tool die fungeert als een kleine, geautomatiseerde penetratietest in de pipeline. Het is een tool die, net als bij testautomatiseringsscripts, een serie acties uitvoert op de applicatie-onder-test (SUT) om te onderzoeken of deze applicatie beveiligingskwetsbaarheden heeft. Het is niet representatief voor een echte penetratietest maar dit kan wel een goede voorbereiding zijn. Het is bedoeld voor zowel mensen die nieuw zijn op het gebied van applicatiebeveiliging als professionele penetratietesters.
+ZAP is een open source tool die fungeert als een kleine, geautomatiseerde penetratietest in de pipeline. Het is een tool die, net als bij testautomatiseringsscripts, een serie acties uitvoert op de system-onder-test (SUT) om te onderzoeken of deze applicatie beveiligingskwetsbaarheden heeft. Het is niet representatief voor een echte penetratietest maar dit kan wel een goede voorbereiding zijn. Het is bedoeld voor zowel mensen die nieuw zijn op het gebied van applicatiebeveiliging als professionele penetratietesters die ter plekke een eerste analyse willen doen.
 ZAP staat voor Zed Attack Proxy en werkt dus als een proxy. Het opereert, net als een man-in-the-middel-aanval (MITM), tussen de browser en het testobject. 
 
-De ZAP-scanner is geconfigureerd om een automatiseringsplan uit te voeren vanuit de ci/cd-pijplijn. Het voert het volgende uit:
+ZAP kan geconfigureerd worden om een stappenplan (automation plan) uit te voeren vanuit de CI/CD-pijplijn. Het kan onderstaande acties uitvoeren.
 - Voer vooraf gedefinieerde reeksen acties uit met behulp van een Zest-script.
 - De API van de applicatie scannen met behulp van de OpenAPI-specificaties.
 - Een spiderscan uitvoeren om alle blootgestelde bronnen te ontdekken.
 - Actieve en passieve beveiligingsscans uitvoeren op de API en de bronnen die zijn ontdekt tijdens de spiderscan.
 - Rapporten genereren in zowel machinaal leesbare (XML) als menselijk leesbare (HTML) formaten, zodat deze toegankelijk zijn in Quality-time.
 ## Geschiedenis en achtergrond
-ZAP is ontstaan als een fork van Paros Proxy en is sinds 2010 uitgegroeid tot een van de meest gebruikte open source webapplicatie securityscanners. Het is vooral populair onder QA-engineers, ethical hackers en DevOps-teams vanwege de combinatie van gebruiksgemak en functionaliteit.
+ZAP is ontstaan als een fork van Paros Proxy en is sinds 2010 uitgegroeid tot een van de meest gebruikte open source webapplicatie securityscanners. Het is vooral populair onder QA-engineers, ethical hackers en DevOps-teams vanwege de combinatie van open source en uitgebreide functionaliteit.
 Meer info: https://en.wikipedia.org/wiki/ZAP_(software)
 ## Belangrijkste kenmerken
 - Ondersteuning voor zowel handmatige als geautomatiseerde security tests
@@ -18,9 +18,10 @@ Meer info: https://en.wikipedia.org/wiki/ZAP_(software)
 - REST API voor scripting en externe aansturing
 - Plugin-architectuur met uitbreidingen voor o.a. Selenium, HUD, Docker
 # ZAP client
-De ZAP-standalone-client heeft een steile leercurve. Belangrijk om te weten is dat deze tool twee doelen dient: het ad-hoc uitvoeren van een onderzoek/aanval en het bouwen van een geautomatiseerde test die later wordt gebruikt in bv een pipeline-script. Meer info [Download en installatie](ZAP%20-%20Praktische%20gids%20(how-to).md#Download%20en%20installatie)
+De ZAP-client wordt gebruikt voor ad hoc onderzoeken en het maken van testautomatisering (automation plan) die later gebruikt kan worden in een pipeline. Deze  standalone applicatie heeft een zeer steile leercurve en werkt niet inuïtief. Dit is de aanleiding om deze wiki op te zetten. 
+Meer info [Download en installatie](ZAP%20-%20Praktische%20gids%20(how-to%20en%20oplossingen).md#Download%20en%20installatie)
 # Automation plan
-Dit laatste kan het best gedaan worden door middel van een zogenaamd automation plan. Dit is een **.yaml-script** dat je kan uitvoeren in je pipeline. Door het gebruiken van een automation plan kun je ook rapportages genereren.
+Het automatiseren van ZAP kan het best gedaan worden door middel van een zogenaamd automation plan. Dit is een **.yaml-script** dat je kan uitvoeren in je pipeline. Door het gebruiken van een automation plan kun je ook rapportages genereren.
 
 In een automation plan zitten omgevingsvariabelen (env) en jobs. De jobs zijn de stappen die worden uitgevoerd.
 script = een job die het script importeert (meer om de locatie in te laden)

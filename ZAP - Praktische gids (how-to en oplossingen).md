@@ -57,8 +57,6 @@ The ZAP scan is integrated into the GitLab CI/CD pipeline as a job in the `.gitl
 6. Runs the ZAP scan using the zap.sh command with the zap-scan.yaml automation plan.
 7. Stores the reports as artifacts, which can be accessed from the GitLab UI.
 
-
-
 # Running the zap scan locally with the run-zap-scan.sh
 
 The `run-zap-scan.sh` script is used to run ZAP scans locally.
@@ -161,3 +159,33 @@ Let op: de exacte veldnaam kan variëren, afhankelijk van de ingest pipeline of 
 - Overweeg om aparte dashboards of waarschuwingen op te zetten voor ZAP-verkeer, zodat je gestructureerd inzicht hebt in bevindingen uit penetratietests.
     
 - Combineer de User-Agent met andere metadata (zoals IP-adres van je CI-runner) om verkeer nog betrouwbaarder te onderscheiden.
+
+# Redirects (HTTP 303) handmatig afhandelen
+
+In tegenstelling tot een normale webbrowser volgt ZAP een **HTTP 303-redirect** niet automatisch. Dit kan ertoe leiden dat een testscript stopt of faalt nadat een POST-verzoek een `303 See Other` statuscode teruggeeft. Om dit gedrag te corrigeren, moet je de redirect handmatig afhandelen binnen je script of automation plan.
+
+## Oplossing: handmatig de `Location`-header verwerken
+
+De HTTP 303-redirect bevat in de response-header een `Location`-veld met de URL waarheen het verzoek doorgestuurd moet worden. Om deze waarde te extraheren en te gebruiken in een volgend verzoek, volg je onderstaande stappen:
+
+1. **Maak een variabele aan via `Edit Assignment`**  
+   Voeg in je script een `Edit: Set Variable` stap toe.
+
+2. **Lees de `Location`-header uit de response**  
+   Gebruik de optie om een variabele te vullen met de waarde van een specifieke header.
+
+3. **Gebruik regex voor prefix en postfix**  
+   Stel een prefix-regex in (bijvoorbeeld `Location: `) en een postfix-regex (zoals een newline of einde van de regel) om alleen de URL uit de header te isoleren.
+
+4. **Gebruik de variabele in een volgend request**  
+   Je kunt de nieuwe URL uit de `Location`-header vervolgens gebruiken in een opvolgend `Request`-object of stap binnen je Zest-script of automation plan.
+
+## Voorbeeld (conceptueel)
+![](img/zap-demo-11.png)
+![](img/zap-demo-10.png)
+
+### Let op
+
+- Deze aanpak vereist dat je werkt met Zest of met aangepaste scripting binnen je automation plan.
+    
+- Test dit goed, want een fout in je regex kan ertoe leiden dat je een onvolledige of ongeldige URL gebruikt.

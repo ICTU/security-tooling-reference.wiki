@@ -16,17 +16,6 @@ betekent niet dat je dit gelijk in je automation plan context ook ziet
  
 
 
-get 
-
-post
-
-303 redirect
-
-gaat niet vanzelf
-
-location uit de header halen
-
-  
 
 met saml kun je niet je token recyclen
 
