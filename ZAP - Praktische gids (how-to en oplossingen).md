@@ -170,19 +170,18 @@ De HTTP 303-redirect bevat in de response-header een `Location`-veld met de URL 
 
 1. **Maak een variabele aan via `Edit Assignment`**  
    Voeg in je script een `Edit: Set Variable` stap toe.
+![](img/zap-demo-10.png)
 
-2. **Lees de `Location`-header uit de response**  
+3. **Lees de `Location`-header uit de response**  
    Gebruik de optie om een variabele te vullen met de waarde van een specifieke header.
 
-3. **Gebruik regex voor prefix en postfix**  
+4. **Gebruik regex voor prefix en postfix**  
    Stel een prefix-regex in (bijvoorbeeld `Location: `) en een postfix-regex (zoals een newline of einde van de regel) om alleen de URL uit de header te isoleren.
 
-4. **Gebruik de variabele in een volgend request**  
+5. **Gebruik de variabele in een volgend request**  
    Je kunt de nieuwe URL uit de `Location`-header vervolgens gebruiken in een opvolgend `Request`-object of stap binnen je Zest-script of automation plan.
 
-## Voorbeeld (conceptueel)
 ![](img/zap-demo-11.png)
-![](img/zap-demo-10.png)
 
 ### Let op
 
