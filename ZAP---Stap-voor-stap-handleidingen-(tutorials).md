@@ -245,7 +245,7 @@ Gebruik als `${variabelenaam}` in jobs.
 ## 4. Explanation — Concepten & best practices
 
 - **ZAP is geen vervanging van een pentest**, maar biedt een **shift-left security check**.  
-- **Proxy-model**: inzicht in al het verkeer; History is goud voor het bouwen van flows.  
+- **Proxy-model**: inzicht in al het verkeer; History is fantastisch voor het bouwen van flows.  
 - **Passive vs Active scan**: passief = observeren, actief = muteren en aanvallen.  
 - **Sequences**: onmisbaar voor flows met login of state.  
 - **Authenticatie**: integreer altijd in context; voorkom false negatives.  
@@ -271,5 +271,5 @@ Gebruik als `${variabelenaam}` in jobs.
 - [ ] Sequence (.zst) opgenomen en getest  
 - [ ] Scanlimieten ingesteld  
 - [ ] Rapporten schrijven naar `reports/`  
-- [ ] `exitStatus` ingesteld (fail op Medium)  
+- [ ] `exitStatus` ingesteld (fail op Medium, of anders waar nodig.)  
 - [ ] Rapporten geüpload als artifact  
