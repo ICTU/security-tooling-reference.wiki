@@ -44,8 +44,8 @@ docker run --rm -it   -u zap   -p 8090:8090 -p 8091:8091   -v "$PWD":/zap/wd   g
   - `threadsPerHost`  
 
 ### Stap 6 — Rapportage
-- *Report → Generate Report* → kies `traditional-html` (voor mensen) en/of `traditional-xml` (voor tooling).  
-- Publiceer HTML als build-artifact, gebruik XML voor integratie met dashboards.  
+- *Report → Generate Report* → kies `traditional-html` en/of `traditional-xml`.  
+
 
 ### Stap 7 — Automation Plan genereren
 - Open het tabblad **Automation** → *Generate Plan* → exporteer als `af-plan.yaml`.  
