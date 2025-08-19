@@ -158,15 +158,7 @@ Voor **stateful flows** (login, checkout, transacties) die spiders vaak missen.
 
 ---
 
-### D. Rapportage & Quality Gates
-- HTML: menselijk leesbaar  
-- XML: voor dashboards en QA tooling  
-- SARIF: bruikbaar in code-scanners  
-- Pipeline-exit: `exitStatus` failt bij *Medium* of hoger  
-
----
-
-### E. Refferentie YAML file
+### D. Refferentie YAML file
 
 ```yaml annotate
 env:
