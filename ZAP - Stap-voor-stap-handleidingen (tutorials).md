@@ -1,66 +1,172 @@
-# Getting started
-Zoals de naam aangeeft is ZAP een proxy, om een applicatie te testen zal het web verkeer door deze proxy moeten lopen. De installatie van ZAP zorgt dat deze proxy op de geïnstalleerde machine draait, je kan vervolgens een browser door deze proxy laten lopen, (localhost:8080). 
-In de menu balk boven in zit ook een browser knop, als je deze gebruikt opent ZAP een browser die automatisch via ZAP loopt in een nieuw scherm: 
-![Web_browser](https://github.com/user-attachments/assets/0f58ceea-5e60-465f-97f6-d9180b805e27)
+# ZAP – Stap-voor-stap handleidingen (Tutorials)
+---
+Zoals de naam aangeeft is ZAP een proxy, om een applicatie te testen zal het web verkeer door deze proxy moeten lopen. De installatie van ZAP zorgt dat deze proxy op de geïnstalleerde machine draait, je kan vervolgens een browser door deze proxy laten lopen.
 
+## 1. Tutorial — ZAP instalatie
 
-Verkeer dat via de proxy loopt, verschijnt onder het tabblad **Sites** en **History** in ZAP. Alleen dit verkeer wordt geanalyseerd en gescand.
+In dit hoofdstuk wordt uitgelegd hoe je de basis van ZAP instaleerd en de basis functies gaat gebruiken. 
 
+### Stap 1 — Installatie
+**Desktop GUI**  
+- Download *ZAP* en start de GUI.  
+- Handig voor **exploratief testen** en het opnemen van **Sequences**.  
 
+**Docker** 
+```bash
+docker run --rm -it   -u zap   -p 8090:8090 -p 8091:8091   -v "$PWD":/zap/wd   ghcr.io/zaproxy/zap-stable:latest sh
+```
+- Poort **8090** = proxy  
+- Poort **8091** = API  
 
-Voor een volledige scan is het cruciaal dat ZAP de volledige structuur van de webapplicatie ontdekt. Hiervoor bestaan twee technieken:
+### Stap 2 — Proxy instellen
+- Gebruik de geintegreede browser of;
+- Zet je browser (Firefox/Chromium) op `http://localhost:8090`.  
+- Bezoek de applicatie → requests verschijnen in **History**.  
+- ZAP functioneert als **MITM-proxy**: alle verkeer wordt zichtbaar en kan later opnieuw worden afgespeeld.  
 
-##### Spider 
+### Stap 3 — Context maken
+- Rechtsklik op de site in **Sites** → *Include in Context → New Context*.  
+- Definieer:
+  - **IncludePaths / ExcludePaths** (regex ondersteund)  
+  - (Optioneel) **Authentication** + **Users** + **Session Management**  
+- Test je instellingen met de **Authentication Tester**.  
 
-- Rechtsklik op het domein → _Attack → Spider Site_.
-- Laat standaardinstellingen staan → _Start Scan_.
+### Stap 4 — Verkennen
+- **Spider**: ontdekt links op basis van HTML-structuur.  
+- **Ajax Spider**: gebruikt een echte browser en is geschikt voor SPA’s (React/Angular/Vue).  
+- **OpenAPI import**: laad je API-spec om endpoints in scope te krijgen.  
 
-##### AJAX Spider
+### Stap 5 — Actieve scan
+- Rechtsklik op een context of node → *Attack → Active Scan*.  
+- Kies **scan-policy** en stel **limieten** in:  
+  - `maxScanDurationInMins`  
+  - `maxRuleDurationInMins`  
+  - `threadsPerHost`  
 
-- Installeer de **AJAX Spider Add-on** via de Marketplace.
-- Gebruik dezelfde stappen als hierboven, maar kies _AJAX Spider_.
+### Stap 6 — Rapportage
+- *Report → Generate Report* → kies `traditional-html` (voor mensen) en/of `traditional-xml` (voor tooling).  
+- Publiceer HTML als build-artifact, gebruik XML voor integratie met dashboards.  
 
-> op dit moment is het advies om beide spiders te gebruiken. 
+### Stap 7 — Automation Plan genereren
+- Open het tabblad **Automation** → *Generate Plan* → exporteer als `af-plan.yaml`.  
+- Headless uitvoeren:
+```bash
+zap.sh -cmd -autorun /zap/wd/af-plan.yaml
+```
 
-ZAP kent twee manieren om te scannen de active scan en de passive scan. 
+⚠️ **Belangrijk**: stel **exit-criteria** in (via `exitStatus` job) om te voorkomen dat scans onbeperkt draaien of CI/CD altijd slaagt.  
 
-Passieve scanning gebeurt automatisch wanneer verkeer via ZAP loopt. Deze vorm analyseert headers, cookies en responses zonder zelf verkeer te genereren of de server te belasten. Deze scan gebeurd dus op al het verkeer dat door de proxy loopt, en is niet invasief op de server. 
+---
 
-Active scanning voert gecontroleerde 'aanvallen' uit op de web applicatie die je aan het testen bent, deze voert aanvallen uit zoals bijvoorbeeld SQL Injection, XSS, en path traversal, etc, etc. De active scan creëert verkeer en belast hiermee de server. 
+## 2. How-to guides — Stap-voor-stap recepten
 
-#### Contexten 
+### A. Automation Plan met quality gate
+Een compleet plan dat **verkenning, scanning, rapportage en quality gates** combineert:
 
-Het is handig om voor jouw applicaite die je onderzoekt een context aan te maken. Een **context** is een centrale configuratie die ZAP vertelt hoe een applicatie werkt: welke URL er wel en niet bij horen  wie gebruikers zijn, en hoe bijvoorbeeld de login werkt, Contexten zijn daarnaast nodig voor:
+```yaml
+env:
+  parameters:
+    base_url: "https://test.example.org"
+contexts:
+  - name: app
+    urls: ["${base_url}"]
+    includePaths: ["${base_url}.*"]
 
-- Geauthenticeerde scans
-- Verschillende gebruikersrollen
-- Sessiebeheer
+jobs:
+  - type: passiveScan-config
+    parameters:
+      maxAlertsPerRule: 1000
 
-####  Instellen van een context
+  - type: activeScan-config
+    parameters:
+      maxScanDurationInMins: 30
+      maxRuleDurationInMins: 5
+      threadPerHost: 2
 
-1. Rechtsklik op site → _Include in Context → [nieuwe context]
-2. Ga naar _Contexts_ (linksonder) → dubbelklik op je context
-3. Stel in:
-    -  **IncludePaths**: definieer de URL's die bij de context horen 
-    - **Authentication**: bijvoorbeeld _form-based_ met login-URL en parameters
-    - **Users**: deffinier users die gebruikt kunnen worden bij de scan. 
-    - **Session Management**: zoals bijvoorbeeld cookie based (default)
+  - type: openapi
+    parameters:
+      context: app
+      targetUrl: "${base_url}"
+      apiUrl: "${base_url}/v3/api-docs"
 
-Zo kun je een nieuwe context aanmaken of een site toevoegen aan een context. 
-<img width="771" alt="Pasted image 20250702153406" src="https://github.com/user-attachments/assets/e1cbb77a-76a8-47df-bf5e-6664f3b17812" />
+  - type: spider
+    parameters:
+      context: app
+      url: "${base_url}"
+      maxDuration: 5
 
+  - type: ajaxSpider
+    parameters:
+      context: app
+      url: "${base_url}"
+      maxDuration: 5
 
-Als je deze context hebt gemaakt kun je onder de die context alle instellingen plaatsen die horen bij deze applicatie of applicaties. 
+  - type: activeScan
+    parameters:
+      context: app
 
-<img width="650" alt="Pasted image 20250702153700" src="https://github.com/user-attachments/assets/1bae308b-fcbd-45c3-9b6f-26a00cef12a9" />
+  - type: report
+    name: html
+    parameters:
+      template: traditional-html
+      reportDir: /zap/wd/reports
+      reportTitle: "ZAP Scan"
 
+  - type: report
+    name: xml
+    parameters:
+      template: traditional-xml
+      reportDir: /zap/wd/reports
 
-Als je de scan en de context via deze GUI heb gevuld met de instellingen die je nodig hebt dan kun je in het panel beneden: 
-![Pasted image 20250702154208](https://github.com/user-attachments/assets/075451e7-993e-4575-90b4-6b747b2095a6)
+  - type: exitStatus
+    parameters:
+      warnLevel: Low
+      errorLevel: Medium
+```
 
+Runnen in Docker:
+```bash
+docker run --rm -t -u zap   -v "$PWD":/zap/wd   ghcr.io/zaproxy/zap-stable:latest   zap.sh -cmd -autorun /zap/wd/af-plan.yaml
+```
 
-het automation plan zien in de GUI, maar ook het plan exporteren als een yaml file. 
-##### Refferentie YAML file
+---
+
+### B. Sequences opnemen (Zest)
+Voor **stateful flows** (login, checkout, transacties) die spiders vaak missen.
+
+1. **Opnemen**: *Scripts → Sequences → Record Sequence*. Doorloop scenario → stop → sla `.zst`.  
+2. **Requests toevoegen**: via *Add to Script from History*.  
+3. **Variabeliseren**: vervang vaste URL’s door `${base_url}`.  
+4. **Debug**: voeg *Action → Print* toe; output zichtbaar in GUI.  
+5. **Integreren in plan**:
+```yaml
+- type: script
+  parameters:
+    engine: Zest
+    name: login-flow
+    type: sequence
+    file: "/zap/wd/sequences/login-flow.zst"
+```
+
+---
+
+### C. Authenticatie
+- **Form-based**: configureer context (login URL, users, logged-in regex).  
+- **Tokens (header/bearer)**: gebruik **Replacer** of **HTTP Sender** script.  
+- **SAML**: tokens zijn niet herbruikbaar → elke run opnieuw ophalen (via sequence of regex).  
+- **OIDC/JWT**: vaak herbruikbaar, maar hou rekening met expiratie en refresh.  
+
+---
+
+### D. Rapportage & Quality Gates
+- HTML: menselijk leesbaar  
+- XML: voor dashboards en QA tooling  
+- SARIF: bruikbaar in code-scanners  
+- Pipeline-exit: `exitStatus` failt bij *Medium* of hoger  
+
+---
+
+### E. Refferentie YAML file
 
 ```yaml annotate
 env:
@@ -116,3 +222,62 @@ jobs:
       reportDir: "./zap-reports"
       reportFile: "ictu-zap-report.html"
 ```
+
+---
+
+## 3. Reference — Syntax, jobs en begrippen
+
+### Belangrijke jobs
+- **openapi**: laad API specificatie  
+- **spider / ajaxSpider**: verken endpoints  
+- **activeScan / activeScan-config**: actieve aanvalsscan  
+- **script (Zest)**: sequences of custom logic  
+- **report**: output in html/xml/sarif  
+- **exitStatus**: quality gate  
+
+### Variabelen
+```yaml
+env:
+  parameters:
+    base_url: "https://test.example.org"
+    release_name: "v1.2.3"
+```
+Gebruik als `${variabelenaam}` in jobs.
+
+### Context-management
+- Context in GUI ≠ Context in Automation Plan (kopie!).  
+- Synchroniseer handmatig of genereer plan opnieuw na wijzigingen.  
+
+---
+
+## 4. Explanation — Concepten & best practices
+
+- **ZAP is geen vervanging van een pentest**, maar biedt een **shift-left security check**.  
+- **Proxy-model**: inzicht in al het verkeer; History is goud voor het bouwen van flows.  
+- **Passive vs Active scan**: passief = observeren, actief = muteren en aanvallen.  
+- **Sequences**: onmisbaar voor flows met login of state.  
+- **Authenticatie**: integreer altijd in context; voorkom false negatives.  
+- **Exit-criteria**: altijd tijds- en regellimieten instellen; zo blijft CI voorspelbaar.  
+- **Rapportage**: HTML voor menselijk lezen, XML/SARIF voor dashboards en quality tooling.  
+
+---
+
+## 5. Troubleshooting
+
+- **Browser start niet bij opname**: start Firefox handmatig; ZAP snuffelt via proxy.  
+- **Geen output bij sequence headless**: gebruik GUI *Output-tab*.  
+- **Context mismatch**: Automation-context ≠ GUI-context → plan opnieuw genereren.  
+- **SAML-token faalt in CI**: token elke run vernieuwen via sequence of regex.  
+- **Regex lastig**: gebruik add-on *Regular Expression Tester*.  
+- **Scans lopen eindeloos**: altijd `maxScanDurationInMins` instellen + `exitStatus`.  
+
+---
+
+## 6. Checklist — Klaar voor CI/CD
+- [ ] Context juist ingericht (auth, include/exclude)  
+- [ ] Variabelen consistent gebruikt (`${base_url}` etc.)  
+- [ ] Sequence (.zst) opgenomen en getest  
+- [ ] Scanlimieten ingesteld  
+- [ ] Rapporten schrijven naar `reports/`  
+- [ ] `exitStatus` ingesteld (fail op Medium)  
+- [ ] Rapporten geüpload als artifact  
