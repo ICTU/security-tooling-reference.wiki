@@ -1,4 +1,3 @@
-# ZAP – Stap-voor-stap handleidingen (Tutorials)
 Zoals de naam aangeeft is ZAP een proxy, om een applicatie te testen zal het web verkeer door deze proxy moeten lopen. De installatie van ZAP zorgt dat deze proxy op de geïnstalleerde machine draait, je kan vervolgens een browser door deze proxy laten lopen.
 
 ## 1. Tutorial — ZAP instalatie
