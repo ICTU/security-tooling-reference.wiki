@@ -58,7 +58,7 @@ zap.sh -cmd -autorun /zap/wd/af-plan.yaml
 
 ---
 
-## 2. How-to guides — Stap-voor-stap recepten
+## 2. How-to guides
 
 ### A. Automation Plan met quality gate
 Een compleet plan dat **verkenning, scanning, rapportage en quality gates** combineert:
@@ -153,8 +153,8 @@ Voor **stateful flows** (login, checkout, transacties) die spiders vaak missen.
 ### C. Authenticatie
 - **Form-based**: configureer context (login URL, users, logged-in regex).  
 - **Tokens (header/bearer)**: gebruik **Replacer** of **HTTP Sender** script.  
-- **SAML**: tokens zijn niet herbruikbaar → elke run opnieuw ophalen (via sequence of regex).  
 - **OIDC/JWT**: vaak herbruikbaar, maar hou rekening met expiratie en refresh.  
+- **SAML**: tokens zijn niet herbruikbaar → elke run opnieuw ophalen (via sequence of regex **Moet nog uitgewerkt worden in tutorial**).  
 
 ---
 
@@ -213,6 +213,11 @@ jobs:
       template: "traditional-html"
       reportDir: "./zap-reports"
       reportFile: "ictu-zap-report.html"
+
+   - type: exitStatus
+    parameters:
+      warnLevel: Low
+      errorLevel: Medium
 ```
 
 ---
