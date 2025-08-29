@@ -21,7 +21,7 @@ docker run --rm -it   -u zap   -p 8090:8090 -p 8091:8091   -v "$PWD":/zap/wd   g
 - Zet je browser (Firefox/Chromium) op `http://localhost:8090`.  
 - Bezoek de applicatie → requests verschijnen in **History**.  
 - ZAP functioneert als **MITM-proxy**: alle verkeer wordt zichtbaar en kan later opnieuw worden afgespeeld.  
-![Geintegreerde ZAP Browser](img/ZAP_Browser.png)
+![Geintegreerde ZAP Browser](img/ZAP_Browser.png "De browser die geintegreerd is in ZAP en standaard via de proxy loopt")
 
 ### Stap 3 — Context maken
 - Rechtsklik op de site in **Sites** → *Include in Context → New Context*.  
@@ -29,7 +29,7 @@ docker run --rm -it   -u zap   -p 8090:8090 -p 8091:8091   -v "$PWD":/zap/wd   g
   - **IncludePaths / ExcludePaths** (regex ondersteund)  
   - (Optioneel) **Authentication** + **Users** + **Session Management**  
 - Test je instellingen met de **Authentication Tester**.  
-![Context_Aanmaken](img/Context_aanmaken.png)
+![Context_Aanmaken](img/Context_aanmaken.png "Hier maak je de context aan, dit is de centrale configuratie die ZAP verteeld wat er bij een applicatie hoort en hoe deze werkt.")
 
 ### Stap 4 — Verkennen
 - **Spider**: ontdekt links op basis van HTML-structuur.  
@@ -53,7 +53,7 @@ docker run --rm -it   -u zap   -p 8090:8090 -p 8091:8091   -v "$PWD":/zap/wd   g
 ```bash
 zap.sh -cmd -autorun /zap/wd/af-plan.yaml
 ```
-![Automation Panel](img/Automation_Panel.png)
+![Automation Panel](img/Automation_Panel.png "Het Automation panel waar je gemaakte auotmation plans kan inzien en exporteren")
 ⚠️ **Belangrijk**: stel **exit-criteria** in (via `exitStatus` job) om te voorkomen dat scans onbeperkt draaien of CI/CD altijd slaagt.  
 
 ---
