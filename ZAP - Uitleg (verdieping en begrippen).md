@@ -4,6 +4,7 @@ ZAP staat voor Zed Attack Proxy en werkt dus als een proxy. Het opereert, net al
 
 ZAP kan geconfigureerd worden om een stappenplan (automation plan) uit te voeren vanuit de CI/CD-pijplijn. Het kan onderstaande acties uitvoeren.
 - Voer vooraf gedefinieerde reeksen acties uit met behulp van een Zest-script.[Zest-script](ZAP%20-%20Praktische%20gids%20(how-to%20en%20oplossingen).md)
+- [ZAP - Praktische gids (how-to en oplossingen)](ZAP%20-%20Praktische%20gids%20(how-to%20en%20oplossingen).md)
 - De API van de applicatie scannen met behulp van de OpenAPI-specificaties.
 - Een spiderscan uitvoeren om alle blootgestelde bronnen te ontdekken.
 - Actieve en passieve beveiligingsscans uitvoeren op de API en de bronnen die zijn ontdekt tijdens de spiderscan.
