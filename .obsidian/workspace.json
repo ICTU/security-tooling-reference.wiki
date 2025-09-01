@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "ZAP - Uitleg (verdieping en begrippen).md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "ZAP - Uitleg (verdieping en begrippen)"
             }
           }
         ]
@@ -169,8 +169,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "871c4a6d54fc0073",
+  "active": "9a2f1c9b3320ad0e",
   "lastOpenFiles": [
+    "ZAP - Praktische gids (how-to en oplossingen).md",
+    "Home.md",
     "_Footer.md",
     "img/zap.png",
     "img/zap-scanner-editor.png",
@@ -186,10 +188,8 @@
     "ZAP---Stap-voor-stap-handleidingen-(tutorials).md",
     "ZAP - Uitleg (verdieping en begrippen).md",
     "ZAP - Referenties en Links.md",
-    "ZAP - Praktische gids (how-to en oplossingen).md",
     "Using Obsidian icw GitHub wiki.md",
     "Gebruik maken van het Diataxis framework..md",
-    "Home.md",
     "ZAP - Uitleg (begrijpen).md",
     "ZAP - Stap-voor-stap-handleidingen-(leren).md",
     "ZAP - Referentiemateriaal-(Informatie).md",
