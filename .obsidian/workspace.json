@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ZAP - Uitleg (verdieping en begrippen).md",
+                "file": "ZAP---Stap-voor-stap-handleidingen-(tutorials).md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "ZAP - Uitleg (verdieping en begrippen)"
+              "title": "ZAP---Stap-voor-stap-handleidingen-(tutorials)"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Uitleg (begrijpen).md",
+                "file": "ZAP---Stap-voor-stap-handleidingen-(tutorials).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Uitleg (begrijpen)"
+              "title": "Backlinks for ZAP---Stap-voor-stap-handleidingen-(tutorials)"
             }
           },
           {
@@ -142,21 +142,21 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Uitleg (begrijpen).md",
+                "file": "ZAP---Stap-voor-stap-handleidingen-(tutorials).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Uitleg (begrijpen)"
+              "title": "Outline of ZAP---Stap-voor-stap-handleidingen-(tutorials)"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -169,10 +169,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9a2f1c9b3320ad0e",
+  "active": "871c4a6d54fc0073",
   "lastOpenFiles": [
+    "ZAP - Referenties en Links.md",
     "ZAP - Praktische gids (how-to en oplossingen).md",
     "Home.md",
+    "ZAP - Uitleg (verdieping en begrippen).md",
     "_Footer.md",
     "img/zap.png",
     "img/zap-scanner-editor.png",
@@ -186,8 +188,6 @@
     "img/plan-created.png",
     "img",
     "ZAP---Stap-voor-stap-handleidingen-(tutorials).md",
-    "ZAP - Uitleg (verdieping en begrippen).md",
-    "ZAP - Referenties en Links.md",
     "Using Obsidian icw GitHub wiki.md",
     "Gebruik maken van het Diataxis framework..md",
     "ZAP - Uitleg (begrijpen).md",

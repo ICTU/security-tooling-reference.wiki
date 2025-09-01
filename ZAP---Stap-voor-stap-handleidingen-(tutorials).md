@@ -22,7 +22,7 @@ docker run --rm -it   -u zap   -p 8090:8090 -p 8091:8091   -v "$PWD":/zap/wd   g
 - Bezoek de applicatie → requests verschijnen in **History**.  
 - ZAP functioneert als **MITM-proxy**: alle verkeer wordt zichtbaar en kan later opnieuw worden afgespeeld.  
 ![Geintegreerde ZAP Browser](img/ZAP_Browser.png "De browser die geintegreerd is in ZAP en standaard via de proxy loopt")
-
+*caption onder een plaatje*
 ### Stap 3 — Context maken
 - Rechtsklik op de site in **Sites** → *Include in Context → New Context*.  
 - Definieer:
