@@ -1,8 +1,8 @@
 Zoals de naam aangeeft is ZAP een proxy, om een applicatie te testen zal het web verkeer door deze proxy moeten lopen. De installatie van ZAP zorgt dat deze proxy op de geïnstalleerde machine draait, je kan vervolgens een browser door deze proxy laten lopen.
 
-## 1. Tutorial — ZAP instalatie
+## 1. Tutorial — ZAP installatie
 
-In dit hoofdstuk wordt uitgelegd hoe je de basis van ZAP instaleerd en de basis functies gaat gebruiken. 
+In dit hoofdstuk wordt uitgelegd hoe je de basis van ZAP installeert en de basis functies gaat gebruiken. 
 
 ### Stap 1 — Installatie
 **Desktop GUI**  
@@ -17,20 +17,20 @@ docker run --rm -it   -u zap   -p 8090:8090 -p 8091:8091   -v "$PWD":/zap/wd   g
 - Poort **8091** = API  
 
 ### Stap 2 — Proxy instellen
-- Gebruik de geintegreede browser of;
+- Gebruik de geïntegreerde browser of;
 - Zet je browser (Firefox/Chromium) op `http://localhost:8090`.  
 - Bezoek de applicatie → requests verschijnen in **History**.  
 - ZAP functioneert als **MITM-proxy**: alle verkeer wordt zichtbaar en kan later opnieuw worden afgespeeld.  
-![Geintegreerde ZAP Browser](img/ZAP_Browser.png "De browser die geintegreerd is in ZAP en standaard via de proxy loopt")
-*caption onder een plaatje*
+![Geïntegreerde ZAP-Browser](img/ZAP_Browser.png "De browser die geïntegreerde is in ZAP en standaard via de proxy loopt")
+*De browser die geïntegreerde is in ZAP en standaard via de proxy loopt.*
 ### Stap 3 — Context maken
 - Rechtsklik op de site in **Sites** → *Include in Context → New Context*.  
 - Definieer:
   - **IncludePaths / ExcludePaths** (regex ondersteund)  
   - (Optioneel) **Authentication** + **Users** + **Session Management**  
 - Test je instellingen met de **Authentication Tester**.  
-![Context_Aanmaken](img/Context_aanmaken.png "Hier maak je de context aan, dit is de centrale configuratie die ZAP verteeld wat er bij een applicatie hoort en hoe deze werkt.")
-
+![Context_Aanmaken](img/Context_aanmaken.png "Hier maak je de context aan, dit is de centrale configuratie die ZAP vertelt wat er bij een applicatie hoort en hoe deze werkt.")
+*Hier maak je de context aan, dit is de centrale configuratie die ZAP vertelt wat er bij een applicatie hoort en hoe deze werkt.*
 ### Stap 4 — Verkennen
 - **Spider**: ontdekt links op basis van HTML-structuur.  
 - **Ajax Spider**: gebruikt een echte browser en is geschikt voor SPA’s (React/Angular/Vue).  
@@ -53,7 +53,9 @@ docker run --rm -it   -u zap   -p 8090:8090 -p 8091:8091   -v "$PWD":/zap/wd   g
 ```bash
 zap.sh -cmd -autorun /zap/wd/af-plan.yaml
 ```
-![Automation Panel](img/Automation_Panel.png "Het Automation panel waar je gemaakte auotmation plans kan inzien en exporteren")
+![Automation Panel](img/Automation_Panel.png "Het Automation Panel waar je gemaakte automation plans kan inzien en exporteren")
+*Het Automation Panel waar je gemaakte automation plans kan inzien en exporteren.*
+
 ⚠️ **Belangrijk**: stel **exit-criteria** in (via `exitStatus` job) om te voorkomen dat scans onbeperkt draaien of CI/CD altijd slaagt.  
 
 ---
@@ -136,7 +138,7 @@ Voor **stateful flows** (login, checkout, transacties) die spiders vaak missen.
 
 1. **Opnemen**: *Scripts → Sequences → Record Sequence*. Doorloop scenario → stop → sla `.zst`.  
 2. **Requests toevoegen**: via *Add to Script from History*.  
-3. **Variabeliseren**: vervang vaste URL’s door `${base_url}`.  
+3. **Variabiliseren**: vervang vaste URL’s door `${base_url}`.  
 4. **Debug**: voeg *Action → Print* toe; output zichtbaar in GUI.  
 5. **Integreren in plan**:
 ```yaml
@@ -158,7 +160,7 @@ Voor **stateful flows** (login, checkout, transacties) die spiders vaak missen.
 
 ---
 
-### D. Refferentie YAML file
+### D. Referentie YAML-bestand
 
 ```yaml annotate
 env:
@@ -225,7 +227,7 @@ jobs:
 ## 3. Reference — Syntax, jobs en begrippen
 
 ### Belangrijke jobs
-- **openapi**: laad API specificatie  
+- **openapi**: laadt de API-specificatie  
 - **spider / ajaxSpider**: verken endpoints  
 - **activeScan / activeScan-config**: actieve aanvalsscan  
 - **script (Zest)**: sequences of custom logic  
@@ -249,7 +251,7 @@ Gebruik als `${variabelenaam}` in jobs.
 
 ## 4. Explanation — Concepten & best practices
 
-- **ZAP is geen vervanging van een pentest**, maar biedt een **shift-left security check**.  
+- **ZAP is geen vervanging van een pentest (penetratietest)**, maar biedt een **shift-left security check op een draaiende (runtime) applicatie.**.  
 - **Proxy-model**: inzicht in al het verkeer; History is fantastisch voor het bouwen van flows.  
 - **Passive vs Active scan**: passief = observeren, actief = muteren en aanvallen.  
 - **Sequences**: onmisbaar voor flows met login of state.  
@@ -277,7 +279,7 @@ Gebruik als `${variabelenaam}` in jobs.
 - [ ] Scanlimieten ingesteld  
 - [ ] Rapporten schrijven naar `reports/`  
 - [ ] `exitStatus` ingesteld (fail op Medium, of anders waar nodig.)  
-- [ ] Rapporten geüpload als artifact  
+- [ ] Rapporten geüpload als artefact  
 
 
 [def]: img/Context_aanmaken.png

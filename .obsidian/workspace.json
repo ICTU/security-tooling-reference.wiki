@@ -78,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "35394f6030cd21b3",
@@ -156,10 +157,11 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 229.5
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -171,6 +173,8 @@
   },
   "active": "871c4a6d54fc0073",
   "lastOpenFiles": [
+    "ZAP---Praktische-gids-(how-to-en-oplossingen).md",
+    "ZAP---Stap-voor-stap-handleidingen-(tutorials).md",
     "ZAP - Referenties en Links.md",
     "ZAP - Praktische gids (how-to en oplossingen).md",
     "Home.md",
@@ -187,7 +191,6 @@
     "img/plan-edited.png",
     "img/plan-created.png",
     "img",
-    "ZAP---Stap-voor-stap-handleidingen-(tutorials).md",
     "Using Obsidian icw GitHub wiki.md",
     "Gebruik maken van het Diataxis framework..md",
     "ZAP - Uitleg (begrijpen).md",
