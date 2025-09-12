@@ -3,7 +3,7 @@ ZAP is een open source tool die fungeert als een kleine, geautomatiseerde penetr
 ZAP is bedoeld voor zowel mensen die geen specialist zijn op het gebied van applicatiebeveiliging, die een beveiligingsscan aan de pipeline willen toevoegen, als professionele penetratietesters die ter plekke een eerste analyse willen doen. 
 ZAP staat voor Zed Attack Proxy en werkt dus als een proxy, een tussenlaag. Het opereert, net als een man-in-the-middel-aanval (MITM), tussen de browser en het testobject (SUT). 
 
-ZAP kan geconfigureerd worden om een stappenplan (in ZAP heet dit een [Automation plan](#Automation%20plan)) uit te voeren vanuit de CI/CD-pijplijn. Dit plan kan onderstaande acties uitvoeren.
+ZAP kan geconfigureerd worden om een stappenplan (in ZAP heet dit een [Automation plan](#Automation-plan)) uit te voeren vanuit de CI/CD-pijplijn. Dit plan kan onderstaande acties uitvoeren.
 - Vooraf gedefinieerde acties uit met behulp van een Zest-script.[Zest-script](ZAP%20-%20Praktische%20gids%20(how-to%20en%20oplossingen).md) 
 - [ZAP - Praktische gids (how-to en oplossingen)](ZAP%20-%20Praktische%20gids%20(how-to%20en%20oplossingen).md)
 - De API van de applicatie scannen met behulp van de OpenAPI-specificaties.
@@ -12,7 +12,7 @@ ZAP kan geconfigureerd worden om een stappenplan (in ZAP heet dit een [Automatio
 - Rapporten genereren in zowel machinaal leesbare (XML) als menselijk leesbare (HTML) formaten, zodat deze toegankelijk zijn in Quality-time.
 ## Geschiedenis en achtergrond
 ZAP is ontstaan als een fork van Paros Proxy en is sinds 2010 uitgegroeid tot een van de meest gebruikte open source webapplicatie securityscanners. Het is vooral populair onder QA-engineers, ethical hackers en DevOps-teams vanwege de combinatie van open source en uitgebreide functionaliteit.
-Meer info: https://en.wikipedia.org/wiki/ZAP_(software)
+Meer info: [zie de Wikipedia-pagina van ZAP](https://en.wikipedia.org/wiki/ZAP_(software))
 ## Belangrijkste kenmerken
 - Ondersteuning voor zowel handmatige als geautomatiseerde security tests
 - Passieve en actieve scans op webapplicaties
