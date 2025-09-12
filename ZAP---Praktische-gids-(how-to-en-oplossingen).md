@@ -1,9 +1,9 @@
 # Download en installatie
 
-Een OS-specifieke variant van de ZAP Desktop Tool kan opgehaald worden van:
+Een OS-specifieke variant van de ZAP Desktop Tool kan worden opgehaald van:
 https://www.zaproxy.org/download/
 
-Voor het opstarten van de tool is een Java JRE nodig (en niet een JDK) vanaf versie 11 anders volgt de melding: 
+Voor het opstarten van de tool is Java JRE versie 11 of hoger nodig (geen JDK). Anders verschijnt de volgende melding:
 ![](img/jre.png)
 
 # Bekende beperkingen
@@ -29,35 +29,34 @@ Het ZAP Automation Framework interpreteert **géén** omgevingsvariabelen automa
 
 Houd hier dus rekening mee bij het verplaatsen of hergebruiken van automation plans tussen verschillende omgevingen.
 
-Variabelen in sequence worden niet overgenomen uit automation plan!
+⚠️ Variabelen in sequence worden niet overgenomen uit automation plan.
 
-Dus je moet een shell script maken met `envsubst`
+Je moet daarom een shell-script maken met `envsubst`
   
 ![](Pasted%20image%2020250728160826.png)
-# Logging in Zest-scripts
+# Loggen in Zest-scripts
 
-Zest-scripts bieden geen directe ondersteuning voor logging naar stdout, zeker niet in headless modus. Wil je toch logberichten gebruiken binnen een Zest-script, dan zijn er enkele alternatieve werkwijzen:
+Zest-scripts bieden geen directe ondersteuning voor logging naar `stdout`, zeker niet in headless modus. Wil je toch logberichten gebruiken binnen een Zest-script, dan zijn er enkele alternatieve werkwijzen:
 
 - Gebruik de `ZestActionPrint` om een waarde op te slaan in een variabele.
 - Log deze variabele via een secundair mechanisme, zoals:
   - een custom scan rule
   - een apart script dat de uitvoer verwerkt
 
-Let op: standaard logging vanuit Zest werkt niet zoals je wellicht gewend bent bij andere scriptingtalen. Test dit goed bij gebruik in een pipeline.
+Let op: standaard logging vanuit Zest werkt niet zoals je wellicht gewend bent bij andere scriptalen. Test dit goed bij gebruik in een pipeline.
 
-# ZAP Scan in GitLab CI/CD
+# ZAP scan in GitLab CI/CD
 
-The ZAP scan is integrated into the GitLab CI/CD pipeline as a job in the `.gitlab-ci.yml` file. And does the following:
+De ZAP-scan is geïntegreerd in de GitLab CI/CD-pipeline als een job in het bestand `.gitlab-ci.yml`. Deze taak doet het volgende:
 
-1. Runs in the "zap" stage of the pipeline.
-2. Uses the zaproxy/zaproxy:stable Docker image.
-3. Executes for both merge requests and the main branch.
-4. Sets environment variables based on the context (merge request or main branch)
-5. Performs variable replacements in the configuration files.
-6. Runs the ZAP scan using the zap.sh command with the zap-scan.yaml automation plan.
-7. Stores the reports as artifacts, which can be accessed from the GitLab UI.
-
-# Running the zap scan locally with the run-zap-scan.sh
+1. Draait in de *zap*-stage van de pipeline.  
+2. Gebruikt het Docker-image `zaproxy/zaproxy:stable`.  
+3. Wordt uitgevoerd voor zowel merge requests als de main-branch.  
+4. Stelt omgevingsvariabelen in op basis van de context (merge request of main-branch).  
+5. Vervangt variabelen in de configuratiebestanden.  
+6. Start de ZAP-scan met het commando `zap.sh` en het automation plan `zap-scan.yaml`.  
+7. Slaat de rapporten op als artefacten, die toegankelijk zijn via de GitLab-UI.  
+# Lokaal uitvoeren van de ZAP-scan met run-zap-scan.sh
 
 The `run-zap-scan.sh` script is used to run ZAP scans locally.
 
@@ -71,7 +70,7 @@ The following actions are executed
 3. Substitutes environment variables in configuration files
 4. Runs the ZAP scan using Docker with the zaproxy/zap-stable image
 5. Outputs the scan results to the temporary directory
-## Usage
+## Gebruik
 To run a ZAP scan locally:
 
 ```bash
@@ -79,7 +78,7 @@ To run a ZAP scan locally:
 ```
 After running the script, the scan reports can be found in the `./zap-temp/reports` directory.
 
-## Debugging
+## Debuggen
 
 The script includes commented-out code for debugging purposes. To enter the ZAP container for debugging:
 
@@ -92,7 +91,7 @@ The script includes commented-out code for debugging purposes. To enter the ZAP 
 
 Wanneer je ZAP gebruikt voor het scannen van een applicatie in een testomgeving, is het vaak wenselijk om het ZAP-verkeer te onderscheiden van normaal verkeer. Door een specifieke **User-Agent**-header in te stellen in ZAP, kun je dit verkeer eenvoudig terugvinden en filteren in logsystemen zoals **Kibana** (op basis van bijvoorbeeld Elasticsearch-logs).
 
-## Waarom dit doen?
+## Waarom wordt deze combinatie geadviseerd?
 
 ZAP genereert veel verkeer en kan foutmeldingen of ongebruikelijke requests veroorzaken. Om analyses zuiver te houden en false positives in dashboards te vermijden, is het aan te raden ZAP-verkeer te taggen en uit te sluiten of juist te volgen in Kibana.
 

@@ -156,7 +156,7 @@ Voor **stateful flows** (login, checkout, transacties) die spiders vaak missen.
 - **Form-based**: configureer context (login URL, users, logged-in regex).  
 - **Tokens (header/bearer)**: gebruik **Replacer** of **HTTP Sender** script.  
 - **OIDC/JWT**: vaak herbruikbaar, maar hou rekening met expiratie en refresh.  
-- **SAML**: tokens zijn niet herbruikbaar → elke run opnieuw ophalen (via sequence of regex **Moet nog uitgewerkt worden in tutorial**).  
+- **SAML**: tokens zijn niet herbruikbaar → elke run opnieuw ophalen (via sequence of regex **Moet nog uitgewerkt worden in tutorial**). ❌  
 
 ---
 
@@ -225,9 +225,10 @@ jobs:
 ---
 
 ## 3. Reference — Syntax, jobs en begrippen
+❌ @Arre moet dit wel hier? (deze pagina is alleen tutorials)
 
 ### Belangrijke jobs
-- **openapi**: laadt de API-specificatie  
+- **OpenAPI**: laadt de API-specificatie  
 - **spider / ajaxSpider**: verken endpoints  
 - **activeScan / activeScan-config**: actieve aanvalsscan  
 - **script (Zest)**: sequences of custom logic  
