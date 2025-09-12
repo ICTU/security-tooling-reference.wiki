@@ -1,17 +1,19 @@
-Deze pagina bevat een overzicht van nuttige bronnen voor wie zich verder wil verdiepen in ZAP (Zed Attack Proxy), met name in aanvulling op de reguliere documentatie en tutorials. De focus ligt op aanvullende kennis, community-bijdragen en verdiepende uitleg.
+Deze pagina bevat een overzicht van nuttige bronnen voor wie zich verder wil verdiepen in ZAP (Zed Attack Proxy). De informatie over het gebruik van ZAP is verspreid over het internet. Op de officiële website staan voornamelijk video's en dit maakt het onhandig om te zoeken.
+De focus ligt op aanvullende kennis, community-bijdragen en verdiepende uitleg.
 
 ## Officiële bronnen
 
-- **Startgids ZAP**  
+- **ZAP Startgids**  
     De officiële introductiepagina voor nieuwe gebruikers van ZAP, met uitleg over installatie en de eerste stappen:  
     [https://www.zaproxy.org/getting-started/](https://www.zaproxy.org/getting-started/)
     
 - **Video’s en demonstraties**  
-    Een uitgebreide bibliotheek van tutorials, demo’s en presentaties over ZAP op de officiële videosite:  
+    Een uitgebreide bibliotheek van tutorials, demo’s en presentaties over ZAP op de officiële video-site:  
     [https://www.zaproxy.org/videos/](https://www.zaproxy.org/videos/)
     
-- **Automation Framework documentatie**  
-    Voor gebruikers die ZAP willen integreren in een geautomatiseerde testpipeline is het Automation Framework cruciaal. Uitleg en voorbeelden zijn hier te vinden:  
+- **Automation-Framework-documentatie**  
+    Voor gebruikers die ZAP willen integreren in een geautomatiseerde testpipeline is het Automation Framework cruciaal. 
+    Uitleg en voorbeelden zijn hier te vinden:  
     [ZAP Automation Framework](https://www.zaproxy.org/docs/desktop/addons/automation-framework/)
     
 	[Officiële uitleg over omgevingsvariabelen in automation framework](https://www.zaproxy.org/docs/desktop/addons/automation-framework/environment/)
@@ -31,5 +33,4 @@ Deze pagina bevat een overzicht van nuttige bronnen voor wie zich verder wil ver
     Een actieve gebruikersgroep met veelgestelde vragen, tips en oplossingen van andere ZAP-gebruikers:  
     [https://groups.google.com/g/zaproxy-users](https://groups.google.com/g/zaproxy-users)
     
-
-Let op: veel informatie staat verspreid op verschillende onderdelen van de officiële site. Het loont dus om goed te zoeken of gebruik te maken van de zoekfunctie op [https://www.zaproxy.org](https://www.zaproxy.org).
+⚠️ Let op: veel informatie staat verspreid op verschillende onderdelen van de officiële site. Het loont om goed te zoeken of gebruik te maken van de zoekfunctie op [https://www.zaproxy.org](https://www.zaproxy.org).

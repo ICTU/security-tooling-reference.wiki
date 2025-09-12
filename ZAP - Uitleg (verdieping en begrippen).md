@@ -1,9 +1,10 @@
 # ZAP algemeen
-ZAP is een open source tool die fungeert als een kleine, geautomatiseerde penetratietest in de pipeline. Het is een tool die, net als bij testautomatiseringsscripts, een serie acties uitvoert op de system-onder-test (SUT) om te onderzoeken of deze applicatie beveiligingskwetsbaarheden heeft. Het is niet representatief voor een echte penetratietest maar dit kan wel een goede voorbereiding zijn. Het is bedoeld voor zowel mensen die nieuw zijn op het gebied van applicatiebeveiliging als professionele penetratietesters die ter plekke een eerste analyse willen doen.
-ZAP staat voor Zed Attack Proxy en werkt dus als een proxy. Het opereert, net als een man-in-the-middel-aanval (MITM), tussen de browser en het testobject. 
+ZAP is een open source tool die fungeert als een kleine, geautomatiseerde penetratietest in de pipeline. Het is een tool die, net als bij testautomatiseringsscripts, een serie acties uitvoert op de system-onder-test (SUT) om te onderzoeken of deze applicatie beveiligingskwetsbaarheden heeft. Het is niet representatief voor een echte penetratietest, maar dit kan wel een goede voorbereiding zijn. 
+ZAP is bedoeld voor zowel mensen die geen specialist zijn op het gebied van applicatiebeveiliging, die een beveiligingsscan aan de pipeline willen toevoegen, als professionele penetratietesters die ter plekke een eerste analyse willen doen. 
+ZAP staat voor Zed Attack Proxy en werkt dus als een proxy, een tussenlaag. Het opereert, net als een man-in-the-middel-aanval (MITM), tussen de browser en het testobject (SUT). 
 
-ZAP kan geconfigureerd worden om een stappenplan (automation plan) uit te voeren vanuit de CI/CD-pijplijn. Het kan onderstaande acties uitvoeren.
-- Voer vooraf gedefinieerde reeksen acties uit met behulp van een Zest-script.[Zest-script](ZAP%20-%20Praktische%20gids%20(how-to%20en%20oplossingen).md)
+ZAP kan geconfigureerd worden om een stappenplan (in ZAP heet dit een [Automation plan](#Automation%20plan)) uit te voeren vanuit de CI/CD-pijplijn. Dit plan kan onderstaande acties uitvoeren.
+- Vooraf gedefinieerde acties uit met behulp van een Zest-script.[Zest-script](ZAP%20-%20Praktische%20gids%20(how-to%20en%20oplossingen).md) 
 - [ZAP - Praktische gids (how-to en oplossingen)](ZAP%20-%20Praktische%20gids%20(how-to%20en%20oplossingen).md)
 - De API van de applicatie scannen met behulp van de OpenAPI-specificaties.
 - Een spiderscan uitvoeren om alle blootgestelde bronnen te ontdekken.
@@ -19,29 +20,28 @@ Meer info: https://en.wikipedia.org/wiki/ZAP_(software)
 - REST API voor scripting en externe aansturing
 - Plugin-architectuur met uitbreidingen voor o.a. Selenium, HUD, Docker
 # ZAP client
-De ZAP-client wordt gebruikt voor ad hoc onderzoeken en het maken van testautomatisering (automation plan) die later gebruikt kan worden in een pipeline. Deze  standalone applicatie heeft een zeer steile leercurve en werkt niet inuïtief. Dit is de aanleiding om deze wiki op te zetten. 
+De ZAP-client wordt gebruikt voor ad hoc onderzoeken en het maken van testautomatisering (automation plan) die later gebruikt kan worden in een pipeline. Deze  standalone applicatie heeft een zeer steile leercurve en werkt niet intuïtief. Dit is de aanleiding om deze wiki op te zetten. 
 Meer info [Download en installatie](ZAP%20-%20Praktische%20gids%20(how-to%20en%20oplossingen).md#Download%20en%20installatie)
 # Automation plan
-Het automatiseren van ZAP kan het best gedaan worden door middel van een zogenaamd automation plan. Dit is een **.yaml-script** dat je kan uitvoeren in je pipeline. Door het gebruiken van een automation plan kun je ook rapportages genereren.
+Het automatiseren van ZAP kan het best gedaan worden met een zogenaamd automation plan. Dit is een **.yaml-script** dat je kan uitvoeren in je pipeline. Door het gebruiken van een automation plan kun je ook rapportages genereren.
 
-In een automation plan zitten omgevingsvariabelen (env) en jobs. De jobs zijn de stappen die worden uitgevoerd.
-script = een job die het script importeert (meer om de locatie in te laden)
+Een automation plan bevat omgevingsvariabelen (`env`) en taken (`jobs`). De jobs zijn de afzonderlijke stappen die uitgevoerd worden. Een script job importeert een scriptbestand, bijvoorbeeld om een locatie of configuratiebestand in te laden.
 
 Onderstaande onderdelen zitten doorgaans in een automation plan.
-- De application context (URLs, authentication, session management)
+- De application context (URL's, authentication, session management)
 - Verschillende scan jobs (passive scan, script execution, OpenAPI scanning, spider scanning, etc.)
 - Instellingen voor report generation
 
 # Acties / jobs
 ZAP kent meerdere acties (vaak scans genoemd), de belangrijkste zijn: passive scan en active scan. Waarbij de eerste een onderzoek is om te kijken welke URL's en links er te vinden zijn en de tweede is meer een aanval op die URL's. Active scan is dus een verwarrende naamgeving.
 
-- open api - scant swagger
+- OpenAPI - scant OpenAPI-specificaties (net zoals Swagger dit doet)
 - spider
-- ajax spider
-- sequence. active scan = uitvoer van het ZEST script
+- [AJAX](https://nl.wikipedia.org/wiki/Asynchronous_JavaScript_and_XML) spider
+- sequence. active scan = uitvoer van het ZEST script ❌ dit moet beter worden verwoord, hoe staat een sequence in relatie met een active scan?
 # Omgevingsvariabelen in ZAP
 
-Binnen het **ZAP Automation Framework** kun je gebruikmaken van omgevingsvariabelen om je automation plans flexibeler en herbruikbaar te maken. Deze variabelen worden gedefinieerd in het `env:`-gedeelte van je YAML-configuratie.
+Binnen het **ZAP Automation Framework** kun je gebruikmaken van omgevingsvariabelen om je automation plannen flexibeler en herbruikbaar te maken. Deze variabelen worden gedefinieerd in het `env:`-gedeelte van je YAML-configuratie.
 ### Gebruik
 
 Omgevingsvariabelen worden ingesteld in het `parameters`-veld van de `env`-sectie, bijvoorbeeld:
@@ -92,7 +92,7 @@ jobs:
     
 - In velden waar variabelen niet automatisch worden geïnterpreteerd (zoals binnen bepaalde scripts), moet je dit handmatig oplossen.
     
-- De interpolatie gebeurt **eenmalig** bij het laden van het automation plan; dynamische aanpassing tijdens runtime is niet mogelijk.
+- De interpolatie gebeurt **eenmalig** bij het laden van het automation-plan; dynamische aanpassing tijdens runtime is niet mogelijk.
 
 Meer informatie: [Officiële bronnen](ZAP%20-%20Referenties%20en%20Links.md#Officiële%20bronnen)
 
