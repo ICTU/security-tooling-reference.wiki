@@ -3,25 +3,13 @@ Zoals de naam aangeeft is ZAP een proxy. Om een applicatie te testen moet al het
 ## 1. Tutorial — ZAP installatie
 
 In dit hoofdstuk wordt uitgelegd hoe je de basis van ZAP installeert en de basisfuncties gaat gebruiken. 
-
-
-[foo]: /url "title"
-
-[foo]
-
-
-[link](/uri "title")
-
 ### Stap 1 — Installeer ZAP
 Er zijn verschillende manieren om ZAP te installeren en te gebruiken. 
-- Stand-alone desktop applicatie met GUI, handig voor **exploratief testen** en het opnemen van **Sequences**.  
+- Stand-alone desktop-applicatie met GUI, handig voor **exploratief testen** en het opnemen van **Sequences**.  
 - **Docker** gebruik je vooral voor **automatisering, pipelines en consistentie**.
 
-**Desktop GUI**  
-- [Download ZAP](ZAP---Praktische-gids-(how-to-en-oplossingen)#download-en-installatie) en start de GUI.
-- Handig voor 
-
-
+In deze handleiding wordt de Desktop-applicatie gebruikt. 
+[Download ZAP en installeer ZAP](ZAP---Praktische-gids-(how-to-en-oplossingen)#download-en-installatie) 
 ### Stap 2 — Proxy instellen
 - Gebruik de geïntegreerde browser of;
 - Zet je browser (Firefox/Chromium) op `http://localhost:8090`.  
