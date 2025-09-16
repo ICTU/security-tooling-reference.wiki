@@ -11,14 +11,15 @@ Er zijn verschillende manieren om ZAP te installeren en te gebruiken.
 In deze handleiding wordt de Desktop-applicatie gebruikt. 
 [Download ZAP en installeer ZAP](ZAP---Praktische-gids-(how-to-en-oplossingen)#download-en-installatie) 
 ### Stap 2 — Proxy instellen
-- Gebruik de geïntegreerde browser of;
-- Zet je browser (Firefox/Chromium) op `http://localhost:8090`.  
-- Bezoek de applicatie → requests verschijnen in **History**.  
+- Gebruik de geïntegreerde browser van de ZAP GUI of; ❌ dan krijg ik een `PR_CONNECT_RESET_ERROR`
+- Zet je browser (Firefox/Chromium) op `http://localhost:8090`. ❌ dan krijg ik: `Kan geen verbinding maken`  
+- ❌ moet je hier niet met de manual explore pagina werken?
+- Bezoek de webapplicatie of webpagina → requests verschijnen in **History**.  
 - ZAP functioneert als **MITM-proxy**: alle verkeer wordt zichtbaar en kan later opnieuw worden afgespeeld.  
 ![Geïntegreerde ZAP-Browser](img/ZAP_Browser.png "De browser die geïntegreerde is in ZAP en standaard via de proxy loopt")
 *De browser die geïntegreerde is in ZAP en standaard via de proxy loopt.*
 ### Stap 3 — Context maken
-- Rechtsklik op de site in **Sites** → *Include in Context → New Context*.  
+- Rechtsklik op de site in **Sites** → *Include in Context → New Context*.  ❌ waarom zou ik dit moeten doen dan? dat leg je niet uit
 - Definieer:
   - **IncludePaths / ExcludePaths** (regex ondersteund)  
   - (Optioneel) **Authentication** + **Users** + **Session Management**  
