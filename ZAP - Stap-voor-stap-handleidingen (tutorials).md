@@ -11,6 +11,9 @@ In dit hoofdstuk wordt uitgelegd hoe je de basis van ZAP installeert en de basis
 - [[ZAP - Praktische gids (how-to en oplossingen)#download-en-installatie|Download ZAP]]
 - Handig voor **exploratief testen** en het opnemen van **Sequences**.  
 
+[Download ZAP](ZAP---Praktische-gids-(how-to-en-oplossingen)#download-en-installatie)
+
+
 [docker](https://www.docker.com)
 
 **Docker** 
