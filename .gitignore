@@ -6,6 +6,9 @@
 .Trashes
 __MACOSX/
 
+# ignore local-only files
+/LOCAL-ONLY/
+
 # Obsidian editor config
 .obsidian/
 
