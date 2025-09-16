@@ -61,6 +61,7 @@ zap.sh -cmd -autorun /zap/wd/af-plan.yaml
 ---
 
 ## 2. How-to guides
+❌ @Arre moet dit wel hier? (deze pagina is alleen tutorials)
 
 ### A. Automation Plan met quality gate
 Een compleet plan dat **verkenning, scanning, rapportage en quality gates** combineert:

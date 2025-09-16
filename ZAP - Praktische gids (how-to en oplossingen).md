@@ -7,8 +7,9 @@ Voor het opstarten van de tool is Java JRE versie 11 of hoger nodig (geen JDK). 
 ![](img/jre.png)
 
 # Bekende beperkingen
+## HTTP Request methods
 
-Naast HTTP GET, HTTP POST en HTTP PUT zijn er nog meer [request methods](https://en.wikipedia.org/wiki/HTTP#Request_methods) zoals HTTP PATCH. ZAP ondersteunt dit (nog, 2025) niet.
+Naast HTTP GET, HTTP POST en HTTP PUT zijn er nog meer [request methods](https://en.wikipedia.org/wiki/HTTP#Request_methods) zoals HTTP PATCH. ZAP ondersteunt dit nog (in 2025) niet.
 
 Wanneer je PATCH in een sequence probeert te gebruiken, stopt de sequence bij de overview. Als je PATCH via een andere route probeert te implementeren, krijg je de volgende foutmelding:
 
