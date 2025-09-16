@@ -11,6 +11,8 @@ __MACOSX/
 
 # Obsidian editor config
 .obsidian/
+.obsidian/workspace.json
+.obsidian/core-plugins.json
 
 # VS Code workspace settings
 .vscode/
@@ -21,6 +23,19 @@ __MACOSX/
 *.tmp
 *~
 
-# Thumbnails or cache
+# Windows system files
 Thumbs.db
 ehthumbs.db
+Desktop.ini
+
+# Windows hidden folders (optional)
+$RECYCLE.BIN/
+System Volume Information/
+
+# Windows backup and temporary files
+*.bak
+*.tmp
+*.log
+
+# Windows-specific Git lock files
+*.lock
