@@ -9,6 +9,9 @@ In dit hoofdstuk wordt uitgelegd hoe je de basis van ZAP installeert en de basis
 
 [foo]
 
+
+[link](/uri "title")
+
 ### Stap 1 — Installeer ZAP
 Er zijn verschillende manieren om ZAP te installeren en te gebruiken. 
 - Stand-alone desktop applicatie met GUI, handig voor **exploratief testen** en het opnemen van **Sequences**.  

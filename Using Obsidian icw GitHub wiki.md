@@ -62,6 +62,48 @@ GitHub can make use of the standard markdown links, which does remove the â€˜!â€
 
 ![](img/Pasted%20image%2020250728154335.png)
 
+
+
+# GitHub Flavoured MarkDown Tips
+
+## Links
+
+```markdown
+[link](/uri "title")
+```
+
+```html
+<p><a href="/uri" title="title">link</a></p>
+```
+
+## Link reference definition
+
+```markdown
+[foo]: /url "title"
+
+[foo]
+```
+
+```html
+<p><a href="/url" title="title">foo</a></p>
+```
+
+## Images
+
+```markdown
+![foo](/url "title")
+```
+
+```html
+<p><img src="/url" alt="foo" title="title" /></p>
+```
+
+## Image Caption
+
+![Alternative Text](https://www.google.com/logos/doodles/2025/fathers-day-2025-sept-7-6753651837110805-2x.png "Title of the image")
+<caption>hello this is the caption</caption>
+
+
 More info:
 https://github.github.com/gfm/
 
