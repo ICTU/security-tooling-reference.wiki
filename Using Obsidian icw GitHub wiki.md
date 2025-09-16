@@ -98,13 +98,12 @@ GitHub can make use of the standard markdown links, which does remove the â€˜!â€
 <p><img src="/url" alt="foo" title="title" /></p>
 ```
 
-## Image Caption
 
-<figure>
+
+
 
 ![Alternative Text](https://www.google.com/logos/doodles/2025/fathers-day-2025-sept-7-6753651837110805-2x.png "Title of the image")
-<figcaption>hello this is the caption</figcaption>
-</figure>
+
 
 More info:
 https://github.github.com/gfm/
