@@ -1,7 +1,7 @@
 # pull wiki repo
 pull repo locally using git clone
 
-create git ignore
+create git ignore (.[gitignore](https://docs.github.com/en/get-started/git-basics/ignoring-files))
 ```
 # macOS system files
 .DS_Store
@@ -11,8 +11,13 @@ create git ignore
 .Trashes
 __MACOSX/
 
+# ignore local-only files in this folder
+/LOCAL-ONLY/
+
 # Obsidian editor config
 .obsidian/
+.obsidian/workspace.json
+.obsidian/core-plugins.json
 
 # VS Code workspace settings
 .vscode/
@@ -23,9 +28,22 @@ __MACOSX/
 *.tmp
 *~
 
-# Thumbnails or cache
+# Windows system files
 Thumbs.db
 ehthumbs.db
+Desktop.ini
+
+# Windows hidden folders (optional)
+$RECYCLE.BIN/
+System Volume Information/
+
+# Windows backup and temporary files
+*.bak
+*.tmp
+*.log
+
+# Windows-specific Git lock files
+*.lock
 ```
 
  git remote set-url origin git@github.com:ICTU/security-tooling-reference.wiki
@@ -43,3 +61,8 @@ GitHub can make use of the standard markdown links, which does remove the â€˜!â€
 
 
 ![](img/Pasted%20image%2020250728154335.png)
+
+More info:
+https://github.github.com/gfm/
+
+https://help.obsidian.md/obsidian-flavored-markdown
