@@ -7,12 +7,11 @@ In dit hoofdstuk wordt uitgelegd hoe je de basis van ZAP installeert en de basis
 ### Stap 1 — Installatie
 **Desktop GUI**  
 - Download *ZAP* en start de GUI.
-- (hoi)[(hoi)[ZAP - Praktische gids (how-to en oplossingen)#download-en-installatie]]
-- http://www.google.com 
-- [[Download ZAP]]
-- [[download en installatie]]
-- 
+- [[ZAP - Praktische gids (how-to en oplossingen)#download-en-installatie]]
+- [[ZAP - Praktische gids (how-to en oplossingen)#download-en-installatie|Download ZAP]]
 - Handig voor **exploratief testen** en het opnemen van **Sequences**.  
+
+[docker](https://www.docker.com)
 
 **Docker** 
 ```bash
