@@ -69,11 +69,11 @@ GitHub can make use of the standard markdown links, which does remove the â€˜!â€
 ## Links
 
 ```markdown
-[link](/uri "title")
+[link](/uri#heading-reference "title")
 ```
 
 ```html
-<p><a href="/uri" title="title">link</a></p>
+<p><a href="/uri#heading-reference" title="title">link</a></p>
 ```
 
 ## Link reference definition
@@ -99,7 +99,7 @@ GitHub can make use of the standard markdown links, which does remove the â€˜!â€
 ```
 
 
-
+Example:
 
 
 ![Alternative Text](https://www.google.com/logos/doodles/2025/fathers-day-2025-sept-7-6753651837110805-2x.png "Title of the image")
