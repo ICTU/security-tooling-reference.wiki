@@ -1,4 +1,4 @@
-[automationplan]
+
 ## Validatie (later verwijderen)
 
 |              | status ❌ ⚠️ ✅ |
@@ -40,7 +40,7 @@ Onderstaande onderdelen zitten doorgaans in een automation plan.
 - Verschillende scan jobs (passive scan, script execution, OpenAPI scanning, spider scanning, etc.)
 - Instellingen voor report generation
 -
-[automationplan]
+[Automation Plan]
 
 # Acties / jobs
 ZAP kent meerdere acties (vaak scans genoemd), de belangrijkste zijn: passive scan en active scan. Waarbij de eerste een onderzoek is om te kijken welke URL's en links er te vinden zijn en de tweede is meer een aanval op die URL's. Active scan is dus een verwarrende naamgeving.
@@ -238,3 +238,15 @@ jobs:
 ```
 
 ---
+
+
+[Checklist Klaar voor CI CD]: ZAP---Checklist---Klaar-voor-CI-CD "ZAP Checklist Klaar voor CI CD"
+[Automation Plan]: ZAP---Gids-Automation-Plan "ZAP Gids Automation Plan"
+[Installatie]: ZAP---Gids-Installatie "ZAP Gids Installatie"
+[Kibana]: ZAP---Gids-Kibana "ZAP Gids Kibana"
+[Pipeline integratie]: ZAP---Gids-Pipeline-integratie "ZAP Gids Pipeline integratie"
+[ZEST]: ZAP---Gids-ZEST "ZAP Gids ZEST"
+[Probleemoplossing]: ZAP---Probleemoplossing "ZAP Probleemoplossing"
+[Referenties en Links]: ZAP---Referenties-en-Links "ZAP Referenties en Links"
+[Stap-voor-stap script maken]: ZAP---Stap-voor-stap-ZAP-script-maken "ZAP Stap-voor-stap script maken"
+[Verdieping en begrippen]: ZAP---Verdieping-en-begrippen "ZAP Verdieping en begrippen"
