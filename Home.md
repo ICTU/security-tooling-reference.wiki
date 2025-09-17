@@ -4,7 +4,7 @@ Deze wiki is opgezet omdat het, met name met ZAP, moeilijk is om met deze tools 
 Zed Attack Proxy (ZAP) is een open-source tool die gebruikt wordt voor het testen van de beveiliging van webapplicaties. ZAP fungeert als een proxy tussen je browser en de server, waardoor je het verkeer kunt analyseren en manipuleren om kwetsbaarheden te vinden, zoals XSS en SQL-injecties. ZAP biedt functies als automatische scans, handmatige testen, rapportage en uitbreidbare plug-ins. Het integreert goed in CI/CD-processen en ondersteunt API-tests.
 - [[ZAP - Uitleg (verdieping en begrippen)]]
 - [[ZAP - Stap-voor-stap-handleidingen (tutorials)]]
-- [[ZAP - Praktische gids (how-to en oplossingen)]]
+- [[ZAP - Probleemoplossing]]
 - [[ZAP - Referenties en Links]]
 # Dependency-Track 
 Dependency-Track is een applicatie die los staat van je pipeline en SBoM ontvangt en de securitydatabase periodiek bevraagd om te bepalen of de softwarecomponenten in uit de SBoM kwetsbaarheden bevat. In een SBoM kunnen zowel container images als softwarebibliotheken worden opgenomen. Ook al lijken de namen sterk op elkaar, deze tool moet niet verward worden met de onderstaande. Ze hebben overlap maar ook verschillen.

@@ -156,7 +156,7 @@ Voor **stateful flows** (login, checkout, transacties) die spiders vaak missen.
 
 ---
 
-### D. Referentie YAML-bestand
+### D. Referentie-YAML-bestand
 
 ```yaml annotate
 env:

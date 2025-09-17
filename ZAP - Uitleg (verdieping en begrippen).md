@@ -8,7 +8,7 @@ ZAP kan geconfigureerd worden om een stappenplan (in ZAP heet dit een [Automatio
 - De API van de applicatie scannen met behulp van de OpenAPI-specificaties.
 - Een spiderscan uitvoeren om alle blootgestelde bronnen te ontdekken.
 - Actieve en passieve beveiligingsscans uitvoeren op de API en de bronnen die zijn ontdekt tijdens de spiderscan.
-- Rapporten genereren in zowel machinaal leesbare (XML) als menselijk leesbare (HTML) formaten, zodat deze toegankelijk zijn in Quality-time.
+- Rapporten genereren in zowel computer leesbare (XML) als menselijk leesbare (HTML) formaten, zodat deze toegankelijk zijn in Quality-time.
 ## Geschiedenis en achtergrond
 ZAP is ontstaan als een fork van Paros Proxy en is sinds 2010 uitgegroeid tot een van de meest gebruikte open source webapplicatie securityscanners. Het is vooral populair onder QA-engineers, ethical hackers en DevOps-teams vanwege de combinatie van open source en uitgebreide functionaliteit.
 Meer info: [zie de Wikipedia-pagina van ZAP](https://en.wikipedia.org/wiki/ZAP_(software))
@@ -20,7 +20,7 @@ Meer info: [zie de Wikipedia-pagina van ZAP](https://en.wikipedia.org/wiki/ZAP_(
 - Plugin-architectuur met uitbreidingen voor o.a. Selenium, HUD, Docker
 # ZAP client
 De ZAP-client wordt gebruikt voor ad hoc onderzoeken en het maken van testautomatisering (automation plan) die later gebruikt kan worden in een pipeline. Deze  standalone applicatie heeft een zeer steile leercurve en werkt niet intuïtief. Dit is de aanleiding om deze wiki op te zetten. 
-Meer info [Download en installatie](ZAP%20-%20Praktische%20gids%20(how-to%20en%20oplossingen).md#Download%20en%20installatie)
+Meer info [Download en installatie](ZAP%20-%20Probleemoplossing.md#Download%20en%20installatie)
 # Automation plan
 Het automatiseren van ZAP kan het best gedaan worden met een zogenaamd automation plan. Dit is een **.yaml-script** dat je kan uitvoeren in je pipeline. Door het gebruiken van een automation plan kun je ook rapportages genereren.
 
@@ -30,6 +30,8 @@ Onderstaande onderdelen zitten doorgaans in een automation plan.
 - De application context (URL's, authentication, session management)
 - Verschillende scan jobs (passive scan, script execution, OpenAPI scanning, spider scanning, etc.)
 - Instellingen voor report generation
+-
+❌ hier moet een link komen naar how to automation plan
 
 # Acties / jobs
 ZAP kent meerdere acties (vaak scans genoemd), de belangrijkste zijn: passive scan en active scan. Waarbij de eerste een onderzoek is om te kijken welke URL's en links er te vinden zijn en de tweede is meer een aanval op die URL's. Active scan is dus een verwarrende naamgeving.
@@ -98,7 +100,7 @@ Meer informatie: [Officiële bronnen](ZAP%20-%20Referenties%20en%20Links.md#Offi
 # Zest - ZAP's eigen automation
 ## Wat is ZEST?
 
-**Zest** is een scripttaal ontwikkeld door Mozilla, specifiek voor security testing. Het is ontworpen om eenvoudig leesbare en herbruikbare scripts te maken die het gedrag van een gebruiker of aanvaller simuleren binnen ZAP.
+**Zest** is een scripttaal ontwikkeld door Mozilla, specifiek voor security testing. Het is ontworpen om eenvoudig leesbare en herbruikbare scripts te maken die het gedrag van een gebruiker of aanvaller simuleren binnen ZAP. De doorontwikkeling van Zest wordt momenteel gedaan in de ZAP-repo en inmiddels niet meer in de repo van Mozilla.
 
 Zest-scripts zijn:
 - **Menselijk leesbaar** en gebaseerd op JSON-structuur
@@ -114,3 +116,5 @@ Zest wordt vaak gebruikt voor:
 Zest ondersteunt conditionele logica (zoals if-statements), logging, loops, en integratie met andere ZAP-functies zoals scan rules en contexten.
 
 Meer informatie: [Officiële bronnen](ZAP%20-%20Referenties%20en%20Links.md#Officiële%20bronnen)
+
+[Bronnen](ZAP - Referenties en Links#Officiële bronnen)
