@@ -1,3 +1,10 @@
+## Validatie (later verwijderen)
+
+|              | status ❌ ⚠️ ✅ |
+| ------------ | ------------- |
+| Taal         |  ✅            |
+| Instructies  |               |
+| (Dead) Links |               |
 
 # ZAP in combinatie met Kibana
 

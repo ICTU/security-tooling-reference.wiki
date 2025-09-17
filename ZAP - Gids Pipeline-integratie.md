@@ -1,3 +1,11 @@
+## Validatie (later verwijderen)
+
+|              | status ❌ ⚠️ ✅ |
+| ------------ | ------------- |
+| Taal         |  ✅            |
+| Instructies  |               |
+| (Dead) Links |               |
+
 # Portabiliteit en omgevingsvariabelen
 
 Bij het werken met ZAP Automation Plans is het belangrijk om rekening te houden met portabiliteit. Scripts die lokaal goed functioneren, kunnen in een CI/CD-omgeving onverwachte problemen opleveren. Dit komt voornamelijk doordat omgevingsvariabelen (environment variables) anders zijn ingericht op een ontwikkelmachine dan in een pipeline-omgeving.

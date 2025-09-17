@@ -1,3 +1,11 @@
+## Validatie (later verwijderen)
+
+|              | status ❌ ⚠️ ✅ |
+| ------------ | ------------- |
+| Taal         |  ✅            |
+| Instructies  |               |
+| (Dead) Links |               |
+
 # ZAP algemeen
 ZAP is een open source tool die fungeert als een kleine, geautomatiseerde penetratietest in de pipeline. Het is een tool die, net als bij testautomatiseringsscripts, een serie acties uitvoert op de system-onder-test (SUT) om te onderzoeken of deze applicatie beveiligingskwetsbaarheden heeft. Het is niet representatief voor een echte penetratietest, maar dit kan wel een goede voorbereiding zijn. 
 ZAP is bedoeld voor zowel mensen die geen specialist zijn op het gebied van applicatiebeveiliging, die een beveiligingsscan aan de pipeline willen toevoegen, als professionele penetratietesters die ter plekke een eerste analyse willen doen. 
@@ -18,7 +26,7 @@ Meer info: [zie de Wikipedia-pagina van ZAP](https://en.wikipedia.org/wiki/ZAP_(
 - Integratie met CI/CD (bijv. Jenkins, GitHub Actions)
 - REST API voor scripting en externe aansturing
 - Plugin-architectuur met uitbreidingen voor o.a. Selenium, HUD, Docker
-# ZAP client
+# ZAP-client
 De ZAP-client wordt gebruikt voor ad hoc onderzoeken en het maken van testautomatisering (automation plan) die later gebruikt kan worden in een pipeline. Deze  standalone applicatie heeft een zeer steile leercurve en werkt niet intuïtief. Dit is de aanleiding om deze wiki op te zetten. 
 Meer info [Download en installatie](ZAP%20-%20Probleemoplossing.md#Download%20en%20installatie)
 # Automation plan
@@ -117,31 +125,115 @@ Zest ondersteunt conditionele logica (zoals if-statements), logging, loops, en i
 
 Meer informatie: [Officiële bronnen](ZAP%20-%20Referenties%20en%20Links.md#Officiële%20bronnen)
 
-[Officiële bronnen](/ZAP%20-%20Referenties%20en%20Links.md#Officiële%20bronnen)
-
-1. [Bronnen kaal](ZAP - Referenties en Links) ❌ 
-2. [Bronnen alleen extensie](ZAP - Referenties en Links.md) ❌ 
-3. [Bronnen alleen URI](ZAP%20-%20Referenties%20en%20Links) ✅ ✅ 
-4. [Bronnen URI en extensie](ZAP%20-%20Referenties%20en%20Links.md) ✅ ❌ 
-5. [Bronnen slash](/ZAP - Referenties en Links) ❌ 
-6. [Bronnen slash en extensie](/ZAP - Referenties en Links.md) ❌ 
-7. [Bronnen URI en slash](/ZAP%20-%20Referenties%20en%20Links) ✅ ❌ 
-8. [Bronnen URI en extensie en slash](/ZAP%20-%20Referenties%20en%20Links.md) ✅ ❌ 
 
 
+## Reference — Syntax, jobs en begrippen
 
 
+### Belangrijke jobs
+- **OpenAPI**: laadt de API-specificatie  
+- **spider / ajaxSpider**: verken endpoints  
+- **activeScan / activeScan-config**: actieve aanvalsscan  
+- **script (Zest)**: sequences of custom logic  
+- **report**: output in html/xml/sarif  
+- **exitStatus**: quality gate  
 
-9. [Bronnen alleen URI - met hash en spaties](ZAP%20-%20Referenties%20en%20Links#community-en-ondersteuning) ✅ ✅ 
-10. [Bronnen alleen URI - met hash en hyphens](ZAP---Referenties-en-Links#community-en-ondersteuning) ✅ ✅ 
+### Variabelen
+```yaml
+env:
+  parameters:
+    base_url: "https://test.example.org"
+    release_name: "v1.2.3"
+```
+Gebruik als `${variabelenaam}` in jobs.
+
+### Context-management
+- Context in GUI ≠ Context in Automation Plan (kopie!).  
+- Synchroniseer handmatig of genereer plan opnieuw na wijzigingen.  
+
+---
+
+## Explanation — Concepten & best practices
+
+- **ZAP is geen vervanging van een pentest (penetratietest)**, maar biedt een **shift-left security check op een draaiende (runtime) applicatie.**.  
+- **Proxy-model**: inzicht in al het verkeer; History is fantastisch voor het bouwen van flows.  
+- **Passive vs Active scan**: passief = observeren, actief = muteren en aanvallen.  
+- **Sequences**: onmisbaar voor flows met login of state.  
+- **Authenticatie**: integreer altijd in context; voorkom false negatives.  
+- **Exit-criteria**: altijd tijds- en regellimieten instellen; zo blijft CI voorspelbaar.  
+- **Rapportage**: HTML voor menselijk lezen, XML/SARIF voor dashboards en quality tooling.  
+
+---
 
 
+### C. Authenticatie
+- **Form-based**: configureer context (login URL, users, logged-in regex).  
+- **Tokens (header/bearer)**: gebruik **Replacer** of **HTTP Sender** script.  
+- **OIDC/JWT**: vaak herbruikbaar, maar hou rekening met expiratie en refresh.  
+- **SAML**: tokens zijn niet herbruikbaar → elke run opnieuw ophalen (via sequence of regex **Moet nog uitgewerkt worden in tutorial**). ❌  
 
+---
 
+### D. Referentie-YAML-bestand
 
+```yaml annotate
+env:
+  contexts:
+    - name: "ICTU-Test"
+      urls:
+        - "http://testphp.vulnweb.com"
+      includePaths:
+        - "http://testphp.vulnweb.com.*"
+      authentication:
+        method: "form"
+        parameters:
+          loginUrl: "http://testphp.vulnweb.com/login.php"
+          loginRequestBody: "uname={%username%}&pass={%password%}&login=login"
+        verification:
+          loggedInRegex: "Logout"
+          loggedOutRegex: "Login"
+      sessionManagement:
+        method: "cookie"
+      users:
+        - name: "demo-user"
+          credentials:
+            username: "test"
+            password: "test"
 
+jobs:
+  - type: passiveScan-config
+    parameters:
+      maxAlertsPerRule: 0
 
+  - type: spider
+    parameters:
+      context: "ICTU-Test"
+      user: "demo-user"
+      maxDuration: 2
 
+  - type: ajaxSpider
+    parameters:
+      context: "ICTU-Test"
+      user: "demo-user"
+      maxDuration: 2
 
+  - type: activeScan
+    parameters:
+      context: "ICTU-Test"
+      user: "demo-user"
+      policy: "Default Policy"
+      maxRuleDurationInMins: 2
 
+  - type: report
+    parameters:
+      template: "traditional-html"
+      reportDir: "./zap-reports"
+      reportFile: "ictu-zap-report.html"
 
+   - type: exitStatus
+    parameters:
+      warnLevel: Low
+      errorLevel: Medium
+```
+
+---

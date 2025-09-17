@@ -1,3 +1,11 @@
+## Validatie (later verwijderen)
+
+|              | status ❌ ⚠️ ✅ |
+| ------------ | ------------- |
+| Taal         |  ✅            |
+| Instructies  |               |
+| (Dead) Links |               |
+
 # Download en installatie voor desktop
 
 Een OS-specifieke variant van de ZAP Desktop Tool kan worden opgehaald van:

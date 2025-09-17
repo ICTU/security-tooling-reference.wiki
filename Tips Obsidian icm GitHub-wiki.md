@@ -114,6 +114,7 @@ Het gebruik van LRD wordt geadviseerd maar werkt helaas niet als men `#fragments
 https://github.github.com/gfm/#link-reference-definitions
 
 ## Afbeeldingen
+### Voorbeeld
 
 ```markdown
 ![foo](/url "title")
@@ -124,7 +125,7 @@ https://github.github.com/gfm/#link-reference-definitions
 ```
 
 
-Example:
+### Resultaat
 
 
 ![Alternative Text](https://www.google.com/logos/doodles/2025/fathers-day-2025-sept-7-6753651837110805-2x.png "Title of the image")

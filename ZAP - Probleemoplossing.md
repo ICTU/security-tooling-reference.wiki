@@ -2,9 +2,20 @@
 
 |              | status ❌ ⚠️ ✅ |
 | ------------ | ------------- |
-| Taal         |               |
+| Taal         |  ✅            |
 | Instructies  |               |
 | (Dead) Links |               |
+
+## Probleemoplossing
+
+- **Browser start niet bij opname**: start Firefox handmatig; ZAP snuffelt via proxy.  
+- **Geen output bij sequence headless**: gebruik GUI *Output-tab*.  
+- **Context mismatch**: Automation-context ≠ GUI-context → plan opnieuw genereren.  
+- **SAML-token faalt in CI**: token elke run vernieuwen via sequence of regex.  
+- **Regex lastig**: gebruik add-on *Regular Expression Tester*.  
+- **Scans lopen eindeloos**: altijd `maxScanDurationInMins` instellen + `exitStatus`.  
+
+
 # Bekende beperkingen
 ## HTTP Request methods
 
@@ -53,3 +64,4 @@ De HTTP 303-redirect bevat in de response-header een `Location`-veld met de URL 
 - Deze aanpak vereist dat je werkt met Zest of met aangepaste scripting binnen je automation plan.
     
 - Test dit goed, want een fout in je regex kan ertoe leiden dat je een onvolledige of ongeldige URL gebruikt.
+
