@@ -6,6 +6,7 @@
 | Instructies  |               |
 | (Dead) Links |               |
 
+[link-referentie]
 # ZAP algemeen
 ZAP is een open source tool die fungeert als een kleine, geautomatiseerde penetratietest in de pipeline. Het is een tool die, net als bij testautomatiseringsscripts, een serie acties uitvoert op de system-onder-test (SUT) om te onderzoeken of deze applicatie beveiligingskwetsbaarheden heeft. Het is niet representatief voor een echte penetratietest, maar dit kan wel een goede voorbereiding zijn. 
 ZAP is bedoeld voor zowel mensen die geen specialist zijn op het gebied van applicatiebeveiliging, die een beveiligingsscan aan de pipeline willen toevoegen, als professionele penetratietesters die ter plekke een eerste analyse willen doen. 
@@ -25,9 +26,9 @@ Meer info: [zie de Wikipedia-pagina van ZAP](https://en.wikipedia.org/wiki/ZAP_(
 - Passieve en actieve scans op webapplicaties
 - Integratie met CI/CD (bijv. Jenkins, GitHub Actions)
 - REST API voor scripting en externe aansturing
-- Plugin-architectuur met uitbreidingen voor o.a. Selenium, HUD, Docker
+- Plug-in-architectuur met uitbreidingen voor o.a. Selenium, HUD, Docker
 # ZAP-client
-De ZAP-client wordt gebruikt voor ad hoc onderzoeken en het maken van testautomatisering (automation plan) die later gebruikt kan worden in een pipeline. Deze  standalone applicatie heeft een zeer steile leercurve en werkt niet intuïtief. Dit is de aanleiding om deze wiki op te zetten. 
+De ZAP-client wordt gebruikt voor ad hoc onderzoeken en het maken van testautomatisering (automation plan) die later gebruikt kan worden in een pipeline. Deze standalone applicatie heeft een zeer steile leercurve en werkt niet intuïtief. Dit is de aanleiding om deze wiki op te zetten. 
 Meer info [Download en installatie](ZAP%20-%20Probleemoplossing.md#Download%20en%20installatie)
 # Automation plan
 Het automatiseren van ZAP kan het best gedaan worden met een zogenaamd automation plan. Dit is een **.yaml-script** dat je kan uitvoeren in je pipeline. Door het gebruiken van een automation plan kun je ook rapportages genereren.

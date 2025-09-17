@@ -4,8 +4,7 @@
 | ------------ | ------------- |
 | Taal         | ✅             |
 | Instructies  | ❌             |
-| (Dead) Links |               |
-
+| (Dead) Links | ✅              |
 Zoals de naam aangeeft is ZAP een proxy. Om een applicatie te testen moet al het webverkeer via deze proxy lopen. Met de installatie van ZAP wordt ook de proxy op dezelfde machine geïnstalleerd. Vervolgens kan het verkeer van een browser door deze proxy heen worden geleid.
 
 In dit hoofdstuk wordt uitgelegd hoe je de basis van ZAP installeert en de basisfuncties gaat gebruiken. 
