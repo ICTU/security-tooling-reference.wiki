@@ -1,14 +1,10 @@
-[link-referentie]: Tips-Obsidian-icm-GitHub-wiki "Klik hier om het voorbeeld uit te proberen."
-
-[link-referentie] 
-
 ## Validatie (later verwijderen)
 
 |              | status ❌ ⚠️ ✅ |
 | ------------ | ------------- |
-| Taal         |  ✅            |
-| Instructies  |               |
-| (Dead) Links |               |
+| Taal         | ✅             |
+| Instructies  | ❌             |
+| (Dead) Links | ✅             |
 
 # Download en installatie voor desktop
 

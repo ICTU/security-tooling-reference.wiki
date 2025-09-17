@@ -1,8 +1,7 @@
-<!-- standaard link-definities -->
 [Checklist Klaar voor CI CD]: ZAP---Checklist---Klaar-voor-CI-CD "ZAP Checklist Klaar voor CI CD"
 [Gids Automation Plan]: ZAP---Gids-Automation-Plan "ZAP Gids Automation Plan"
 [Installatie]: ZAP---Gids-Installatie "ZAP Gids Installatie"
-[Kibana]: ZAP---Gids-Kibana "ZAP Gids Kibana"
+[Gids Kibana]: ZAP---Gids-Kibana "ZAP Gids Kibana"
 [Pipeline integratie]: ZAP---Gids-Pipeline-integratie "ZAP Gids Pipeline integratie"
 [ZEST]: ZAP---Gids-ZEST "ZAP Gids ZEST"
 [Probleemoplossing]: ZAP---Probleemoplossing "ZAP Probleemoplossing"

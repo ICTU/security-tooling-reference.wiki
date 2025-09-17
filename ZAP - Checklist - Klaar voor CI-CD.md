@@ -3,9 +3,9 @@
 
 |              | status ❌ ⚠️ ✅ |
 | ------------ | ------------- |
-| Taal         |  ✅            |
-| Instructies  |               |
-| (Dead) Links |               |
+| Taal         | ✅             |
+| Instructies  | ❌             |
+| (Dead) Links | ✅             |
 
 
 - [ ] Context juist ingericht (auth, include/exclude)  

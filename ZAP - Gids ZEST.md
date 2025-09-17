@@ -1,4 +1,10 @@
+## Validatie (later verwijderen)
 
+|              | status 2025-09-17 ❌ ⚠️ ✅ |
+| ------------ | ------------------------ |
+| Taal         |                          |
+| Instructies  |                          |
+| (Dead) Links |                          |
 ### B. Sequences opnemen (Zest)
 Voor **stateful flows** (login, checkout, transacties) die spiders vaak missen.
 

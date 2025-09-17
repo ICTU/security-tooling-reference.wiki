@@ -2,9 +2,9 @@
 
 |              | status ❌ ⚠️ ✅ |
 | ------------ | ------------- |
-| Taal         |  ✅            |
-| Instructies  |               |
-| (Dead) Links |               |
+| Taal         | ✅             |
+| Instructies  | ❌             |
+| (Dead) Links | ✅             |
 
 # Automation Plan met quality gate
 Een compleet plan dat **verkenning, scanning, rapportage en quality gates** combineert:
