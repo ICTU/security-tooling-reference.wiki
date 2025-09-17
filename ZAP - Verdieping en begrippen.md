@@ -18,18 +18,23 @@ ZAP kan geconfigureerd worden om een stappenplan (in ZAP heet dit een [Automatio
 - Een spiderscan uitvoeren om alle blootgestelde bronnen te ontdekken.
 - Actieve en passieve beveiligingsscans uitvoeren op de API en de bronnen die zijn ontdekt tijdens de spiderscan.
 - Rapporten genereren in zowel computer leesbare (XML) als menselijk leesbare (HTML) formaten, zodat deze toegankelijk zijn in Quality-time.
+- 
 ## Geschiedenis en achtergrond
 ZAP is ontstaan als een fork van Paros Proxy en is sinds 2010 uitgegroeid tot een van de meest gebruikte open source webapplicatie securityscanners. Het is vooral populair onder QA-engineers, ethical hackers en DevOps-teams vanwege de combinatie van open source en uitgebreide functionaliteit.
 Meer info: [zie de Wikipedia-pagina van ZAP](https://en.wikipedia.org/wiki/ZAP_(software))
+
 ## Belangrijkste kenmerken
 - Ondersteuning voor zowel handmatige als geautomatiseerde security tests
 - Passieve en actieve scans op webapplicaties
 - Integratie met CI/CD (bijv. Jenkins, GitHub Actions)
 - REST API voor scripting en externe aansturing
 - Plug-in-architectuur met uitbreidingen voor o.a. Selenium, HUD, Docker
+- 
 # ZAP-client
 De ZAP-client wordt gebruikt voor ad hoc onderzoeken en het maken van testautomatisering (automation plan) die later gebruikt kan worden in een pipeline. Deze standalone applicatie heeft een zeer steile leercurve en werkt niet intuïtief. Dit is de aanleiding om deze wiki op te zetten. 
-Meer info [Download en installatie](ZAP%20-%20Probleemoplossing.md#Download%20en%20installatie)
+Meer info [Installatie]
+
+
 # Automation plan
 Het automatiseren van ZAP kan het best gedaan worden met een zogenaamd automation plan. Dit is een **.yaml-script** dat je kan uitvoeren in je pipeline. Door het gebruiken van een automation plan kun je ook rapportages genereren.
 
@@ -104,7 +109,7 @@ jobs:
     
 - De interpolatie gebeurt **eenmalig** bij het laden van het automation-plan; dynamische aanpassing tijdens runtime is niet mogelijk.
 
-Meer informatie: [Officiële bronnen](ZAP%20-%20Referenties%20en%20Links.md#Officiële%20bronnen)
+Meer informatie: [Officiële bronnen]
 
 # Zest - ZAP's eigen automation
 ## Wat is ZEST?
@@ -124,8 +129,7 @@ Zest wordt vaak gebruikt voor:
 
 Zest ondersteunt conditionele logica (zoals if-statements), logging, loops, en integratie met andere ZAP-functies zoals scan rules en contexten.
 
-Meer informatie: [Officiële bronnen](ZAP%20-%20Referenties%20en%20Links.md#Officiële%20bronnen)
-
+Meer informatie: [Officiële bronnen]
 
 
 ## Reference — Syntax, jobs en begrippen
@@ -238,15 +242,15 @@ jobs:
 ```
 
 ---
-
-
+<!-- standaard link-definities -->
 [Checklist Klaar voor CI CD]: ZAP---Checklist---Klaar-voor-CI-CD "ZAP Checklist Klaar voor CI CD"
-[Automation Plan]: ZAP---Gids-Automation-Plan "ZAP Gids Automation Plan"
+[Gids Automation Plan]: ZAP---Gids-Automation-Plan "ZAP Gids Automation Plan"
 [Installatie]: ZAP---Gids-Installatie "ZAP Gids Installatie"
 [Kibana]: ZAP---Gids-Kibana "ZAP Gids Kibana"
 [Pipeline integratie]: ZAP---Gids-Pipeline-integratie "ZAP Gids Pipeline integratie"
 [ZEST]: ZAP---Gids-ZEST "ZAP Gids ZEST"
 [Probleemoplossing]: ZAP---Probleemoplossing "ZAP Probleemoplossing"
 [Referenties en Links]: ZAP---Referenties-en-Links "ZAP Referenties en Links"
+[ Officiële bronnen]: ZAP---Referenties-en-Links#officiele-bronnen "ZAP Officiële bronnen"
 [Stap-voor-stap script maken]: ZAP---Stap-voor-stap-ZAP-script-maken "ZAP Stap-voor-stap script maken"
 [Verdieping en begrippen]: ZAP---Verdieping-en-begrippen "ZAP Verdieping en begrippen"
