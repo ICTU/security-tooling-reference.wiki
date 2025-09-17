@@ -76,6 +76,8 @@ GitHub can make use of the standard markdown links, which does remove the ‘!�
 ## Interne Links
 Let op: voor het maken van een correcte interne link (dus naar andere pagina's op dezelfde wiki) die werkt in ZOWEL GitHub wiki als Obsidian een link aan onderstaande voorwaarden voldoen:
 - spaties zijn vervangen door `%20` of `-`. 
+- hoofdletters → blijven meestal behouden (maar het is verstandig om de exacte paginatitel te checken)
+- speciale tekens (zoals `?`, `,`, `/`) → vaak verwijderd of omgezet
 - geen slash aan het begin van het adres
 - geen extensie op het eind
 
@@ -89,15 +91,15 @@ Let op: voor het maken van een correcte interne link (dus naar andere pagina's o
 ```markdown
 [linktekst](/uri#heading-reference "title")
 
-[Voorbeeld-link naar deze pagina](Hoe%20gebruik%20je%20Obsidian%20icm%20GitHub-wiki?#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
+[Voorbeeld-link naar deze pagina](Hoe%20gebruik%20je%20Obsidian%20icm%20GitHub-wiki#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
 
-[Voorbeeld-link naar deze pagina](Hoe-gebruik-je-Obsidian-icm-GitHub-wiki?#Interne-Links "Klik hier om het voorbeeld uit te proberen.")
+[Voorbeeld-link naar deze pagina](Hoe-gebruik-je-Obsidian-icm-GitHub-wiki#Interne-Links "Klik hier om het voorbeeld uit te proberen.")
 
 ```
 ### Resultaat
-[Voorbeeld-link naar deze pagina](Hoe%20gebruik%20je%20Obsidian%20icm%20GitHub-wiki?#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
+[Voorbeeld-link naar deze pagina](Hoe%20gebruik%20je%20Obsidian%20icm%20GitHub-wiki#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
 
-[Voorbeeld-link naar deze pagina](Hoe-gebruik-je-Obsidian-icm-GitHub-wiki?#Interne-Links "Klik hier om het voorbeeld uit te proberen.")
+[Voorbeeld-link naar deze pagina](Hoe-gebruik-je-Obsidian-icm-GitHub-wiki#Interne-Links "Klik hier om het voorbeeld uit te proberen.")
 
 
 ## Link reference definitie
