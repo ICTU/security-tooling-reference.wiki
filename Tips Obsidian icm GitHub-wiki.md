@@ -79,18 +79,17 @@ De GitHub-wiki werkt met een bijzondere versie van MarkDown namelijk GFM (GitHub
 Let op: voor het maken van een correcte interne link (dus naar andere pagina's op dezelfde wiki) die werkt in ZOWEL GitHub-wiki als Obsidian een link aan onderstaande voorwaarden voldoen:
 - spaties zijn vervangen door `%20` of `-`. → **voorkeur voor `-` ivm leesbaarheid**
 - hoofdletters → blijven meestal behouden (maar het is verstandig om de exacte paginatitel te checken)
-- speciale tekens (zoals `?`, `,`, `/`) → vaak verwijderd of omgezet → **bij voorkeur speciale tekens vermijden omdat het dan niet werkt in Obsidian!**
+- speciale tekens (zoals `?`, `,`, `/`) → vaak verwijderd of [omgezet](https://www.urlencoder.org/) → **bij voorkeur speciale tekens vermijden omdat het dan niet werkt in Obsidian!**
 - geen slash aan het begin van het adres
 - geen extensie (zoals `.md` op het eind)
 - de `#fragment-identifier` is altijd met kleine letters en de spaties zijn **altijd hyphens**
 ### Voorbeeld
 ```markdown
 
-[Voorbeeld-link naar deze pagina](Hoe%20gebruik%20je%20Obsidian%20icm%20GitHub-wiki%3F#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
+[Voorbeeld-link naar deze pagina](Tips%20Obsidian%20icm%20GitHub-wiki#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
 
 [Voorbeeld-link naar deze pagina](Hoe-gebruik-je-Obsidian-icm-GitHub-wiki%3F#interne-links "Klik hier om het voorbeeld uit te proberen.")
 
-[Voorbeeld-link naar deze pagina](Hoe%20gebruik%20je%20Obsidian%20icm%20GitHub-wiki%3F#interne-links "Klik hier om het voorbeeld uit te proberen.")
 
 ```
 ### Resultaat
