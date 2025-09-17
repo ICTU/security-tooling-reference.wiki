@@ -7,6 +7,6 @@
 [ZEST]: ZAP---Gids-ZEST "ZAP Gids ZEST"
 [Probleemoplossing]: ZAP---Probleemoplossing "ZAP Probleemoplossing"
 [Referenties en Links]: ZAP---Referenties-en-Links "ZAP Referenties en Links"
-[ Officiële bronnen]: ZAP---Referenties-en-Links#officiele-bronnen "ZAP Officiële bronnen"
+[ Officiële bronnen]: ZAP---Referenties-en-Links##officiële-bronnen "ZAP Officiële bronnen"
 [Stap-voor-stap script maken]: ZAP---Stap-voor-stap-ZAP-script-maken "ZAP Stap-voor-stap script maken"
 [Verdieping en begrippen]: ZAP---Verdieping-en-begrippen "ZAP Verdieping en begrippen"
