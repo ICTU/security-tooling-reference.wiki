@@ -45,7 +45,7 @@ Onderstaande onderdelen zitten doorgaans in een automation plan.
 - Verschillende scan jobs (passive scan, script execution, OpenAPI scanning, spider scanning, etc.)
 - Instellingen voor report generation
 -
-[Automation Plan]
+Voor meer info, zie:[Gids Automation Plan]
 
 # Acties / jobs
 ZAP kent meerdere acties (vaak scans genoemd), de belangrijkste zijn: passive scan en active scan. Waarbij de eerste een onderzoek is om te kijken welke URL's en links er te vinden zijn en de tweede is meer een aanval op die URL's. Active scan is dus een verwarrende naamgeving.
@@ -251,6 +251,6 @@ jobs:
 [ZEST]: ZAP---Gids-ZEST "ZAP Gids ZEST"
 [Probleemoplossing]: ZAP---Probleemoplossing "ZAP Probleemoplossing"
 [Referenties en Links]: ZAP---Referenties-en-Links "ZAP Referenties en Links"
-[ Officiële bronnen]: ZAP---Referenties-en-Links##officiële-bronnen "ZAP Officiële bronnen"
+[ Officiële bronnen]: ZAP---Referenties-en-Links#officiële-bronnen "ZAP Officiële bronnen"
 [Stap-voor-stap script maken]: ZAP---Stap-voor-stap-ZAP-script-maken "ZAP Stap-voor-stap script maken"
 [Verdieping en begrippen]: ZAP---Verdieping-en-begrippen "ZAP Verdieping en begrippen"
