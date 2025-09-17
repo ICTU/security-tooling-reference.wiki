@@ -75,6 +75,9 @@ De GitHub-wiki werkt met een bijzondere versie van MarkDown namelijk GFM (GitHub
 ```html
 <p><a href="/uri#fragment-identifier" title="titel">linktekst</a></p>
 ```
+
+### Zie ook
+https://github.github.com/gfm/#links
 ## Interne Links
 Let op: voor het maken van een correcte interne link (dus naar andere pagina's op dezelfde wiki) die werkt in ZOWEL GitHub-wiki als Obsidian een link aan onderstaande voorwaarden voldoen:
 - spaties zijn vervangen door `%20` of `-`. → **voorkeur voor `-` ivm leesbaarheid**
@@ -94,17 +97,21 @@ Let op: voor het maken van een correcte interne link (dus naar andere pagina's o
 
 ## Link-reference-definitie
 Het gebruik van **link reference definitions** in Markdown (zoals gedefinieerd in de GitHub Flavored Markdown specificatie) heeft vooral voordelen voor **leesbaarheid en onderhoudbaarheid** van je tekst.
+Het gebruik van LRD wordt geadviseerd maar werkt helaas niet als men `#fragments` wil gebruiken.
 ### Voorbeeld
 ```markdown
 [link-referentie]: Tips-Obsidian-icm-GitHub-wiki "Klik hier om het voorbeeld uit te proberen."
 
-[link-referentie]#interne-links
+[link-referentie]
 ```
 
 ### Resultaat
 [link-referentie]: Tips-Obsidian-icm-GitHub-wiki "Klik hier om het voorbeeld uit te proberen."
 
-[link-referentie]#interne-links
+[link-referentie]
+
+### Zie ook
+https://github.github.com/gfm/#link-reference-definitions
 
 ## Afbeeldingen
 
