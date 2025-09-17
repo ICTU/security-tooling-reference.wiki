@@ -1,3 +1,7 @@
+[link-referentie]: Tips-Obsidian-icm-GitHub-wiki "Klik hier om het voorbeeld uit te proberen."
+
+[link-referentie] 
+
 ## Validatie (later verwijderen)
 
 |              | status ❌ ⚠️ ✅ |
@@ -21,4 +25,3 @@ docker run --rm -it   -u zap   -p 8090:8090 -p 8091:8091   -v "$PWD":/zap/wd   g
 ```
 - Poort **8090** = proxy  
 - Poort **8091** = API  
-

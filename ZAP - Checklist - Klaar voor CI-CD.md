@@ -1,3 +1,4 @@
+
 ## Validatie (later verwijderen)
 
 |              | status ❌ ⚠️ ✅ |
@@ -18,7 +19,3 @@
 ![](img/Context_aanmaken.png)
 
 
-![[/Home.md]]
-
-
-[link-referentie]

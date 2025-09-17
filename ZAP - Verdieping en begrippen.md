@@ -1,4 +1,4 @@
-[automationplan]: ZAP%20-%20Gids%20Automation%20Plan
+[automationplan]
 ## Validatie (later verwijderen)
 
 |              | status ❌ ⚠️ ✅ |
@@ -7,7 +7,6 @@
 | Instructies  |               |
 | (Dead) Links |               |
 
-[link-referentie]
 # ZAP algemeen
 ZAP is een open source tool die fungeert als een kleine, geautomatiseerde penetratietest in de pipeline. Het is een tool die, net als bij testautomatiseringsscripts, een serie acties uitvoert op de system-onder-test (SUT) om te onderzoeken of deze applicatie beveiligingskwetsbaarheden heeft. Het is niet representatief voor een echte penetratietest, maar dit kan wel een goede voorbereiding zijn. 
 ZAP is bedoeld voor zowel mensen die geen specialist zijn op het gebied van applicatiebeveiliging, die een beveiligingsscan aan de pipeline willen toevoegen, als professionele penetratietesters die ter plekke een eerste analyse willen doen. 
