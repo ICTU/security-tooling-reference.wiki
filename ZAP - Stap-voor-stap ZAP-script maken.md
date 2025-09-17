@@ -15,7 +15,8 @@ Er zijn verschillende manieren om ZAP te installeren en te gebruiken.
 - **Docker** gebruik je vooral voor **automatisering, pipelines en consistentie**.
 
 In deze handleiding wordt de Desktop-applicatie gebruikt. 
-[Download ZAP en installeer ZAP](ZAP---Praktische-gids-(how-to-en-oplossingen)#download-en-installatie) 
+
+[Download ZAP en installeer ZAP](ZAP---Gids-Installatie#download-en-installatie)
 # Stap 2 — Proxy instellen
 - Gebruik de geïntegreerde browser van de ZAP GUI of; ❌ dan krijg ik een `PR_CONNECT_RESET_ERROR`
 - Zet je browser (Firefox/Chromium) op `http://localhost:8090`. ❌ dan krijg ik: `Kan geen verbinding maken`  
