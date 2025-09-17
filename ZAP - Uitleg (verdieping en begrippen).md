@@ -117,4 +117,6 @@ Zest ondersteunt conditionele logica (zoals if-statements), logging, loops, en i
 
 Meer informatie: [Officiële bronnen](ZAP%20-%20Referenties%20en%20Links.md#Officiële%20bronnen)
 
+[Officiële bronnen](/ZAP%20-%20Referenties%20en%20Links.md#Officiële%20bronnen)
+
 [Bronnen](/ZAP - Referenties en Links#Officiële bronnen)
