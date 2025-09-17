@@ -93,13 +93,13 @@ Let op: voor het maken van een correcte interne link (dus naar andere pagina's o
 
 [Voorbeeld-link naar deze pagina](Hoe%20gebruik%20je%20Obsidian%20icm%20GitHub-wiki%3F#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
 
-[Voorbeeld-link naar deze pagina](Hoe-gebruik-je-Obsidian-icm-GitHub-wiki#Interne-Links "Klik hier om het voorbeeld uit te proberen.")
+[Voorbeeld-link naar deze pagina](Hoe-gebruik-je-Obsidian-icm-GitHub-wiki%3F#interne-links "Klik hier om het voorbeeld uit te proberen.")
 
 ```
 ### Resultaat
 [Voorbeeld-link naar deze pagina](Hoe%20gebruik%20je%20Obsidian%20icm%20GitHub-wiki%3F#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
 
-[Voorbeeld-link naar deze pagina](Hoe-gebruik-je-Obsidian-icm-GitHub-wiki#Interne-Links "Klik hier om het voorbeeld uit te proberen.")
+[Voorbeeld-link naar deze pagina](Hoe-gebruik-je-Obsidian-icm-GitHub-wiki%3F#interne-links "Klik hier om het voorbeeld uit te proberen.")
 
 
 ## Link reference definitie
