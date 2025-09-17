@@ -121,16 +121,19 @@ Meer informatie: [Officiële bronnen](ZAP%20-%20Referenties%20en%20Links.md#Offi
 
 1. [Bronnen kaal](ZAP - Referenties en Links) ❌ 
 2. [Bronnen alleen extensie](ZAP - Referenties en Links.md) ❌ 
-3. [Bronnen alleen URI](ZAP%20-%20Referenties%20en%20Links) ✅ 
-4. [Bronnen URI en extensie](ZAP%20-%20Referenties%20en%20Links.md) ✅ 
+3. [Bronnen alleen URI](ZAP%20-%20Referenties%20en%20Links) ✅ ✅ 
+4. [Bronnen URI en extensie](ZAP%20-%20Referenties%20en%20Links.md) ✅ ❌ 
 5. [Bronnen slash](/ZAP - Referenties en Links) ❌ 
 6. [Bronnen slash en extensie](/ZAP - Referenties en Links.md) ❌ 
-7. [Bronnen URI en slash](/ZAP%20-%20Referenties%20en%20Links) ✅ 
-8. [Bronnen URI en extensie en slash](/ZAP%20-%20Referenties%20en%20Links.md) ✅ 
+7. [Bronnen URI en slash](/ZAP%20-%20Referenties%20en%20Links) ✅ ❌ 
+8. [Bronnen URI en extensie en slash](/ZAP%20-%20Referenties%20en%20Links.md) ✅ ❌ 
 
 
 
 
+
+9. [Bronnen alleen URI - met hash en spaties](ZAP%20-%20Referenties%20en%20Links#community-en-ondersteuning) ✅ ✅ 
+10. [Bronnen alleen URI - met hash en hyphens](ZAP---Referenties-en-Links#community-en-ondersteuning) ✅ ✅ 
 
 
 
