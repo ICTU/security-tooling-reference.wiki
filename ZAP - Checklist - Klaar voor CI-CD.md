@@ -18,7 +18,7 @@
 ![](img/Context_aanmaken.png)
 
 
-![[Home.md]]
+![[/Home.md]]
 
 
 [link-referentie]
