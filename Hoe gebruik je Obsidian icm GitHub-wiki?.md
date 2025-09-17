@@ -47,28 +47,23 @@ System Volume Information/
 *.lock
 ```
 
-## Zorg 
+## Remote repo configureren in Git  
 `git remote set-url origin git@github.com:ICTU/security-tooling-reference.wiki`
 
 # Configuratie van Obsidian
-Installeer de community plug-in GIT.
+## 1. Installeer de community plug-in GIT.
 
-Wijzig onderstaande instellingen in Obsidian
+## 2. Wijzig onderstaande instellingen in Obsidian
 
-1. In the Obsidian settings, go to ‘Files and links’ under ‘Options’ and change the setting ‘new link format’ to ‘absolute path in vault’.
-2. In the same window disable the setting 'use wikilinks'.
+1. Ga in de Obsidian-instellingen naar ‘Bestanden en links’ onder ‘Opties’ en wijzig de instelling ‘nieuw linkformaat’ in ‘absoluut pad in vault’.
 
-GitHub can make use of the standard markdown links, which does remove the ‘!’. When using this setting with absolute paths, the lack of forward slash in the path does not seem to matter.
+2. Schakel in hetzelfde venster de instelling ‘wikilinks gebruiken’ uit.
 
-
+  GitHub kan gebruikmaken van de standaard markdown-links, waardoor de `!` wordt verwijderd. Wanneer u deze instelling gebruikt met absolute paden, lijkt het ontbreken van een schuine streep in het pad geen probleem te zijn.
 
 ![](img/Pasted%20image%2020250728154335.png)
-
-[ZAP - Probleemoplossing](ZAP%20-%20Probleemoplossing.md)
-[ZAP - Gids Automation Plan](ZAP%20-%20Gids%20Automation%20Plan.md)
-![](img/zap.png)
-
-![](img/zap.png)
+## 3. Afbeeldingenmap
+![](img/Pasted%20image%2020250917124557.png)
 # GitHub Flavoured MarkDown Tips
 De GitHub-wiki werkt met een bijzondere versie van MarkDown namelijk GFM (GitHub Flavoured MarkDown). Hieronder staan wat tips over het gebruik van bepaalde elementen zodat ze werken op zowel de GitHub-wiki als in Obsidian.
 ## Links
@@ -88,16 +83,8 @@ Let op: voor het maken van een correcte interne link (dus naar andere pagina's o
 - geen slash aan het begin van het adres
 - geen extensie (zoals `.md` op het eind)
 - de `#fragment-identifier` is altijd met kleine letters en de spaties zijn **altijd hyphens**
-
-9. [Bronnen alleen URI - met hash en spaties](ZAP%20-%20Referenties%20en%20Links#community-en-ondersteuning) ✅ ✅ 
-10. [Bronnen alleen URI - met hash en hyphens](ZAP---Referenties-en-Links#community-en-ondersteuning) ✅ ✅ 
-
-[[Hoe gebruik je Obsidian icm GitHub-wiki?]]
-
-
 ### Voorbeeld
 ```markdown
-[linktekst](/uri#heading-reference "title")
 
 [Voorbeeld-link naar deze pagina](Hoe%20gebruik%20je%20Obsidian%20icm%20GitHub-wiki%3F#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
 
@@ -113,7 +100,7 @@ Let op: voor het maken van een correcte interne link (dus naar andere pagina's o
 
 [Voorbeeld-link naar deze pagina](Hoe%20gebruik%20je%20Obsidian%20icm%20GitHub-wiki%3F#interne-links "Klik hier om het voorbeeld uit te proberen.")
 
-## Link reference definitie
+## Link-reference-definitie
 Het gebruik van **link reference definitions** in Markdown (zoals gedefinieerd in de GitHub Flavored Markdown specificatie) heeft vooral voordelen voor **leesbaarheid en onderhoudbaarheid** van je tekst.
 
 ```markdown
@@ -141,6 +128,7 @@ Example:
 
 
 ![Alternative Text](https://www.google.com/logos/doodles/2025/fathers-day-2025-sept-7-6753651837110805-2x.png "Title of the image")
+
 
 
 # Meer informatie
