@@ -136,3 +136,5 @@ https://github.github.com/gfm/#link-reference-definitions
 https://github.github.com/gfm/
 
 https://help.obsidian.md/obsidian-flavored-markdown
+
+https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis

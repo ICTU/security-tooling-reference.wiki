@@ -1,3 +1,4 @@
+[automationplan]: ZAP%20-%20Gids%20Automation%20Plan
 ## Validatie (later verwijderen)
 
 |              | status ❌ ⚠️ ✅ |
@@ -40,7 +41,7 @@ Onderstaande onderdelen zitten doorgaans in een automation plan.
 - Verschillende scan jobs (passive scan, script execution, OpenAPI scanning, spider scanning, etc.)
 - Instellingen voor report generation
 -
-❌ hier moet een link komen naar how to automation plan
+[automationplan]
 
 # Acties / jobs
 ZAP kent meerdere acties (vaak scans genoemd), de belangrijkste zijn: passive scan en active scan. Waarbij de eerste een onderzoek is om te kijken welke URL's en links er te vinden zijn en de tweede is meer een aanval op die URL's. Active scan is dus een verwarrende naamgeving.

@@ -1,9 +1,3 @@
-
-[link-referentie]: Tips-Obsidian-icm-GitHub-wiki "Klik hier om het voorbeeld uit te proberen."
-
-[link-referentie]
-
-
 <img src="https://dependencytrack.org/assets/images/dt-logo-white-text.svg" width="20%" height="20%">
 Alle informatie rondom Dependency-Track is te vinden op: https://dependencytrack.org/
 <br />
