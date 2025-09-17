@@ -85,32 +85,26 @@ Let op: voor het maken van een correcte interne link (dus naar andere pagina's o
 - de `#fragment-identifier` is altijd met kleine letters en de spaties zijn **altijd hyphens**
 ### Voorbeeld
 ```markdown
-
-[Voorbeeld-link naar deze pagina](Tips%20Obsidian%20icm%20GitHub-wiki#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
-
 [Voorbeeld-link naar deze pagina](Tips-Obsidian-icm-GitHub-wiki#interne-links "Klik hier om het voorbeeld uit te proberen.")
-
 
 ```
 ### Resultaat
 
-[Voorbeeld-link naar deze pagina](Tips%20Obsidian%20icm%20GitHub-wiki#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
-
 [Voorbeeld-link naar deze pagina](Tips-Obsidian-icm-GitHub-wiki#interne-links "Klik hier om het voorbeeld uit te proberen.")
-
 
 ## Link-reference-definitie
 Het gebruik van **link reference definitions** in Markdown (zoals gedefinieerd in de GitHub Flavored Markdown specificatie) heeft vooral voordelen voor **leesbaarheid en onderhoudbaarheid** van je tekst.
-
+### Voorbeeld
 ```markdown
-[foo]: /url "title"
+[link-referentie]: Tips-Obsidian-icm-GitHub-wiki "Klik hier om het voorbeeld uit te proberen."
 
-[foo]
+[link-referentie]#interne-links
 ```
 
-```html
-<p><a href="/url" title="title">foo</a></p>
-```
+### Resultaat
+[link-referentie]: Tips-Obsidian-icm-GitHub-wiki "Klik hier om het voorbeeld uit te proberen."
+
+[link-referentie]#interne-links
 
 ## Afbeeldingen
 
