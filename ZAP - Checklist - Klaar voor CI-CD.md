@@ -17,9 +17,8 @@
 
 ![](img/Context_aanmaken.png)
 
-![Home](Home.md)
-![[Home]]
 
-![_ZAP-links](_ZAP-links)
+![[Home.md]]
+
 
 [link-referentie]
