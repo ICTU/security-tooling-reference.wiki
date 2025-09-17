@@ -6,9 +6,7 @@
 | Instructies  |               |
 | (Dead) Links |               |
 
-
-
-### A. Automation Plan met quality gate
+# Automation Plan met quality gate
 Een compleet plan dat **verkenning, scanning, rapportage en quality gates** combineert:
 
 ```yaml
@@ -72,7 +70,7 @@ jobs:
       errorLevel: Medium
 ```
 
-Runnen in Docker:
+# Runnen in Docker:
 ```bash
 docker run --rm -t -u zap   -v "$PWD":/zap/wd   ghcr.io/zaproxy/zap-stable:latest   zap.sh -cmd -autorun /zap/wd/af-plan.yaml
 ```

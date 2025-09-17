@@ -1,3 +1,11 @@
+## Validatie (later verwijderen)
+
+|              | status ❌ ⚠️ ✅ |
+| ------------ | ------------- |
+| Taal         |  ✅            |
+| Instructies  |               |
+| (Dead) Links |               |
+
 
 - [ ] Context juist ingericht (auth, include/exclude)  
 - [ ] Variabelen consistent gebruikt (`${base_url}` etc.)  
@@ -9,8 +17,6 @@
 
 ![](img/Context_aanmaken.png)
 
-```dynamic-embed
-[[_Verborgen]]
-```
+[link-referentie]
 
-[link-referentie] 
+![_ZAP-links](_ZAP-links.md)
