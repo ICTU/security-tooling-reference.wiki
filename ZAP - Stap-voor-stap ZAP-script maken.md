@@ -16,7 +16,7 @@ Er zijn verschillende manieren om ZAP te installeren en te gebruiken.
 
 In deze handleiding wordt de Desktop-applicatie gebruikt. 
 
-[Download ZAP en installeer ZAP](ZAP---Gids-Installatie#download-en-installatie)
+[Download ZAP en installeer ZAP](ZAP---Gids-Installatie)
 # Stap 2 — Proxy instellen
 - Gebruik de geïntegreerde browser van de ZAP GUI of; ❌ dan krijg ik een `PR_CONNECT_RESET_ERROR`
 - Zet je browser (Firefox/Chromium) op `http://localhost:8090`. ❌ dan krijg ik: `Kan geen verbinding maken`  
