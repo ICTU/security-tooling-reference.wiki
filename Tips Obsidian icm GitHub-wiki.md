@@ -88,16 +88,16 @@ Let op: voor het maken van een correcte interne link (dus naar andere pagina's o
 
 [Voorbeeld-link naar deze pagina](Tips%20Obsidian%20icm%20GitHub-wiki#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
 
-[Voorbeeld-link naar deze pagina](Hoe-gebruik-je-Obsidian-icm-GitHub-wiki%3F#interne-links "Klik hier om het voorbeeld uit te proberen.")
+[Voorbeeld-link naar deze pagina](Tips-Obsidian-icm-GitHub-wiki#interne-links "Klik hier om het voorbeeld uit te proberen.")
 
 
 ```
 ### Resultaat
-[Voorbeeld-link naar deze pagina](Hoe%20gebruik%20je%20Obsidian%20icm%20GitHub-wiki%3F#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
 
-[Voorbeeld-link naar deze pagina](Hoe-gebruik-je-Obsidian-icm-GitHub-wiki%3F#interne-links "Klik hier om het voorbeeld uit te proberen.")
+[Voorbeeld-link naar deze pagina](Tips%20Obsidian%20icm%20GitHub-wiki#Interne%20Links "Klik hier om het voorbeeld uit te proberen.")
 
-[Voorbeeld-link naar deze pagina](Hoe%20gebruik%20je%20Obsidian%20icm%20GitHub-wiki%3F#interne-links "Klik hier om het voorbeeld uit te proberen.")
+[Voorbeeld-link naar deze pagina](Tips-Obsidian-icm-GitHub-wiki#interne-links "Klik hier om het voorbeeld uit te proberen.")
+
 
 ## Link-reference-definitie
 Het gebruik van **link reference definitions** in Markdown (zoals gedefinieerd in de GitHub Flavored Markdown specificatie) heeft vooral voordelen voor **leesbaarheid en onderhoudbaarheid** van je tekst.
