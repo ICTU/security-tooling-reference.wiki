@@ -2,11 +2,12 @@
 
 |              | status ❌ ⚠️ ✅ |
 | ------------ | ------------- |
-| Taal         |  ✅            |
+| Taal         | ✅             |
 | Instructies  |               |
-| (Dead) Links |               |
+| (Dead) Links | ✅             |
 
 ## Probleemoplossing
+❌ goed dat deze lijst er is maar dit is onvoldoende helpen, moet uitgebreider
 
 - **Browser start niet bij opname**: start Firefox handmatig; ZAP snuffelt via proxy.  
 - **Geen output bij sequence headless**: gebruik GUI *Output-tab*.  

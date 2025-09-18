@@ -2,9 +2,9 @@
 
 |              | status ❌ ⚠️ ✅ |
 | ------------ | ------------- |
-| Taal         |  ✅            |
-| Instructies  |               |
-| (Dead) Links |               |
+| Taal         | ✅             |
+| Instructies  | ✅             |
+| (Dead) Links | ✅             |
 
 # Portabiliteit en omgevingsvariabelen
 
@@ -25,7 +25,7 @@ Je moet daarom een shell-script maken met `envsubst`
   
 ![](Pasted%20image%2020250728160826.png)
 
-# ZAP scan in GitLab CI/CD
+# ZAP-scan in GitLab CI/CD
 
 De ZAP-scan is geïntegreerd in de GitLab CI/CD-pipeline als een job in het bestand `.gitlab-ci.yml`. Deze taak doet het volgende:
 
@@ -38,30 +38,27 @@ De ZAP-scan is geïntegreerd in de GitLab CI/CD-pipeline als een job in het best
 7. Slaat de rapporten op als artefacten, die toegankelijk zijn via de GitLab-UI.  
 # Lokaal uitvoeren van de ZAP-scan met run-zap-scan.sh
 
-The `run-zap-scan.sh` script is used to run ZAP scans locally.
+De `run-zap-scan.sh` wordt gebruikt om ZAP-scans lokaal uit te voeren.
 
 ```bash
   ./run-zap-scan.sh -r mr155
 ```
 
-The following actions are executed
-1. Creates a temporary directory structure for ZAP scan outputs
-2. Sets environment variables (RELEASE_NAME, ZEST_SCRIPT, ENCODING_SCRIPT)
-3. Substitutes environment variables in configuration files
-4. Runs the ZAP scan using Docker with the zaproxy/zap-stable image
-5. Outputs the scan results to the temporary directory
+De volgende acties worden uitgevoerd:
+1. Maakt een tijdelijke directorystructuur aan voor ZAP-scanresultaten.
+2. Stelt omgevingsvariabelen in (RELEASE_NAME, ZEST_SCRIPT, ENCODING_SCRIPT).
+3. Vervangt omgevingsvariabelen in configuratiebestanden.
+4. Voert de ZAP-scan uit met behulp van Docker met de zaproxy/zap-stable-image.
+5. Slaat de scanresultaten op in de tijdelijke directory.
 ## Gebruik
-To run a ZAP scan locally:
-
+Om de ZAP-scan lokaal uit te voeren gebruik het onderstaande commando.
 ```bash
   ./run-zap-scan.sh -r mr155
 ```
-After running the script, the scan reports can be found in the `./zap-temp/reports` directory.
 
+Na het uitvoeren van het script zijn de scanrapporten te vinden in de map `./zap-temp/reports`.
 ## Debuggen
-
-The script includes commented-out code for debugging purposes. To enter the ZAP container for debugging:
-
-1. Uncomment the debugging section in the script
-2. Run the script
-3. You will be placed in a shell inside the ZAP container
+Het script bevat uitgecommentarieerde code voor debuggingdoeleinden. Om de ZAP-container te openen voor debugging: 
+1. Verwijder de opmerkingen uit het debugginggedeelte in het script
+2. Voer het script uit
+3. Je komt terecht in een shell binnen de ZAP-container

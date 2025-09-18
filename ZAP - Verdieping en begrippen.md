@@ -3,9 +3,9 @@
 
 |              | status ❌ ⚠️ ✅ |
 | ------------ | ------------- |
-| Taal         |  ✅            |
-| Instructies  |               |
-| (Dead) Links |               |
+| Taal         | ✅             |
+| Instructies  | ❌             |
+| (Dead) Links | ✅             |
 
 # ZAP algemeen
 ZAP is een open source tool die fungeert als een kleine, geautomatiseerde penetratietest in de pipeline. Het is een tool die, net als bij testautomatiseringsscripts, een serie acties uitvoert op de system-onder-test (SUT) om te onderzoeken of deze applicatie beveiligingskwetsbaarheden heeft. Het is niet representatief voor een echte penetratietest, maar dit kan wel een goede voorbereiding zijn. 
@@ -18,7 +18,6 @@ ZAP kan geconfigureerd worden om een stappenplan (in ZAP heet dit een [Automatio
 - Een spiderscan uitvoeren om alle blootgestelde bronnen te ontdekken.
 - Actieve en passieve beveiligingsscans uitvoeren op de API en de bronnen die zijn ontdekt tijdens de spiderscan.
 - Rapporten genereren in zowel computer leesbare (XML) als menselijk leesbare (HTML) formaten, zodat deze toegankelijk zijn in Quality-time.
-- 
 ## Geschiedenis en achtergrond
 ZAP is ontstaan als een fork van Paros Proxy en is sinds 2010 uitgegroeid tot een van de meest gebruikte open source webapplicatie securityscanners. Het is vooral populair onder QA-engineers, ethical hackers en DevOps-teams vanwege de combinatie van open source en uitgebreide functionaliteit.
 Meer info: [zie de Wikipedia-pagina van ZAP](https://en.wikipedia.org/wiki/ZAP_(software))
@@ -29,13 +28,13 @@ Meer info: [zie de Wikipedia-pagina van ZAP](https://en.wikipedia.org/wiki/ZAP_(
 - Integratie met CI/CD (bijv. Jenkins, GitHub Actions)
 - REST API voor scripting en externe aansturing
 - Plug-in-architectuur met uitbreidingen voor o.a. Selenium, HUD, Docker
-- 
 # ZAP-client
 De ZAP-client wordt gebruikt voor ad hoc onderzoeken en het maken van testautomatisering (automation plan) die later gebruikt kan worden in een pipeline. Deze standalone applicatie heeft een zeer steile leercurve en werkt niet intuïtief. Dit is de aanleiding om deze wiki op te zetten. 
 Meer info [Installatie]
-
-
 # Automation plan
+
+❌ hier noemen dat Automation plan een grote ontwikkeling is geweest en dat ICTU projecten moeten wijzigen
+
 Het automatiseren van ZAP kan het best gedaan worden met een zogenaamd automation plan. Dit is een **.yaml-script** dat je kan uitvoeren in je pipeline. Door het gebruiken van een automation plan kun je ook rapportages genereren.
 
 Een automation plan bevat omgevingsvariabelen (`env`) en taken (`jobs`). De jobs zijn de afzonderlijke stappen die uitgevoerd worden. Een script job importeert een scriptbestand, bijvoorbeeld om een locatie of configuratiebestand in te laden.
@@ -44,7 +43,7 @@ Onderstaande onderdelen zitten doorgaans in een automation plan.
 - De application context (URL's, authentication, session management)
 - Verschillende scan jobs (passive scan, script execution, OpenAPI scanning, spider scanning, etc.)
 - Instellingen voor report generation
--
+
 Voor meer info, zie:[Gids Automation Plan]
 
 # Acties / jobs
@@ -133,7 +132,6 @@ Meer informatie: [Officiële bronnen]
 
 
 ## Reference — Syntax, jobs en begrippen
-
 
 ### Belangrijke jobs
 - **OpenAPI**: laadt de API-specificatie  
