@@ -1,3 +1,5 @@
+<!-- De onderstaande linkdefinities kunnen op iedere pagina worden gebruikt. Je kunt deze wijzigen in templates/_ZAP-links.md. Deze links worden toegevoegd door update-zap-links.sh --> 
+
 [Checklist Klaar voor CI CD]: ZAP---Checklist---Klaar-voor-CI-CD "ZAP Checklist Klaar voor CI CD"
 [Gids Automation Plan]: ZAP---Gids-Automation-Plan "ZAP Gids Automation Plan"
 [Installatie]: ZAP---Gids-Installatie "ZAP Gids Installatie"
