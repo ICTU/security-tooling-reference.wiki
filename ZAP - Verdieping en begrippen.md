@@ -8,6 +8,7 @@
 | (Dead) Links | ✅             |
 
 # ZAP algemeen
+
 ZAP is een open source tool die fungeert als een kleine, geautomatiseerde penetratietest in de pipeline. Het is een tool die, net als bij testautomatiseringsscripts, een serie acties uitvoert op de system-onder-test (SUT) om te onderzoeken of deze applicatie beveiligingskwetsbaarheden heeft. Het is niet representatief voor een echte penetratietest, maar dit kan wel een goede voorbereiding zijn. 
 ZAP is bedoeld voor zowel mensen die geen specialist zijn op het gebied van applicatiebeveiliging, die een beveiligingsscan aan de pipeline willen toevoegen, als professionele penetratietesters die ter plekke een eerste analyse willen doen. 
 ZAP staat voor Zed Attack Proxy en werkt dus als een proxy, een tussenlaag. Het opereert, net als een man-in-the-middel-aanval (MITM), tussen de browser en het testobject (SUT). 
@@ -240,11 +241,14 @@ jobs:
 ```
 
 ---
+
 <!-- standaard link-definities -->
+<!-- De onderstaande linkdefinities kunnen op iedere pagina worden gebruikt. Je kunt deze wijzigen in templates/_ZAP-links.md. Deze links worden toegevoegd door update-zap-links.sh --> 
+
 [Checklist Klaar voor CI CD]: ZAP---Checklist---Klaar-voor-CI-CD "ZAP Checklist Klaar voor CI CD"
 [Gids Automation Plan]: ZAP---Gids-Automation-Plan "ZAP Gids Automation Plan"
 [Installatie]: ZAP---Gids-Installatie "ZAP Gids Installatie"
-[Kibana]: ZAP---Gids-Kibana "ZAP Gids Kibana"
+[Gids Kibana]: ZAP---Gids-Kibana "ZAP Gids Kibana"
 [Pipeline integratie]: ZAP---Gids-Pipeline-integratie "ZAP Gids Pipeline integratie"
 [ZEST]: ZAP---Gids-ZEST "ZAP Gids ZEST"
 [Probleemoplossing]: ZAP---Probleemoplossing "ZAP Probleemoplossing"

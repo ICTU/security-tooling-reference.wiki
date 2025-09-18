@@ -1,0 +1,34 @@
+name: Update ZAP link definitions
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - 'ZAP*.md'
+      - '_ZAP-links.md'
+      - 'scripts/update-zap-links.sh'
+
+jobs:
+  update-links:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Run update script
+        run: ./scripts/update-zap-links.sh
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ZAP*.md || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update ZAP link definitions [skip ci]"
+            git push
+          else
+            echo "ℹ️ Geen  wijzigingen gevonden, niets te committen."
+          fi
+
