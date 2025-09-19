@@ -42,6 +42,7 @@ De focus ligt op aanvullende kennis, community-bijdragen en verdiepende uitleg.
     [https://groups.google.com/g/zaproxy-users](https://groups.google.com/g/zaproxy-users)
     
 ⚠️ Let op: veel informatie staat verspreid op verschillende onderdelen van de officiële site. Het loont om goed te zoeken of gebruik te maken van de zoekfunctie op [https://www.zaproxy.org](https://www.zaproxy.org).
+
 <!-- standaard link-definities -->
 <!-- De onderstaande linkdefinities kunnen op iedere pagina worden gebruikt. Je kunt deze wijzigen in templates/_ZAP-links.md. Deze links worden toegevoegd door update-zap-links.sh --> 
 

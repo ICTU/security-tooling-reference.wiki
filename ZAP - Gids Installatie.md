@@ -21,6 +21,7 @@ docker run --rm -it   -u zap   -p 8090:8090 -p 8091:8091   -v "$PWD":/zap/wd   g
 ```
 - Poort **8090** = proxy  
 - Poort **8091** = API  
+
 <!-- standaard link-definities -->
 <!-- De onderstaande linkdefinities kunnen op iedere pagina worden gebruikt. Je kunt deze wijzigen in templates/_ZAP-links.md. Deze links worden toegevoegd door update-zap-links.sh --> 
 

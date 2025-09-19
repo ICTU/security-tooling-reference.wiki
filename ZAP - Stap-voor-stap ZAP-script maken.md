@@ -17,8 +17,7 @@ Er zijn verschillende manieren om ZAP te installeren en te gebruiken.
 - **Docker** gebruik je vooral voor **automatisering, pipelines en consistentie**.
 
 In deze handleiding wordt de Desktop-applicatie gebruikt. 
-
-[Download ZAP en installeer ZAP](ZAP---Gids-Installatie)
+Volg deze instructies om ZAP te downloaden en te installeren: [Download ZAP en installeer ZAP](ZAP---Gids-Installatie#download-en-installatie-voor-desktop)
 # Stap 2 — Proxy instellen
 - Gebruik de geïntegreerde browser van de ZAP GUI of; ❌ dan krijg ik een `PR_CONNECT_RESET_ERROR`
 - Zet je browser (Firefox/Chromium) op `http://localhost:8090`. ❌ dan krijg ik: `Kan geen verbinding maken`  
@@ -60,4 +59,21 @@ zap.sh -cmd -autorun /zap/wd/af-plan.yaml
 ![Automation Panel](img/Automation_Panel.png "Het Automation Panel waar je gemaakte automation plans kan inzien en exporteren")
 *Het Automation Panel waar je gemaakte automation plans kan inzien en exporteren.*
 
+
+
 ⚠️ **Belangrijk**: stel **exit-criteria** in (via `exitStatus` job) om te voorkomen dat scans onbeperkt draaien of CI/CD altijd slaagt.  
+
+<!-- standaard link-definities -->
+<!-- De onderstaande linkdefinities kunnen op iedere pagina worden gebruikt. Je kunt deze wijzigen in templates/_ZAP-links.md. Deze links worden toegevoegd door update-zap-links.sh --> 
+
+[Checklist Klaar voor CI CD]: ZAP---Checklist---Klaar-voor-CI-CD "ZAP Checklist Klaar voor CI CD"
+[Gids Automation Plan]: ZAP---Gids-Automation-Plan "ZAP Gids Automation Plan"
+[Installatie]: ZAP---Gids-Installatie "ZAP Gids Installatie"
+[Gids Kibana]: ZAP---Gids-Kibana "ZAP Gids Kibana"
+[Pipeline integratie]: ZAP---Gids-Pipeline-integratie "ZAP Gids Pipeline integratie"
+[ZEST]: ZAP---Gids-ZEST "ZAP Gids ZEST"
+[Probleemoplossing]: ZAP---Probleemoplossing "ZAP Probleemoplossing"
+[Referenties en Links]: ZAP---Referenties-en-Links "ZAP Referenties en Links"
+[ Officiële bronnen]: ZAP---Referenties-en-Links#officiële-bronnen "ZAP Officiële bronnen"
+[Stap-voor-stap script maken]: ZAP---Stap-voor-stap-ZAP-script-maken "ZAP Stap-voor-stap script maken"
+[Verdieping en begrippen]: ZAP---Verdieping-en-begrippen "ZAP Verdieping en begrippen"

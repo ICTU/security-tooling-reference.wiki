@@ -73,6 +73,7 @@ Let op: de exacte veldnaam kan variëren, afhankelijk van de ingest pipeline of 
     
 - Combineer de User-Agent met andere metadata (zoals IP-adres van je CI-runner) om verkeer nog betrouwbaarder te onderscheiden.
 
+
 <!-- standaard link-definities -->
 <!-- De onderstaande linkdefinities kunnen op iedere pagina worden gebruikt. Je kunt deze wijzigen in templates/_ZAP-links.md. Deze links worden toegevoegd door update-zap-links.sh --> 
 

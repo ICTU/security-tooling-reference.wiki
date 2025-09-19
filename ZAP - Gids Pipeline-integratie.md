@@ -62,6 +62,7 @@ Het script bevat uitgecommentarieerde code voor debuggingdoeleinden. Om de ZAP-c
 1. Verwijder de opmerkingen uit het debugginggedeelte in het script
 2. Voer het script uit
 3. Je komt terecht in een shell binnen de ZAP-container
+
 <!-- standaard link-definities -->
 <!-- De onderstaande linkdefinities kunnen op iedere pagina worden gebruikt. Je kunt deze wijzigen in templates/_ZAP-links.md. Deze links worden toegevoegd door update-zap-links.sh --> 
 
