@@ -1,1 +1,0 @@
-alles wat je wil weten over Dependency-Track 

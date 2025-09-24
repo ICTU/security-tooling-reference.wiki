@@ -1,1 +1,0 @@
-Hier staat hulp voor OWASP dependency-check 
