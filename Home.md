@@ -14,6 +14,3 @@ Dependency-Track is een applicatie die los staat van je pipeline en SBoM ontvang
 # OWASP dependency-check 
 OWASP dependency-check is een tool die draait in een ontwikkelpipeline en inventariseert welke externe softwarebibliotheken bekende kwetsbaarheden bevat door deze op te zoeken in de securitydatabase. 
 - [[OD - Configuratie en Probleemoplossing]]
-
-%% Nota bene %%
-De 
