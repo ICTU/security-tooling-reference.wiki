@@ -6,19 +6,31 @@
 | Instructies  | ❌             |
 | (Dead) Links | ✅              |
 
+ZAP kan op twee manieren gebruikt worden (zoals uitgelegd in [[ZAP - Verdieping en begrippen]]). 
+Dit stappenplan legt uit hoe je een geautomatiseerd script (automation plan) maakt door eerst handmatig de acties die je wil automatiseren uit te voeren en daarna deze acties op te nemen door het verkeer door de ZAP-proxy te laten lopen.
 
-Zoals de naam aangeeft is ZAP een proxy. Om een applicatie te testen moet al het webverkeer via deze proxy lopen. Met de installatie van ZAP wordt ook de proxy op dezelfde machine geïnstalleerd. Vervolgens kan het verkeer van een browser door deze proxy heen worden geleid.
-
-In dit hoofdstuk wordt uitgelegd hoe je de basis van ZAP installeert en de basisfuncties gaat gebruiken. 
+Dit biedt een goede basis voor een opname in een ontwikkelpipeline, die later kan worden uitgebreid.
 
 # Stap 1 — Installeer ZAP
 Er zijn verschillende manieren om ZAP te installeren en te gebruiken. 
 - Stand-alone desktop-applicatie met GUI, handig voor **exploratief testen** en het opnemen van **Sequences**.  
 - **Docker** gebruik je vooral voor **automatisering, pipelines en consistentie**.
 
-In deze handleiding wordt de Desktop-applicatie gebruikt. 
+In deze stap-voor-stap-handleiding wordt de Desktop-applicatie gebruikt. 
 Volg deze instructies om ZAP te downloaden en te installeren: [Download ZAP en installeer ZAP](ZAP---Gids-Installatie#download-en-installatie-voor-desktop)
 # Stap 2 — Proxy instellen
+Om het verkeer op te nemen wordt geadviseerd om de geïntegreerde browser van ZAP (zie screenshot) te gebruiken omdat die vooringesteld is.
+Als testwebsite kun je gebruik maken van:
+- https://juice-shop.herokuapp.com/#/
+- http://testphp.vulnweb.com/
+- of kies hier een site: https://automationpanda.com/2021/12/29/want-to-practice-test-automation-try-these-demo-sites/
+
+Wanneer je dit ziet is het goed
+![[Pasted image 20251003105810.png]]
+
+Als je dan naar de pagina gaat moeten er in de zijbalk van ZAP Sites te voorschijn komen. Dit is de opname.
+![[Pasted image 20251003105944.png]]
+
 - Gebruik de geïntegreerde browser van de ZAP GUI of; ❌ dan krijg ik een `PR_CONNECT_RESET_ERROR`
 - Zet je browser (Firefox/Chromium) op `http://localhost:8090`. ❌ dan krijg ik: `Kan geen verbinding maken`  
 - ❌ moet je hier niet met de manual explore pagina werken?
@@ -27,6 +39,9 @@ Volg deze instructies om ZAP te downloaden en te installeren: [Download ZAP en i
 ![Geïntegreerde ZAP-Browser](img/ZAP_Browser.png "De browser die geïntegreerde is in ZAP en standaard via de proxy loopt")
 *De browser die geïntegreerde is in ZAP en standaard via de proxy loopt.*
 # Stap 3 — Context maken
+
+https://www.zaproxy.org/docs/desktop/start/features/contexts/
+
 - Rechtsklik op de site in **Sites** → *Include in Context → New Context*.  ❌ waarom zou ik dit moeten doen dan? dat leg je niet uit
 - Definieer:
   - **IncludePaths / ExcludePaths** (regex ondersteund)  

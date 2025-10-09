@@ -3,7 +3,7 @@
 |              | status ❌ ⚠️ ✅ |
 | ------------ | ------------- |
 | Taal         | ✅             |
-| Instructies  |               |
+| Instructies  | ❌             |
 | (Dead) Links | ✅             |
 
 ## Probleemoplossing
@@ -15,7 +15,7 @@
 - **SAML-token faalt in CI**: token elke run vernieuwen via sequence of regex.  
 - **Regex lastig**: gebruik add-on *Regular Expression Tester*.  
 - **Scans lopen eindeloos**: altijd `maxScanDurationInMins` instellen + `exitStatus`.  
-
+![[Pasted image 20251003102208.png]]
 
 # Bekende beperkingen
 ## HTTP Request methods
