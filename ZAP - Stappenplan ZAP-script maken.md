@@ -4,15 +4,17 @@
 | ------------ | ------------- |
 | Taal         | ✅             |
 | Instructies  | ❌             |
-| (Dead) Links | ✅              |
-
-ZAP kan op twee manieren gebruikt worden (zoals uitgelegd in [[ZAP - Verdieping en begrippen]]). 
-Dit stappenplan legt uit hoe je een geautomatiseerd script (automation plan) maakt door eerst handmatig de acties die je wil automatiseren uit te voeren en daarna deze acties op te nemen door het verkeer door de ZAP-proxy te laten lopen.
-
-Dit biedt een goede basis voor een opname in een ontwikkelpipeline, die later kan worden uitgebreid.
+| (Dead) Links | ✅             |
+|              |               |
+# Samengevat
+- ZAP kun je gebruiken voor een actieve aanval (ad hoc) of geautomatiseerd middels een automation plan (zie [Gids Automation Plan]). Dit is verder uitgelegd in [[ZAP - Verdieping en begrippen]].
+- In dit stappenplan wordt eerst en context gemaakt. Dit is een verzameling URL's die later wordt kan gebruikt worden voor beide typen gebruikswijzen (ad hoc of geautomatiseerd).
+- We voegen deze context toe aan een automation plan zodat dit later in een CI/CD-pipeline kan worden uitgevoerd.
+- Als laatste stap kan er een ZEST script worden toegevoegd aan het automation plan om daadwerkelijk stappen te doorlopen die later ook in die volgorde worden uitgevoerd.
 
 In dit stappenplan wordt de Desktop-applicatie gebruikt. 
 Volg deze instructies om ZAP te downloaden en te installeren: [Download ZAP en installeer ZAP](ZAP---Gids-Installatie#download-en-installatie-voor-desktop)
+
 # Stap 1 — Een opname maken
 Om het verkeer op te nemen wordt geadviseerd om de geïntegreerde browser van ZAP (zie screenshot) te gebruiken omdat die vooringesteld is.
 Als testwebsite kun je gebruik maken van:
@@ -52,9 +54,20 @@ https://www.zaproxy.org/docs/desktop/start/features/contexts/
 # Stap 4 — Verkennen
 - **Spider**: ontdekt links op basis van HTML-structuur.  
 - **Ajax Spider**: gebruikt een echte browser en is geschikt voor SPA’s (React/Angular/Vue).  
-- **OpenAPI import**: laad je API-spec om endpoints in scope te krijgen.  
+- **OpenAPI import**: laad je API-spec om endpoints in scope te krijgen.
+
+WAAROM
+zodat je ook andere links (buiten je opname klikpad) kunt ontdekken, die later kunnen worden aangevallen
+alle endpoints in kaart brengen
+- context uitbreiden om later aan te vallen
+
+HOE
 
 # Stap 5 — Actieve scan
+
+Je kunt nu een actieve scan doen ingeval je een ad hoc test zou willen doen.
+Voor deze 
+
 - Rechtsklik op een context of node → *Attack → Active Scan*.  
 - Kies **scan-policy** en stel **limieten** in:  
   - `maxScanDurationInMins`  
