@@ -53,7 +53,7 @@ Deze actie verwijdert alle bestaande tokens. Gebruik met zorg.
 
 
 
-<style>
+<style type="text/css">
 .warning {
   border-left: 4px solid #f39c12;
   background-color: #fff8e1;
