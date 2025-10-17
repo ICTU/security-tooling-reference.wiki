@@ -38,31 +38,8 @@ Als je dan naar de pagina gaat moeten er in de zijbalk van ZAP Sites te voorschi
 ![Geïntegreerde ZAP-Browser](img/ZAP_Browser.png "De browser die geïntegreerde is in ZAP en standaard via de proxy loopt")
 *De browser die geïntegreerde is in ZAP en standaard via de proxy loopt.*
 
-<div>dit is een test.</div>
-
-> ⚠️ **Let op:** Deze configuratie overschrijft bestaande instellingen.
-
-<details>
-<summary>⚠️ Waarschuwing</summary>
-Deze actie verwijdert alle bestaande tokens. Gebruik met zorg.
-</details>
-
-<div style="border:1px solid #f39c12; padding:8px; background:#fff8e1;">
-⚠️ <strong>Waarschuwing:</strong> Gebruik dit alleen in een testomgeving.
-</div>
-
-
-
-> [!WARNING]
-> Deze actie verwijdert alle tokens. Gebruik met zorg.
-
-> ⚠️ **Let op:** Proxy overschrijft bestaande instellingen.
-```  [oai_citation:2‡GitHub Docs](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) ```
-
-<details>
-  <summary>⚠️ Waarschuwing</summary>
-  Deze stap is destructief.
-</details>
+> [!hallo]
+> Wanneer je de melding krijgt: bla bla
 
 
 ```
