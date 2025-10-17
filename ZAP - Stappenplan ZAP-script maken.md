@@ -42,6 +42,10 @@ Als je dan naar de pagina gaat moeten er in de zijbalk van ZAP Sites te voorschi
 > Wanneer je de melding krijgt: bla bla
 
 
+<Warning>
+*bar*
+</Warning>
+
 # Stap 2 — Een context maken
 
 Een context wordt gebruikt om de scope te bepalen van een scan/test. Het is het beste om dit te doen per webapplicatie die je wil scannen/testen. Een context zorgt ervoor dat ZAP de niet relevante endpoints niet meeneemt in een scan/test. De meeste webpagina's maken namelijk ook allerlei aanroepen naar websites die niet getest/aangevallen moeten worden met ZAP, zoals bv een aanroep naar Google oid).
