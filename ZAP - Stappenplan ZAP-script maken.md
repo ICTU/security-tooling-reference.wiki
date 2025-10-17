@@ -53,22 +53,20 @@ Deze actie verwijdert alle bestaande tokens. Gebruik met zorg.
 
 
 
-<style type="text/css">
-.warning {
-  border-left: 4px solid #f39c12;
-  background-color: #fff8e1;
-  padding: 0.75em 1em;
-  margin: 1em 0;
-  border-radius: 4px;
-}
-.warning strong {
-  color: #c0392b;
-}
-</style>
+> [!WARNING]
+> Deze actie verwijdert alle tokens. Gebruik met zorg.
 
-<div class="warning">
-  ⚠️ <strong>Waarschuwing:</strong> Gebruik dit alleen in een testomgeving.
-</div>
+> ⚠️ **Let op:** Proxy overschrijft bestaande instellingen.
+```  [oai_citation:2‡GitHub Docs](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) ```
+
+<details>
+  <summary>⚠️ Waarschuwing</summary>
+  Deze stap is destructief.
+</details>
+
+
+```
+
 # Stap 2 — Een context maken
 
 Een context wordt gebruikt om de scope te bepalen van een scan/test. Het is het beste om dit te doen per webapplicatie die je wil scannen/testen. Een context zorgt ervoor dat ZAP de niet relevante endpoints niet meeneemt in een scan/test. De meeste webpagina's maken namelijk ook allerlei aanroepen naar websites die niet getest/aangevallen moeten worden met ZAP, zoals bv een aanroep naar Google oid).
