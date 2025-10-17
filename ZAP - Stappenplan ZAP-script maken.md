@@ -38,11 +38,9 @@ Als je dan naar de pagina gaat moeten er in de zijbalk van ZAP Sites te voorschi
 ![Geïntegreerde ZAP-Browser](img/ZAP_Browser.png "De browser die geïntegreerde is in ZAP en standaard via de proxy loopt")
 *De browser die geïntegreerde is in ZAP en standaard via de proxy loopt.*
 
-> [!hallo]
+> [!WARNING]
 > Wanneer je de melding krijgt: bla bla
 
-
-```
 
 # Stap 2 — Een context maken
 
