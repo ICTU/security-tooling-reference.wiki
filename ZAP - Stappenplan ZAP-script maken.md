@@ -19,6 +19,8 @@ Volg deze instructies om ZAP te downloaden en te installeren: [Download ZAP en i
 Om het verkeer op te nemen wordt geadviseerd om de geïntegreerde browser van ZAP (zie screenshot) te gebruiken omdat die vooringesteld is.
 Als testwebsite kun je gebruik maken van:
 - https://juice-shop.herokuapp.com/#/
+- https://demo.owasp-juice.shop/
+- https://demo.weblock.ru
 - http://testphp.vulnweb.com/
 - of kies hier een site: https://automationpanda.com/2021/12/29/want-to-practice-test-automation-try-these-demo-sites/
 
@@ -35,6 +37,21 @@ Als je dan naar de pagina gaat moeten er in de zijbalk van ZAP Sites te voorschi
 - ZAP functioneert als **MITM-proxy**: alle verkeer wordt zichtbaar en kan later opnieuw worden afgespeeld.  
 ![Geïntegreerde ZAP-Browser](img/ZAP_Browser.png "De browser die geïntegreerde is in ZAP en standaard via de proxy loopt")
 *De browser die geïntegreerde is in ZAP en standaard via de proxy loopt.*
+
+<div>dit is een test.</div>
+
+> ⚠️ **Let op:** Deze configuratie overschrijft bestaande instellingen.
+
+<details>
+<summary>⚠️ Waarschuwing</summary>
+Deze actie verwijdert alle bestaande tokens. Gebruik met zorg.
+</details>
+
+<div style="border:1px solid #f39c12; padding:8px; background:#fff8e1;">
+⚠️ <strong>Waarschuwing:</strong> Gebruik dit alleen in een testomgeving.
+</div>
+
+
 # Stap 2 — Een context maken
 
 Een context wordt gebruikt om de scope te bepalen van een scan/test. Het is het beste om dit te doen per webapplicatie die je wil scannen/testen. Een context zorgt ervoor dat ZAP de niet relevante endpoints niet meeneemt in een scan/test. De meeste webpagina's maken namelijk ook allerlei aanroepen naar websites die niet getest/aangevallen moeten worden met ZAP, zoals bv een aanroep naar Google oid).
