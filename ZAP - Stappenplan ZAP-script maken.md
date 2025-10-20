@@ -49,9 +49,9 @@ Als je dan naar de pagina gaat moeten er in de zijbalk van ZAP Sites te voorschi
 
 # Stap 2 — Een context maken
 
-Een context wordt gebruikt om de scope te bepalen van een scan/test. Het is het beste om dit te doen per webapplicatie die je wil scannen/testen. Een context zorgt ervoor dat ZAP de niet relevante endpoints niet meeneemt in een scan/test. De meeste webpagina's maken namelijk ook allerlei aanroepen naar websites die niet getest/aangevallen moeten worden met ZAP, zoals bv een aanroep naar Google oid).
+Een context wordt gebruikt om de scope te bepalen van een scan/test. Het is het beste om dit te doen per webapplicatie die je wil scannen/testen. Een context zorgt ervoor dat ZAP de *niet* relevante endpoints *niet* meeneemt in een scan/test. De meeste webpagina's maken namelijk ook allerlei aanroepen naar websites die niet getest/aangevallen moeten worden met ZAP, zoals bv een aanroep naar Google oid).
 
-Deze stap (een context maken) kun je ook voorafgaand aan de opname doen (dan werkt het als een include/exclude). Toch adviseren wij om dit als tweede stap te doen omdat je niet altijd weet welke calls je webapplicatie maakt en welke calls je daarvan wil behouden. Er is dan eerst een grote lijst met URL als resultaat van de opname. Hierna kan een selectie worden gemaakt tussen wat moet worden behouden en wat niet.
+Deze stap (een context maken) kun je ook voorafgaand aan de opname doen (dan werkt het als een include/exclude). Toch adviseren wij om dit als tweede stap te doen omdat je niet altijd weet welke calls je webapplicatie maakt en welke calls je daarvan wil behouden. Er is dan eerst een (grote) lijst met URL's van de endpoints als resultaat van de opname. Hierna kan een selectie worden gemaakt tussen wat *wel* moet worden behouden en wat *niet*.
 
 Meer info hierover is te lezen op.
 https://www.zaproxy.org/docs/desktop/start/features/contexts/
