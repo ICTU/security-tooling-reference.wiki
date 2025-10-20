@@ -16,8 +16,13 @@ In dit stappenplan wordt de Desktop-applicatie gebruikt.
 Volg deze instructies om ZAP te downloaden en te installeren: [Download ZAP en installeer ZAP](ZAP---Gids-Installatie#download-en-installatie-voor-desktop)
 
 # Stap 1 — Een opname maken
-Om het verkeer op te nemen wordt geadviseerd om de geïntegreerde browser van ZAP (zie screenshot) te gebruiken omdat die vooringesteld is.
-Als testwebsite kun je gebruik maken van:
+Om het verkeer op te nemen wordt geadviseerd om de geïntegreerde browser van ZAP (zie screenshot) te gebruiken omdat die vooringesteld is. 
+
+> ⚠️ **Let op:** Dit is geen opname waarbij de stappen op volgorde kunnen worden afgespeeld. Dit registreert alleen alle calls/endpoints.
+
+
+
+Als doelwit/testobject kun je gebruik maken van onderstaande testwebsites.
 - https://juice-shop.herokuapp.com/#/
 - https://demo.owasp-juice.shop/
 - https://demo.weblock.ru
@@ -40,11 +45,7 @@ Als je dan naar de pagina gaat moeten er in de zijbalk van ZAP Sites te voorschi
 
 > [!WARNING]
 > Wanneer je de melding krijgt: bla bla
-
-
-<Warning>
-*bar*
-</Warning>
+> ⚠️ Wanneer je de melding krijgt: `PR_CONNECT_RESET_ERROR` of `Kan geen verbinding maken`  
 
 # Stap 2 — Een context maken
 
